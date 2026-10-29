@@ -1,0 +1,9 @@
+method,season,day_hours_old,day_hours_new,night_to_day,day_to_night,changed_pct
+12h,spring,1162,1104,22,80,4.62
+12h,summer,1253,1104,9,158,7.56
+12h,fall,989,1092,104,1,4.81
+12h,winter,845,1080,235,0,10.88
+solarwindow,spring,1162,1196,66,32,4.44
+solarwindow,summer,1253,1288,35,0,1.59
+solarwindow,fall,989,910,2,81,3.8
+solarwindow,winter,845,810,9,44,2.45

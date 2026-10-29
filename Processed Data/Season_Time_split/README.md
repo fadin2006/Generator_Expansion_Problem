@@ -47,3 +47,21 @@ The day/night split is based on solar irradiance:
 ```text
 day   = solar_G_i__POA > 1.0
 night = solar_G_i__POA <= 1.0
+
+---
+
+## Note (2026-10-29): this is the ORIGINAL day/night rule
+
+The files in this folder use the hour-by-hour irradiance rule above (`day = solar_G_i__POA > 1.0`),
+so the day/night boundary moves from day to day. Two alternative rules with a fixed clock-hour
+window per season are provided in sibling folders and carry a suffix in the file names, so the
+three sets are never mixed:
+
+| Folder | File suffix | Day/night rule | Day hours (spring/summer/fall/winter) |
+|---|---|---|---|
+| `Season_Time_split/` (this folder) | none | hour-by-hour `solar_G_i__POA > 1` | 1162 / 1253 / 989 / 845 |
+| `Season_Time_split_12h/` | `_12h` | fixed 12-hour window 04:00-15:59 UTC, placed on the solar energy peak | 1104 / 1104 / 1092 / 1080 |
+| `Season_Time_split_solarwindow/` | `_solarwindow` | one window per season: clock hours with solar active on >= 50% of days | 1196 / 1288 / 910 / 810 |
+
+Scripts: `01a_SeasonTimeSplit_OLD_irradiance.py`, `01b_SeasonTimeSplit_12h.py`, `01c_SeasonTimeSplit_solar_window.py`
+(one per rule) and `01d_SeasonTimeSplit_compare.py`; comparison tables in `Season_Time_split_comparison/`.

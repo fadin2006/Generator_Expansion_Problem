@@ -46,6 +46,19 @@ Processed Data/
 │   ├── Data_Wind_Solar_Load_Capacity_Adjusted_MW_fall_day.csv
 │   ├── Data_Wind_Solar_Load_Capacity_Adjusted_MW_fall_night.csv
 │   └── split_numeric_season_time_stats.csv
+│       (day/night rule: hour-by-hour irradiance > 1 W/m2; the ORIGINAL split)
+│
+├── Season_Time_split_12h/                (NEW 2026-10-29: fixed 12-hour day window 04:00-15:59 UTC)
+│   ├── Data_Wind_Solar_Load_Capacity_Adjusted_MW_<season>_<day|night>_12h.csv   (8 files)
+│   ├── split_numeric_season_time_stats_12h.csv
+│   └── day_window_limits_12h.csv
+│
+├── Season_Time_split_solarwindow/        (NEW 2026-10-29: one solar-derived window per season)
+│   ├── Data_Wind_Solar_Load_Capacity_Adjusted_MW_<season>_<day|night>_solarwindow.csv   (8 files)
+│   ├── split_numeric_season_time_stats_solarwindow.csv
+│   └── day_window_limits_solarwindow.csv
+│
+├── Season_Time_split_comparison/         (hours, statistics and distance bound of the three rules)
 │
 ├── Seasonal_Energy_Profile_by_Group.csv
 ├── Seasonal_Temperature_Statistics.csv

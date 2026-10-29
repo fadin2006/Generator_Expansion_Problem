@@ -1,0 +1,4 @@
+method,euclidean_bound_from_hourly_ranges,sqrt_24,columns_with_zero_range
+irradiance,4.011,4.899,4
+12h,4.274,4.899,1
+solarwindow,4.224,4.899,1

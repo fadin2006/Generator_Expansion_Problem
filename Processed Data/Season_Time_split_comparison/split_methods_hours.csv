@@ -1,0 +1,13 @@
+method,season,day_hours,night_hours,day_clock_hours,fixed_window
+irradiance,spring,1162,1046,03-16,False
+irradiance,summer,1253,955,03-16,False
+irradiance,fall,989,1195,04-16,False
+irradiance,winter,845,1315,05-15,False
+12h,spring,1104,1104,04-15,True
+12h,summer,1104,1104,04-15,True
+12h,fall,1092,1092,04-15,True
+12h,winter,1080,1080,04-15,True
+solarwindow,spring,1196,1012,04-16,True
+solarwindow,summer,1288,920,03-16,True
+solarwindow,fall,910,1274,05-14,True
+solarwindow,winter,810,1350,06-14,True

@@ -1,0 +1,5 @@
+season,method,day_start,day_end,fixed_window,poa_share_in_window,day_hours,night_hours
+winter,12h,4,15,True,1.0,1080.0,1080.0
+fall,12h,4,15,True,1.0,1092.0,1092.0
+summer,12h,4,15,True,0.9912,1104.0,1104.0
+spring,12h,4,15,True,0.9971,1104.0,1104.0

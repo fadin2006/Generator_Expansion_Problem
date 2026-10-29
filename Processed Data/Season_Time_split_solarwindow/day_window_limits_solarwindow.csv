@@ -1,0 +1,5 @@
+season,method,day_start,day_end,fixed_window,window_hours,day_share_rule,active_share_h00,active_share_h01,active_share_h02,active_share_h03,active_share_h04,active_share_h05,active_share_h06,active_share_h07,active_share_h08,active_share_h09,active_share_h10,active_share_h11,active_share_h12,active_share_h13,active_share_h14,active_share_h15,active_share_h16,active_share_h17,active_share_h18,active_share_h19,active_share_h20,active_share_h21,active_share_h22,active_share_h23,day_hours,night_hours
+winter,solarwindow,6,14,True,9,0.5,0.0,0.0,0.0,0.0,0.0,0.333,1.0,0.978,1.0,1.0,1.0,1.0,1.0,1.0,0.922,0.156,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,810.0,1350.0
+fall,solarwindow,5,14,True,10,0.5,0.0,0.0,0.0,0.0,0.462,1.0,1.0,0.978,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.418,0.011,0.0,0.0,0.0,0.0,0.0,0.0,0.0,910.0,1274.0
+summer,solarwindow,3,16,True,14,0.5,0.0,0.0,0.0,0.717,0.989,0.989,0.978,0.946,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1288.0,920.0
+spring,solarwindow,4,16,True,13,0.5,0.0,0.0,0.0,0.348,0.804,1.0,1.0,0.967,1.0,1.0,0.989,1.0,1.0,1.0,1.0,1.0,0.522,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1196.0,1012.0
