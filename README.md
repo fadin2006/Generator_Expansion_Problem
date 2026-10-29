@@ -129,6 +129,15 @@ Typical outputs:
 
 """
 
+**Alternative day/night rules (added 2026-10-29)**: `Processed Data/Season_Time_split_12h/` (fixed 12-hour window)
+and `Processed Data/Season_Time_split_solarwindow/` (one solar-derived window per season); the original
+hour-by-hour irradiance split stays in `Processed Data/Season_Time_split/`. See
+`Processed Data/Season_Time_split_comparison/README.md`.
+
+**Scaling and normalization**: which steps rescale what, and why, is documented in
+[`NOTE_Scaling_and_Normalization.md`](NOTE_Scaling_and_Normalization.md) (scenario reduction vs. bus
+assignment, load-bus mapping and DC power flow base).
+
 ### C) Gaussian Copula Scenario Sampling
 **Goal**: generate multi-year or multi-scenario synthetic samples that preserve:
 - each variable’s marginal distribution (load, wind_cf, solar_cf)
