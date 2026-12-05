@@ -1,0 +1,955 @@
+{
+ "date": "2026-12-05 03:00",
+ "purpose": "R3 / U19: physical checks of the revised solutions, mapped to the 29 submitted check categories",
+ "plans": {
+  "extended_C": {
+   "mip_run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_node_fast/gurobi_result.json",
+   "physical_checks": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_reeval_physchecks/physical_checks.json"
+  },
+  "baseline_A": {
+   "mip_run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_baseline_A/gurobi_result.json",
+   "physical_checks": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_baseline_A_physchecks/physical_checks.json"
+  },
+  "baseline_B": {
+   "mip_run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_baseline_B/gurobi_result.json",
+   "physical_checks": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_baseline_B_physchecks/physical_checks.json"
+  },
+  "baseline_C": {
+   "mip_run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_baseline_C/gurobi_result.json",
+   "physical_checks": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_baseline_C_physchecks/physical_checks.json"
+  }
+ },
+ "data_folder": "Revision_R1/data_R1c/L5c_strata_q90",
+ "method": "fixed-plan LP of each stored plan (x fixed; zonal shortage indicators relaxed), solved with Gurobi 12.0.3; activity A z per constraint row in the row order of the model builder; violation = max(lo - activity, activity - hi, 0); bounds and integrality from the LP solution",
+ "checks": [
+  {
+   "group": "Solver",
+   "no": 1,
+   "check": "solver status ok",
+   "tolerance": "status returned",
+   "values": {
+    "extended_C": {
+     "status": "optimal (within MIPGap)",
+     "result": "PASS"
+    },
+    "baseline_A": {
+     "status": "optimal (within MIPGap)",
+     "result": "PASS"
+    },
+    "baseline_B": {
+     "status": "optimal (within MIPGap)",
+     "result": "PASS"
+    },
+    "baseline_C": {
+     "status": "optimal (within MIPGap)",
+     "result": "PASS"
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "Solver",
+   "no": 2,
+   "check": "termination optimal/feasible",
+   "tolerance": "within MIPGap 0.02",
+   "values": {
+    "extended_C": {
+     "gap_pct": 1.7168884282038013,
+     "result": "PASS"
+    },
+    "baseline_A": {
+     "gap_pct": 0.0,
+     "result": "PASS"
+    },
+    "baseline_B": {
+     "gap_pct": 0.002926697145378611,
+     "result": "PASS"
+    },
+    "baseline_C": {
+     "gap_pct": 0.005760708739349488,
+     "result": "PASS"
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "Solver",
+   "no": 3,
+   "check": "incumbent exists",
+   "tolerance": "n/a",
+   "values": {
+    "extended_C": {
+     "units_built": 65,
+     "result": "PASS"
+    },
+    "baseline_A": {
+     "units_built": 49,
+     "result": "PASS"
+    },
+    "baseline_B": {
+     "units_built": 65,
+     "result": "PASS"
+    },
+    "baseline_C": {
+     "units_built": 65,
+     "result": "PASS"
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "Solver",
+   "no": 4,
+   "check": "objective value finite",
+   "tolerance": "n/a",
+   "values": {
+    "extended_C": {
+     "objective_MUSD": 21343.730619252914,
+     "result": "PASS"
+    },
+    "baseline_A": {
+     "objective_MUSD": 3098482.770184296,
+     "result": "PASS"
+    },
+    "baseline_B": {
+     "objective_MUSD": 742489.9703504042,
+     "result": "PASS"
+    },
+    "baseline_C": {
+     "objective_MUSD": 21228.55553225338,
+     "result": "PASS"
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "Solver",
+   "no": 5,
+   "check": "best bound reported",
+   "tolerance": "n/a",
+   "values": {
+    "extended_C": {
+     "bound_MUSD": 20977.28257810397,
+     "result": "PASS"
+    },
+    "baseline_A": {
+     "bound_MUSD": 3098482.770184296,
+     "result": "PASS"
+    },
+    "baseline_B": {
+     "bound_MUSD": 742468.2399176372,
+     "result": "PASS"
+    },
+    "baseline_C": {
+     "bound_MUSD": 21227.332616999596,
+     "result": "PASS"
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "Solver",
+   "no": 6,
+   "check": "relative MIP gap",
+   "tolerance": "<= 2%",
+   "values": {
+    "extended_C": {
+     "gap_pct": 1.7168884282038013,
+     "result": "PASS"
+    },
+    "baseline_A": {
+     "gap_pct": 0.0,
+     "result": "PASS"
+    },
+    "baseline_B": {
+     "gap_pct": 0.002926697145378611,
+     "result": "PASS"
+    },
+    "baseline_C": {
+     "gap_pct": 0.005760708739349488,
+     "result": "PASS"
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "Solver",
+   "no": 7,
+   "check": "runtime within limit",
+   "tolerance": "<= 21,600 s",
+   "values": {
+    "extended_C": {
+     "runtime_s": 133.2079999446869,
+     "result": "PASS"
+    },
+    "baseline_A": {
+     "runtime_s": 62.64100003242493,
+     "result": "PASS"
+    },
+    "baseline_B": {
+     "runtime_s": 194.59599995613098,
+     "result": "PASS"
+    },
+    "baseline_C": {
+     "runtime_s": 608.8840000629425,
+     "result": "PASS"
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "Solver",
+   "no": 8,
+   "check": "node count reported",
+   "tolerance": "n/a",
+   "values": {
+    "extended_C": {
+     "nodes": 1.0,
+     "result": "PASS"
+    },
+    "baseline_A": {
+     "nodes": 1.0,
+     "result": "PASS"
+    },
+    "baseline_B": {
+     "nodes": 1.0,
+     "result": "PASS"
+    },
+    "baseline_C": {
+     "nodes": 14.0,
+     "result": "PASS"
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "Solver",
+   "no": 9,
+   "check": "solver version recorded",
+   "tolerance": "n/a",
+   "values": {
+    "extended_C": {
+     "solver": "Gurobi 12.0.3",
+     "result": "PASS"
+    },
+    "baseline_A": {
+     "solver": "Gurobi 12.0.3",
+     "result": "PASS"
+    },
+    "baseline_B": {
+     "solver": "Gurobi 12.0.3",
+     "result": "PASS"
+    },
+    "baseline_C": {
+     "solver": "Gurobi 12.0.3",
+     "result": "PASS"
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "Data",
+   "no": 10,
+   "check": "scenario probabilities sum to one",
+   "tolerance": "1e-9",
+   "values": {
+    "all": {
+     "largest_error": 1.0880185641326534e-14,
+     "result": "PASS"
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "Data",
+   "no": 11,
+   "check": "scenario identifiers aligned row by row (wind, PV 110 MW, PV 150 MW, demand)",
+   "tolerance": "0 rows",
+   "values": {
+    "all": {
+     "rows_differing": 0,
+     "result": "PASS"
+    }
+   },
+   "note": "submitted run: FAIL (PV 150 MW, 147 of 156 rows); revised: one joint set"
+  },
+  {
+   "group": "Data",
+   "no": 12,
+   "check": "stage columns aligned",
+   "tolerance": "exact",
+   "values": {
+    "all": {
+     "same_order": true,
+     "result": "PASS"
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "Data",
+   "no": 13,
+   "check": "row counts aligned",
+   "tolerance": "exact",
+   "values": {
+    "all": {
+     "rows": {
+      "wind": 220,
+      "solar110": 220,
+      "solar150": 220,
+      "load": 220
+     },
+     "result": "PASS"
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "Integrality",
+   "no": 14,
+   "check": "binary integrality of the build decisions",
+   "tolerance": "1e-6",
+   "values": {
+    "extended_C": {
+     "max_distance_from_0_1": 0.0,
+     "result": "PASS"
+    },
+    "baseline_A": {
+     "max_distance_from_0_1": 0.0,
+     "result": "PASS"
+    },
+    "baseline_B": {
+     "max_distance_from_0_1": 0.0,
+     "result": "PASS"
+    },
+    "baseline_C": {
+     "max_distance_from_0_1": 0.0,
+     "result": "PASS"
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "Bounds",
+   "no": 15,
+   "check": "variable-bound violations",
+   "tolerance": "1e-4",
+   "values": {
+    "extended_C": {
+     "max_violation": 0.0,
+     "result": "PASS"
+    },
+    "baseline_A": {
+     "max_violation": 0.0,
+     "result": "PASS"
+    },
+    "baseline_B": {
+     "max_violation": 0.0,
+     "result": "PASS"
+    },
+    "baseline_C": {
+     "max_violation": 0.0,
+     "result": "PASS"
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "Objective",
+   "no": 16,
+   "check": "objective reconstruction (exact fixed-plan LP vs stored)",
+   "tolerance": "rel. 1e-6",
+   "values": {
+    "extended_C": {
+     "exact_MUSD": 21343.730619251026,
+     "stored_MUSD": 21343.730619251026,
+     "rel_diff": 0.0,
+     "result": "PASS"
+    },
+    "baseline_A": {
+     "exact_MUSD": 3098482.7701852084,
+     "stored_MUSD": 3098482.770185085,
+     "rel_diff": 3.986956372283482e-14,
+     "result": "PASS"
+    },
+    "baseline_B": {
+     "exact_MUSD": 742489.9703504052,
+     "stored_MUSD": 742489.9703504056,
+     "rel_diff": 4.932200462279281e-16,
+     "result": "PASS"
+    },
+    "baseline_C": {
+     "exact_MUSD": 21227.54560810205,
+     "stored_MUSD": 21227.5456081021,
+     "rel_diff": 2.3361657239448893e-15,
+     "result": "PASS"
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "Network",
+   "no": 17,
+   "check": "nodal-balance residual (Eq. 4)",
+   "tolerance": "0.0001",
+   "values": {
+    "extended_C": {
+     "families": [
+      "eq4"
+     ],
+     "rows": 175764,
+     "max_violation": 1.1137970545860298e-09,
+     "rows_violating_gt_1em6": 0,
+     "max_utilisation": 0,
+     "result": "PASS"
+    },
+    "baseline_A": {
+     "families": [
+      "eq4"
+     ],
+     "rows": 174600,
+     "max_violation": 3.0677114182253717e-09,
+     "rows_violating_gt_1em6": 0,
+     "max_utilisation": 0,
+     "result": "PASS"
+    },
+    "baseline_B": {
+     "families": [
+      "eq4"
+     ],
+     "rows": 175764,
+     "max_violation": 2.0770585251739249e-10,
+     "rows_violating_gt_1em6": 0,
+     "max_utilisation": 0,
+     "result": "PASS"
+    },
+    "baseline_C": {
+     "families": [
+      "eq4"
+     ],
+     "rows": 175764,
+     "max_violation": 3.2304114938597195e-10,
+     "rows_violating_gt_1em6": 0,
+     "max_utilisation": 0,
+     "result": "PASS"
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "Network",
+   "no": 18,
+   "check": "DC-flow residual (Eq. 19)",
+   "tolerance": "0.0001",
+   "values": {
+    "extended_C": {
+     "families": [
+      "eq19"
+     ],
+     "rows": 250842,
+     "max_violation": 2.86672729998827e-09,
+     "rows_violating_gt_1em6": 0,
+     "max_utilisation": 0,
+     "result": "PASS"
+    },
+    "baseline_A": {
+     "families": [
+      "eq19"
+     ],
+     "rows": 239202,
+     "max_violation": 5.012792314573744e-08,
+     "rows_violating_gt_1em6": 0,
+     "max_utilisation": 0,
+     "result": "PASS"
+    },
+    "baseline_B": {
+     "families": [
+      "eq19"
+     ],
+     "rows": 243858,
+     "max_violation": 2.7528699320100714e-09,
+     "rows_violating_gt_1em6": 0,
+     "max_utilisation": 0,
+     "result": "PASS"
+    },
+    "baseline_C": {
+     "families": [
+      "eq19"
+     ],
+     "rows": 250842,
+     "max_violation": 4.232106221024878e-08,
+     "rows_violating_gt_1em6": 0,
+     "max_utilisation": 0,
+     "result": "PASS"
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "Network",
+   "no": 19,
+   "check": "thermal-limit violation (Eq. 18)",
+   "tolerance": "0.0001",
+   "values": {
+    "extended_C": {
+     "families": [
+      "eq18"
+     ],
+     "rows": 250842,
+     "max_violation": 0.0,
+     "rows_violating_gt_1em6": 0,
+     "max_utilisation": 1.0,
+     "result": "PASS"
+    },
+    "baseline_A": {
+     "families": [
+      "eq18"
+     ],
+     "rows": 239202,
+     "max_violation": 0.0,
+     "rows_violating_gt_1em6": 0,
+     "max_utilisation": 1.0,
+     "result": "PASS"
+    },
+    "baseline_B": {
+     "families": [
+      "eq18"
+     ],
+     "rows": 243858,
+     "max_violation": 0.0,
+     "rows_violating_gt_1em6": 0,
+     "max_utilisation": 1.0,
+     "result": "PASS"
+    },
+    "baseline_C": {
+     "families": [
+      "eq18"
+     ],
+     "rows": 250842,
+     "max_violation": 0.0,
+     "rows_violating_gt_1em6": 0,
+     "max_utilisation": 1.0,
+     "result": "PASS"
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "Network",
+   "no": 20,
+   "check": "angle-limit violation (Eq. 20 and 21)",
+   "tolerance": "1e-06",
+   "values": {
+    "extended_C": {
+     "families": [
+      "eq20",
+      "eq21"
+     ],
+     "rows": 426606,
+     "max_violation": 0.0,
+     "max_utilisation": 0.35014470989792357,
+     "result": "PASS"
+    },
+    "baseline_A": {
+     "families": [
+      "eq20",
+      "eq21"
+     ],
+     "rows": 413802,
+     "max_violation": 0.0,
+     "max_utilisation": 0.4089133063940124,
+     "result": "PASS"
+    },
+    "baseline_B": {
+     "families": [
+      "eq20",
+      "eq21"
+     ],
+     "rows": 419622,
+     "max_violation": 0.0,
+     "max_utilisation": 0.43727855267193605,
+     "result": "PASS"
+    },
+    "baseline_C": {
+     "families": [
+      "eq20",
+      "eq21"
+     ],
+     "rows": 426606,
+     "max_violation": 0.0,
+     "max_utilisation": 0.36188929309973816,
+     "result": "PASS"
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "Zonal",
+   "no": 21,
+   "check": "ATC violation",
+   "tolerance": "1e-4",
+   "values": {
+    "extended_C": {
+     "families": [
+      "ATC_CorridorFlowDefinition",
+      "ATC_DirectionalLimit"
+     ],
+     "rows": 6984,
+     "max_violation": 5.684341886080801e-13,
+     "rows_violating_gt_1em6": 0,
+     "max_utilisation": 0.1951699555754773,
+     "result": "PASS"
+    },
+    "baseline_A": {
+     "result": "n/a",
+     "note": "no ATC or import limits in the baseline model"
+    },
+    "baseline_B": {
+     "result": "n/a",
+     "note": "no ATC or import limits in the baseline model"
+    },
+    "baseline_C": {
+     "result": "n/a",
+     "note": "no ATC or import limits in the baseline model"
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "Zonal",
+   "no": 22,
+   "check": "import-limit violation",
+   "tolerance": "1e-4",
+   "values": {
+    "extended_C": {
+     "families": [
+      "ATC_NetImportDefinition",
+      "ATC_ImportDependencyLimit"
+     ],
+     "rows": 4656,
+     "max_violation": 1.9895196601282805e-13,
+     "rows_violating_gt_1em6": 0,
+     "max_utilisation": 0,
+     "result": "PASS"
+    },
+    "baseline_A": {
+     "result": "n/a",
+     "note": "no ATC or import limits in the baseline model"
+    },
+    "baseline_B": {
+     "result": "n/a",
+     "note": "no ATC or import limits in the baseline model"
+    },
+    "baseline_C": {
+     "result": "n/a",
+     "note": "no ATC or import limits in the baseline model"
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "PWL",
+   "no": 23,
+   "check": "PWL generation decomposition residual",
+   "tolerance": "1e-4",
+   "values": {
+    "extended_C": {
+     "families": [
+      "PWL_ExistingGenerationDecomposition",
+      "PWL_CandidateGenerationDecomposition",
+      "PWL_ExistingSegmentBound",
+      "PWL_CandidateSegmentBound"
+     ],
+     "rows": 142008,
+     "max_violation": 5.684341886080802e-14,
+     "rows_violating_gt_1em6": 0,
+     "max_utilisation": 0,
+     "result": "PASS"
+    },
+    "baseline_A": {
+     "result": "n/a",
+     "note": "baseline model has no PWL segments"
+    },
+    "baseline_B": {
+     "result": "n/a",
+     "note": "baseline model has no PWL segments"
+    },
+    "baseline_C": {
+     "result": "n/a",
+     "note": "baseline model has no PWL segments"
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "PWL",
+   "no": 24,
+   "check": "PWL shedding decomposition residual",
+   "tolerance": "1e-4",
+   "values": {
+    "extended_C": {
+     "families": [
+      "PWL_LoadSheddingDecomposition",
+      "PWL_LoadSheddingSegmentBound"
+     ],
+     "rows": 703056,
+     "max_violation": 0.0,
+     "rows_violating_gt_1em6": 0,
+     "max_utilisation": 0,
+     "result": "PASS"
+    },
+    "baseline_A": {
+     "result": "n/a",
+     "note": "baseline model has no PWL segments"
+    },
+    "baseline_B": {
+     "result": "n/a",
+     "note": "baseline model has no PWL segments"
+    },
+    "baseline_C": {
+     "result": "n/a",
+     "note": "baseline model has no PWL segments"
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "Physical",
+   "no": 25,
+   "check": "U <= P_D (no phantom shedding)",
+   "tolerance": "1e-4",
+   "values": {
+    "extended_C": {
+     "families": [
+      "PHYS_LoadSheddingDemandBound"
+     ],
+     "rows": 175764,
+     "max_violation": 0.0,
+     "rows_violating_gt_1em6": 0,
+     "max_utilisation": 0,
+     "result": "PASS"
+    },
+    "baseline_A": {
+     "families": [
+      "eq22"
+     ],
+     "rows": 174600,
+     "max_violation": 0.0,
+     "rows_violating_gt_1em6": 0,
+     "max_utilisation": 0,
+     "result": "PASS"
+    },
+    "baseline_B": {
+     "families": [
+      "eq22"
+     ],
+     "rows": 175764,
+     "max_violation": 0.0,
+     "rows_violating_gt_1em6": 0,
+     "max_utilisation": 0,
+     "result": "PASS"
+    },
+    "baseline_C": {
+     "families": [
+      "eq22"
+     ],
+     "rows": 175764,
+     "max_violation": 0.0,
+     "rows_violating_gt_1em6": 0,
+     "max_utilisation": 0,
+     "result": "PASS"
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "Investment",
+   "no": 26,
+   "check": "investment-stage consistency (Eq. 3; x equal over stages)",
+   "tolerance": "1e-6",
+   "values": {
+    "extended_C": {
+     "families": [
+      "eq3"
+     ],
+     "rows": 609,
+     "max_violation": 0.0,
+     "rows_violating_gt_1em6": 0,
+     "max_utilisation": 0,
+     "x_constant_over_stages_in_mip": true,
+     "result": "PASS"
+    },
+    "baseline_A": {
+     "families": [
+      "eq3"
+     ],
+     "rows": 609,
+     "max_violation": 0.0,
+     "rows_violating_gt_1em6": 0,
+     "max_utilisation": 0,
+     "x_constant_over_stages_in_mip": true,
+     "result": "PASS"
+    },
+    "baseline_B": {
+     "families": [
+      "eq3"
+     ],
+     "rows": 609,
+     "max_violation": 0.0,
+     "rows_violating_gt_1em6": 0,
+     "max_utilisation": 0,
+     "x_constant_over_stages_in_mip": true,
+     "result": "PASS"
+    },
+    "baseline_C": {
+     "families": [
+      "eq3"
+     ],
+     "rows": 609,
+     "max_violation": 0.0,
+     "rows_violating_gt_1em6": 0,
+     "max_utilisation": 0,
+     "x_constant_over_stages_in_mip": true,
+     "result": "PASS"
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "Reporting",
+   "no": 27,
+   "check": "reported vs model build decisions",
+   "tolerance": "exact",
+   "values": {
+    "extended_C": {
+     "units_mip": 65,
+     "units_reeval": 65,
+     "result": "PASS"
+    },
+    "baseline_A": {
+     "units_mip": 49,
+     "units_reeval": 49,
+     "result": "PASS"
+    },
+    "baseline_B": {
+     "units_mip": 65,
+     "units_reeval": 65,
+     "result": "PASS"
+    },
+    "baseline_C": {
+     "units_mip": 65,
+     "units_reeval": 65,
+     "result": "PASS"
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "Reporting",
+   "no": 28,
+   "check": "reported vs objective costs (cost terms sum to the objective)",
+   "tolerance": "rel. 1e-6",
+   "values": {
+    "extended_C": {
+     "sum_event_penalties_minus_u_seg_USD": 2.384185791015625e-07,
+     "operating_and_penalty_rel_diff": 0.0,
+     "result": "PASS"
+    },
+    "baseline_A": {
+     "sum_of_cost_terms_MUSD": 3098482.770185213,
+     "objective_MUSD": 3098482.7701852084,
+     "rel_diff": 1.4182848755158065e-15,
+     "result": "PASS"
+    },
+    "baseline_B": {
+     "sum_of_cost_terms_MUSD": 742489.9703504035,
+     "objective_MUSD": 742489.9703504052,
+     "rel_diff": 2.3016935490636658e-15,
+     "result": "PASS"
+    },
+    "baseline_C": {
+     "sum_of_cost_terms_MUSD": 21227.545608102067,
+     "objective_MUSD": 21227.54560810205,
+     "rel_diff": 7.188202227522753e-16,
+     "result": "PASS"
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "Reliability",
+   "no": 29,
+   "check": "model vs realized reliability indicators",
+   "tolerance": "reported",
+   "values": {
+    "extended_C": {
+     "REL_rows_max_violation": 0.0,
+     "event_ENS_minus_EENS_MWh": 3.637978807091713e-12,
+     "in_sample_EENS_MWh": 18655.598540034967,
+     "in_sample_LOLE_h": 200.56899999945378,
+     "out_of_sample_unserved_MWh": 36851.01569299321,
+     "out_of_sample_hours": 386,
+     "result": "done"
+    },
+    "baseline_A": {
+     "REL_rows_max_violation": 0.0,
+     "in_sample_EENS_MWh": 103092440.38877665,
+     "in_sample_LOLE_h": 8759.999999999996,
+     "result": "done"
+    },
+    "baseline_B": {
+     "REL_rows_max_violation": 0.0,
+     "in_sample_EENS_MWh": 24235484.514761608,
+     "in_sample_LOLE_h": 8759.999999999996,
+     "result": "done"
+    },
+    "baseline_C": {
+     "REL_rows_max_violation": 0.0,
+     "in_sample_EENS_MWh": 13179.11471881454,
+     "in_sample_LOLE_h": 200.56899999945378,
+     "result": "done"
+    }
+   },
+   "note": ""
+  },
+  {
+   "group": "Data",
+   "no": "6r",
+   "check": "PV 150 MW = PV 110 MW x 150/110 on every path (revised check 6)",
+   "tolerance": "1e-3 MW (files store 3 decimals)",
+   "values": {
+    "all": {
+     "max_abs_diff_MW": 0.000727272727274908,
+     "files_rounded_to_3_decimals": true,
+     "result": "PASS"
+    }
+   },
+   "note": "the stored CSV values are rounded to 0.001 MW, so the ratio holds to the rounding (largest difference 7.3e-04 MW), not to 1e-9 as Table S6 row 6 states"
+  },
+  {
+   "group": "Data",
+   "no": "8r",
+   "check": "night solar zero (revised check 8)",
+   "tolerance": "exact",
+   "values": {
+    "all": {
+     "max_night_solar_MW": 0.0,
+     "result": "PASS"
+    }
+   },
+   "note": ""
+  }
+ ],
+ "result_counts": {
+  "PASS": 90,
+  "done": 4,
+  "n/a": 12
+ },
+ "largest_physical_residual_by_plan": {
+  "extended_C": 2.86672729998827e-09,
+  "baseline_A": 5.012792314573744e-08,
+  "baseline_B": 2.7528699320100714e-09,
+  "baseline_C": 4.232106221024878e-08
+ },
+ "proposed_sentence": "All 29 check categories of the submitted audit are now recorded for the extended plan and Designs A, B and C; the largest residual of any network, PWL, bound or U <= P_D row is 5.0e-08 (tolerance 1e-4), and no check fails. The ATC, import and PWL rows apply to the extended model only."
+}

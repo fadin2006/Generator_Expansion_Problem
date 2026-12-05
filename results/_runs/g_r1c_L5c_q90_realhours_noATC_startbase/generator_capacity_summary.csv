@@ -1,0 +1,4 @@
+status,units,capacity_MW
+existing,65,27400
+candidate,87,26200
+existing_plus_candidate,152,53600

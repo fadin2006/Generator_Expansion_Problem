@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-05 02:42",
+ "purpose": "R6 / U49: old vs new baseline B and C plans, both evaluated in the real-hours baseline model",
+ "designs": {
+  "B": {
+   "old_plan_run": "g_r1c_L5c_q90_realhours_baseline_B_fix_oldplan",
+   "new_run": "g_r1c_L5c_q90_realhours_baseline_B",
+   "units_old": 66,
+   "units_new": 65,
+   "MW_old": 15938.0,
+   "MW_new": 15236.0,
+   "units_differing": [
+    {
+     "unit": "ccgt_6",
+     "tech": "ccgt",
+     "bus": 137,
+     "MW": 702.0,
+     "old": 0,
+     "new": 1
+    },
+    {
+     "unit": "ccgt_7",
+     "tech": "ccgt",
+     "bus": 137,
+     "MW": 702.0,
+     "old": 1,
+     "new": 0
+    },
+    {
+     "unit": "ccgt_9",
+     "tech": "ccgt",
+     "bus": 181,
+     "MW": 702.0,
+     "old": 1,
+     "new": 0
+    }
+   ],
+   "old_plan_exact_MUSD": 742490.5056292632,
+   "new_plan_exact_MUSD": 742489.9703504056,
+   "old_minus_new_MUSD": 0.5352788576856256,
+   "old_minus_new_rel": 7.209240246477805e-07,
+   "new_run_gap_abs_MUSD": 21.730432766967773,
+   "new_run_gap_pct": 0.002926697145378611,
+   "classification": "tie",
+   "EENS_old_plan_MWh": 24235471.049485482,
+   "EENS_new_plan_MWh": 24235484.514761604,
+   "EENS_pct_old_plan": 11.270059012826493,
+   "EENS_pct_new_plan": 11.27006527449379
+  },
+  "C": {
+   "old_plan_run": "g_r1c_L5c_q90_realhours_baseline_C_fix_oldplan",
+   "new_run": "g_r1c_L5c_q90_realhours_baseline_C",
+   "units_old": 65,
+   "units_new": 65,
+   "MW_old": 18241.0,
+   "MW_new": 18241.0,
+   "units_differing": [
+    {
+     "unit": "ccgt_7",
+     "tech": "ccgt",
+     "bus": 137,
+     "MW": 702.0,
+     "old": 0,
+     "new": 1
+    },
+    {
+     "unit": "ccgt_9",
+     "tech": "ccgt",
+     "bus": 181,
+     "MW": 702.0,
+     "old": 1,
+     "new": 0
+    }
+   ],
+   "old_plan_exact_MUSD": 21227.545608102013,
+   "new_plan_exact_MUSD": 21227.5456081021,
+   "old_minus_new_MUSD": -8.731149137020111e-11,
+   "old_minus_new_rel": -4.113122307313577e-15,
+   "new_run_gap_abs_MUSD": 1.2229152537841796,
+   "new_run_gap_pct": 0.005760708739349488,
+   "classification": "tie",
+   "EENS_old_plan_MWh": 13179.114718815805,
+   "EENS_new_plan_MWh": 13179.114718818979,
+   "EENS_pct_old_plan": 0.006128595574420148,
+   "EENS_pct_new_plan": 0.006128595574421624
+  }
+ },
+ "proposed_sentence": "With the real stage hours, Design B builds 65 units (15,236 MW, one 702 MW CCGT fewer in Z2) and Design C moves one CCGT from bus 181 to bus 137 in the same zone. Evaluated in the real-hours model, the earlier Design B plan costs 0.535 M USD more and the earlier Design C plan costs the same (difference below 0.001 M USD); both differences are below 1e-6 of the objective and inside the achieved gaps (21.7 and 1.2 M USD), so both changes are ties."
+}

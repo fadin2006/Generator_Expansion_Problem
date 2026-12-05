@@ -1,0 +1,1729 @@
+{
+ "date": "2026-12-05 04:23",
+ "decision": "J3 decision 26 (candidate 5 Dec ~03:40): controlled factorial siting x network (R1-C4a, R1-C4b, R2-C6a-d, R2-C20)",
+ "formulation": "baseline (notebook 09 R1, loose reliability layer), real stage hours, L5c q90 scenarios (220), Gurobi 12.0.3, MIPGap 1e-4, Threads 6, exact re-evaluation",
+ "wrapper": "code/model_B1/solve_gurobi_r1c_factorial_rh_v01.py (design_paths in memory: siting files of S; network, load map and ATC folder of N)",
+ "runnable": {
+  "sA_nA": {
+   "runnable": true,
+   "missing_buses": []
+  },
+  "sA_nB": {
+   "runnable": true,
+   "missing_buses": []
+  },
+  "sA_nC": {
+   "runnable": true,
+   "missing_buses": []
+  },
+  "sB_nA": {
+   "runnable": false,
+   "missing_buses": [
+    9049,
+    9050
+   ]
+  },
+  "sB_nB": {
+   "runnable": true,
+   "missing_buses": []
+  },
+  "sB_nC": {
+   "runnable": true,
+   "missing_buses": []
+  },
+  "sC_nA": {
+   "runnable": false,
+   "missing_buses": [
+    9049,
+    9050
+   ]
+  },
+  "sC_nB": {
+   "runnable": true,
+   "missing_buses": []
+  },
+  "sC_nC": {
+   "runnable": true,
+   "missing_buses": []
+  }
+ },
+ "validation": {
+  "run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_sA_nA",
+  "reproduces_stored_design_A": true,
+  "objective_exact_diff_MUSD": 0.0,
+  "EENS_diff_MWh": 0.0
+ },
+ "F1": {
+  "sA_nA": {
+   "status": "done",
+   "run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_baseline_A",
+   "physical_checks": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_baseline_A_physchecks/physical_checks.json",
+   "siting": "A",
+   "network": "A",
+   "files": "stored Design A run",
+   "mip_start": "_runs/g_r1c_L5c_q90_realhours_baseline_C/gurobi_result.json",
+   "fixed_plan": null,
+   "status_gurobi": "optimal (within MIPGap)",
+   "objective_MIP_MUSD": 3098482.770184296,
+   "bound_MUSD": 3098482.770184296,
+   "gap": 0.0,
+   "gap_above_1e4": false,
+   "objective_exact_MUSD": 3098482.770185085,
+   "runtime_s": 62.64100003242493,
+   "nodes": 1.0,
+   "units": 49,
+   "MW": 8600.0,
+   "by_technology": {
+    "wind": {
+     "units": 25,
+     "MW": 5000.0
+    },
+    "solar": {
+     "units": 24,
+     "MW": 3600.0
+    }
+   },
+   "by_zone": {
+    "2": {
+     "units": 49,
+     "MW": 8600.0
+    }
+   },
+   "expected_demand_MWh": 215042982.66675454,
+   "EENS_MWh": 103092440.38877243,
+   "EENS_pct": 47.94038806117733,
+   "EENS_by_zone_MWh": {
+    "1": 41483863.25549741,
+    "2": 44889158.36315192,
+    "3": 15503517.170477632,
+    "9": 1215901.599645464
+   },
+   "EENS_pct_by_zone": {
+    "1": 69.23475029219514,
+    "2": 50.85842837046352,
+    "3": 23.616697632331036,
+    "9": 99.99999999999996
+   },
+   "LOLE_h": 8759.999999999996,
+   "LOLE_zonal_h": {
+    "1": 8759.999999999996,
+    "2": 8759.999999999996,
+    "3": 8759.999999999996,
+    "9": 8759.999999999996
+   },
+   "renewable_share_pct": 27.788246088990814,
+   "line_stage_node_pairs_at_limit": 3786,
+   "line_stage_node_pairs": 239202,
+   "max_physical_violation": 5.012792314573744e-08
+  },
+  "sA_nB": {
+   "status": "done",
+   "run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_sA_nB",
+   "physical_checks": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_sA_nB/physical_checks.json",
+   "siting": "A",
+   "network": "B",
+   "files": {
+    "gen_map": "DesignA_generator_bus_mapping.csv",
+    "network": "DesignB_network_ieee300.xls",
+    "load_map": "DesignsBC_load_bus_mapping.csv"
+   },
+   "mip_start": "_runs/g_r1c_L5c_q90_realhours_baseline_A/gurobi_result.json",
+   "fixed_plan": null,
+   "status_gurobi": "optimal (within MIPGap)",
+   "objective_MIP_MUSD": 3065237.005179501,
+   "bound_MUSD": 3065237.005179501,
+   "gap": 0.0,
+   "gap_above_1e4": false,
+   "objective_exact_MUSD": 3065237.005179177,
+   "runtime_s": 114.62199997901917,
+   "nodes": 1.0,
+   "units": 54,
+   "MW": 12110.0,
+   "by_technology": {
+    "ccgt": {
+     "units": 5,
+     "MW": 3510.0
+    },
+    "wind": {
+     "units": 25,
+     "MW": 5000.0
+    },
+    "solar": {
+     "units": 24,
+     "MW": 3600.0
+    }
+   },
+   "by_zone": {
+    "3": {
+     "units": 5,
+     "MW": 3510.0
+    },
+    "2": {
+     "units": 49,
+     "MW": 8600.0
+    }
+   },
+   "expected_demand_MWh": 215042982.66675454,
+   "EENS_MWh": 101965454.68047331,
+   "EENS_pct": 47.41631343464298,
+   "EENS_by_zone_MWh": {
+    "1": 35351336.72656352,
+    "2": 51494077.40962326,
+    "3": 13904138.944639951,
+    "9": 1215901.59964661
+   },
+   "EENS_pct_by_zone": {
+    "1": 58.9998321921546,
+    "2": 58.3416562693169,
+    "3": 21.18034518765883,
+    "9": 99.99999999999999
+   },
+   "LOLE_h": 8759.999999999996,
+   "LOLE_zonal_h": {
+    "1": 8759.999999999996,
+    "2": 8759.999999999996,
+    "3": 8759.999999999996,
+    "9": 8759.999999999996
+   },
+   "renewable_share_pct": 27.511294896665685,
+   "line_stage_node_pairs_at_limit": 3035,
+   "line_stage_node_pairs": 243858,
+   "max_physical_violation": 1.7310118209934444e-05,
+   "starts": [
+    {
+     "run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_sA_nB",
+     "start": "_runs/g_r1c_L5c_q90_realhours_baseline_A/gurobi_result.json",
+     "objective_MIP_MUSD": 3065237.005179501,
+     "bound_MUSD": 3065237.005179501,
+     "gap": 0.0,
+     "EENS_pct": 47.41631343464298,
+     "MW": 12110.0
+    }
+   ],
+   "best_bound_all_starts_MUSD": 3065237.005179501,
+   "gap_to_best_bound": 0.0
+  },
+  "sA_nC": {
+   "status": "done",
+   "run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_sA_nC",
+   "physical_checks": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_sA_nC/physical_checks.json",
+   "siting": "A",
+   "network": "C",
+   "files": {
+    "gen_map": "DesignA_generator_bus_mapping.csv",
+    "network": "DesignC_network_ieee300.xls",
+    "load_map": "DesignsBC_load_bus_mapping.csv"
+   },
+   "mip_start": "_runs/g_r1c_L5c_q90_realhours_baseline_A/gurobi_result.json",
+   "fixed_plan": null,
+   "status_gurobi": "optimal (within MIPGap)",
+   "objective_MIP_MUSD": 2717053.8466339796,
+   "bound_MUSD": 2717053.8466339647,
+   "gap": 5.391294514883173e-15,
+   "gap_above_1e4": false,
+   "objective_exact_MUSD": 2717053.8466341086,
+   "runtime_s": 73.08299994468689,
+   "nodes": 1.0,
+   "units": 54,
+   "MW": 12110.0,
+   "by_technology": {
+    "ccgt": {
+     "units": 5,
+     "MW": 3510.0
+    },
+    "wind": {
+     "units": 25,
+     "MW": 5000.0
+    },
+    "solar": {
+     "units": 24,
+     "MW": 3600.0
+    }
+   },
+   "by_zone": {
+    "3": {
+     "units": 5,
+     "MW": 3510.0
+    },
+    "2": {
+     "units": 49,
+     "MW": 8600.0
+    }
+   },
+   "expected_demand_MWh": 215042982.66675454,
+   "EENS_MWh": 90344653.47809857,
+   "EENS_pct": 42.01236997261282,
+   "EENS_by_zone_MWh": {
+    "1": 41014123.85424546,
+    "2": 45393457.44353972,
+    "3": 2721170.5806668173,
+    "9": 1215901.59964661
+   },
+   "EENS_pct_by_zone": {
+    "1": 68.45077581155323,
+    "2": 51.429788128448656,
+    "3": 4.145192481354169,
+    "9": 99.99999999999999
+   },
+   "LOLE_h": 8759.999999999996,
+   "LOLE_zonal_h": {
+    "1": 8759.999999999996,
+    "2": 8759.999999999996,
+    "3": 8759.999999999996,
+    "9": 8759.999999999996
+   },
+   "renewable_share_pct": 24.947481164001044,
+   "line_stage_node_pairs_at_limit": 2487,
+   "line_stage_node_pairs": 250842,
+   "max_physical_violation": 7.433868915995845e-07,
+   "starts": [
+    {
+     "run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_sA_nC",
+     "start": "_runs/g_r1c_L5c_q90_realhours_baseline_A/gurobi_result.json",
+     "objective_MIP_MUSD": 2717053.8466339796,
+     "bound_MUSD": 2717053.8466339647,
+     "gap": 5.391294514883173e-15,
+     "EENS_pct": 42.01236997261282,
+     "MW": 12110.0
+    }
+   ],
+   "best_bound_all_starts_MUSD": 2717053.8466339647,
+   "gap_to_best_bound": 5.4843083850943735e-15
+  },
+  "sB_nA": {
+   "status": "NOT RUNNABLE",
+   "reason": "siting B uses buses [9049, 9050], which network A does not have (300-bus network); no data patched"
+  },
+  "sB_nB": {
+   "status": "done",
+   "run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_baseline_B",
+   "physical_checks": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_baseline_B_physchecks/physical_checks.json",
+   "siting": "B",
+   "network": "B",
+   "files": "stored Design B run",
+   "mip_start": "_runs/g_r1c_L5c_q90_realhours_baseline_C/gurobi_result.json",
+   "fixed_plan": null,
+   "status_gurobi": "optimal (within MIPGap)",
+   "objective_MIP_MUSD": 742489.9703504042,
+   "bound_MUSD": 742468.2399176372,
+   "gap": 2.9266971453786108e-05,
+   "gap_above_1e4": false,
+   "objective_exact_MUSD": 742489.9703504056,
+   "runtime_s": 194.59599995613098,
+   "nodes": 1.0,
+   "units": 65,
+   "MW": 15236.0,
+   "by_technology": {
+    "conv_ct": {
+     "units": 3,
+     "MW": 300.0
+    },
+    "adv_ct": {
+     "units": 6,
+     "MW": 1422.0
+    },
+    "ccgt": {
+     "units": 7,
+     "MW": 4914.0
+    },
+    "wind": {
+     "units": 25,
+     "MW": 5000.0
+    },
+    "solar": {
+     "units": 24,
+     "MW": 3600.0
+    }
+   },
+   "by_zone": {
+    "9": {
+     "units": 2,
+     "MW": 250.0
+    },
+    "2": {
+     "units": 26,
+     "MW": 6130.0
+    },
+    "3": {
+     "units": 17,
+     "MW": 4680.0
+    },
+    "1": {
+     "units": 20,
+     "MW": 4176.0
+    }
+   },
+   "expected_demand_MWh": 215042982.66675454,
+   "EENS_MWh": 24235484.514761604,
+   "EENS_pct": 11.27006527449379,
+   "EENS_by_zone_MWh": {
+    "1": 1158172.433567792,
+    "2": 14016470.368674539,
+    "3": 9060841.712519271,
+    "9": 0.0
+   },
+   "EENS_pct_by_zone": {
+    "1": 1.9329390500454082,
+    "2": 15.880352411274673,
+    "3": 13.802491180935586,
+    "9": 0.0
+   },
+   "LOLE_h": 8759.999999999996,
+   "LOLE_zonal_h": {
+    "1": 6714.413999999539,
+    "2": 8759.999999999996,
+    "3": 8759.999999999996,
+    "9": 0.0
+   },
+   "renewable_share_pct": 16.21430314868685,
+   "line_stage_node_pairs_at_limit": 4634,
+   "line_stage_node_pairs": 243858,
+   "max_physical_violation": 7.706694304943085e-08
+  },
+  "sB_nC": {
+   "status": "done",
+   "run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_sB_nC",
+   "physical_checks": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_sB_nC/physical_checks.json",
+   "siting": "B",
+   "network": "C",
+   "files": {
+    "gen_map": "DesignB_generator_bus_mapping.csv",
+    "network": "DesignC_network_ieee300.xls",
+    "load_map": "DesignsBC_load_bus_mapping.csv"
+   },
+   "mip_start": "_runs/g_r1c_L5c_q90_realhours_baseline_B/gurobi_result.json",
+   "fixed_plan": null,
+   "status_gurobi": "optimal (within MIPGap)",
+   "objective_MIP_MUSD": 30451.157662622063,
+   "bound_MUSD": 30448.21851174186,
+   "gap": 9.652016888050769e-05,
+   "gap_above_1e4": false,
+   "objective_exact_MUSD": 30451.157662631784,
+   "runtime_s": 204.20700001716614,
+   "nodes": 1.0,
+   "units": 68,
+   "MW": 18409.0,
+   "by_technology": {
+    "conv_ct": {
+     "units": 2,
+     "MW": 200.0
+    },
+    "adv_ct": {
+     "units": 5,
+     "MW": 1185.0
+    },
+    "ccgt": {
+     "units": 12,
+     "MW": 8424.0
+    },
+    "wind": {
+     "units": 25,
+     "MW": 5000.0
+    },
+    "solar": {
+     "units": 24,
+     "MW": 3600.0
+    }
+   },
+   "by_zone": {
+    "2": {
+     "units": 25,
+     "MW": 5893.0
+    },
+    "3": {
+     "units": 20,
+     "MW": 6321.0
+    },
+    "1": {
+     "units": 22,
+     "MW": 6045.0
+    },
+    "9": {
+     "units": 1,
+     "MW": 150.0
+    }
+   },
+   "expected_demand_MWh": 215042982.66675454,
+   "EENS_MWh": 332020.71236202354,
+   "EENS_pct": 0.1543973712811386,
+   "EENS_by_zone_MWh": {
+    "1": 5797.765255406437,
+    "2": 313258.80024521874,
+    "3": 12964.146861398302,
+    "9": 0.0
+   },
+   "EENS_pct_by_zone": {
+    "1": 0.009676216200940706,
+    "2": 0.3549153255405196,
+    "3": 0.019748443731840905,
+    "9": 0.0
+   },
+   "LOLE_h": 1196.4979999987154,
+   "LOLE_zonal_h": {
+    "1": 200.56899999945378,
+    "2": 1196.4979999987154,
+    "3": 200.56899999945378,
+    "9": 0.0
+   },
+   "renewable_share_pct": 14.461237756817539,
+   "line_stage_node_pairs_at_limit": 1631,
+   "line_stage_node_pairs": 250842,
+   "max_physical_violation": 1.1371563743978186e-06,
+   "starts": [
+    {
+     "run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_sB_nC",
+     "start": "_runs/g_r1c_L5c_q90_realhours_baseline_B/gurobi_result.json",
+     "objective_MIP_MUSD": 30451.157662622063,
+     "bound_MUSD": 30448.21851174186,
+     "gap": 9.652016888050769e-05,
+     "EENS_pct": 0.1543973712811386,
+     "MW": 18409.0
+    },
+    {
+     "run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_sB_nC_startN",
+     "start": "_runs/g_r1c_L5c_q90_realhours_baseline_C/gurobi_result.json",
+     "objective_MIP_MUSD": 30451.15766263992,
+     "bound_MUSD": 30448.218511741587,
+     "gap": 9.6520169475872e-05,
+     "EENS_pct": 0.1543973712811347,
+     "MW": 18409.0
+    }
+   ],
+   "best_bound_all_starts_MUSD": 30448.21851174186,
+   "gap_to_best_bound": 9.652016888052156e-05
+  },
+  "sC_nA": {
+   "status": "NOT RUNNABLE",
+   "reason": "siting C uses buses [9049, 9050], which network A does not have (300-bus network); no data patched"
+  },
+  "sC_nB": {
+   "status": "done",
+   "run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_sC_nB",
+   "physical_checks": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_sC_nB/physical_checks.json",
+   "siting": "C",
+   "network": "B",
+   "files": {
+    "gen_map": "DesignC_generator_bus_mapping.csv",
+    "network": "DesignB_network_ieee300.xls",
+    "load_map": "DesignsBC_load_bus_mapping.csv"
+   },
+   "mip_start": "_runs/g_r1c_L5c_q90_realhours_baseline_C/gurobi_result.json",
+   "fixed_plan": null,
+   "status_gurobi": "optimal (within MIPGap)",
+   "objective_MIP_MUSD": 320440.7025815498,
+   "bound_MUSD": 320411.30124725157,
+   "gap": 9.175280812129461e-05,
+   "gap_above_1e4": false,
+   "objective_exact_MUSD": 320440.70258155,
+   "runtime_s": 1724.909999847412,
+   "nodes": 173.0,
+   "units": 71,
+   "MW": 20690.0,
+   "by_technology": {
+    "coal": {
+     "units": 4,
+     "MW": 3120.0
+    },
+    "conv_ct": {
+     "units": 3,
+     "MW": 300.0
+    },
+    "adv_ct": {
+     "units": 4,
+     "MW": 948.0
+    },
+    "ccgt": {
+     "units": 11,
+     "MW": 7722.0
+    },
+    "wind": {
+     "units": 25,
+     "MW": 5000.0
+    },
+    "solar": {
+     "units": 24,
+     "MW": 3600.0
+    }
+   },
+   "by_zone": {
+    "3": {
+     "units": 18,
+     "MW": 6390.0
+    },
+    "2": {
+     "units": 30,
+     "MW": 9172.0
+    },
+    "9": {
+     "units": 2,
+     "MW": 250.0
+    },
+    "1": {
+     "units": 21,
+     "MW": 4878.0
+    }
+   },
+   "expected_demand_MWh": 215042982.66675454,
+   "EENS_MWh": 9994149.448151877,
+   "EENS_pct": 4.647512475977652,
+   "EENS_by_zone_MWh": {
+    "1": 273018.60910094564,
+    "2": 670310.2111154452,
+    "3": 9050820.627935484,
+    "9": 0.0
+   },
+   "EENS_pct_by_zone": {
+    "1": 0.4556560971621595,
+    "2": 0.7594467150003196,
+    "3": 13.787225940025348,
+    "9": 0.0
+   },
+   "LOLE_h": 8759.999999999996,
+   "LOLE_zonal_h": {
+    "1": 1528.6939999983276,
+    "2": 3617.3439999985358,
+    "3": 8759.999999999996,
+    "9": 0.0
+   },
+   "renewable_share_pct": 15.126263072492671,
+   "line_stage_node_pairs_at_limit": 3863,
+   "line_stage_node_pairs": 243858,
+   "max_physical_violation": 7.02857505530119e-08,
+   "starts": [
+    {
+     "run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_sC_nB",
+     "start": "_runs/g_r1c_L5c_q90_realhours_baseline_C/gurobi_result.json",
+     "objective_MIP_MUSD": 320440.7025815498,
+     "bound_MUSD": 320411.30124725157,
+     "gap": 9.175280812129461e-05,
+     "EENS_pct": 4.647512475977652,
+     "MW": 20690.0
+    },
+    {
+     "run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_sC_nB_startN",
+     "start": "_runs/g_r1c_L5c_q90_realhours_baseline_B/gurobi_result.json",
+     "objective_MIP_MUSD": 320440.90216831176,
+     "bound_MUSD": 320410.69458553515,
+     "gap": 9.426881079227762e-05,
+     "EENS_pct": 4.647512475977652,
+     "MW": 20690.0
+    }
+   ],
+   "best_bound_all_starts_MUSD": 320411.30124725157,
+   "gap_to_best_bound": 9.175280812139746e-05
+  },
+  "sC_nC": {
+   "status": "done",
+   "run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_baseline_C",
+   "physical_checks": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_baseline_C_physchecks/physical_checks.json",
+   "siting": "C",
+   "network": "C",
+   "files": "stored Design C run",
+   "mip_start": "_runs/g_r1c_L5c_q90_realhours_node_fast/gurobi_result.json",
+   "fixed_plan": null,
+   "status_gurobi": "optimal (within MIPGap)",
+   "objective_MIP_MUSD": 21228.55553225338,
+   "bound_MUSD": 21227.332616999596,
+   "gap": 5.760708739349488e-05,
+   "gap_above_1e4": false,
+   "objective_exact_MUSD": 21227.5456081021,
+   "runtime_s": 608.8840000629425,
+   "nodes": 14.0,
+   "units": 65,
+   "MW": 18241.0,
+   "by_technology": {
+    "coal": {
+     "units": 1,
+     "MW": 780.0
+    },
+    "conv_ct": {
+     "units": 2,
+     "MW": 200.0
+    },
+    "adv_ct": {
+     "units": 1,
+     "MW": 237.0
+    },
+    "ccgt": {
+     "units": 12,
+     "MW": 8424.0
+    },
+    "wind": {
+     "units": 25,
+     "MW": 5000.0
+    },
+    "solar": {
+     "units": 24,
+     "MW": 3600.0
+    }
+   },
+   "by_zone": {
+    "2": {
+     "units": 26,
+     "MW": 6673.0
+    },
+    "3": {
+     "units": 17,
+     "MW": 5610.0
+    },
+    "1": {
+     "units": 21,
+     "MW": 5808.0
+    },
+    "9": {
+     "units": 1,
+     "MW": 150.0
+    }
+   },
+   "expected_demand_MWh": 215042982.66675454,
+   "EENS_MWh": 13179.114718818979,
+   "EENS_pct": 0.006128595574421624,
+   "EENS_by_zone_MWh": {
+    "1": 5471.069940636371,
+    "2": 7009.73389941425,
+    "3": 698.3108787683587,
+    "9": 0.0
+   },
+   "EENS_pct_by_zone": {
+    "1": 0.009130976033688034,
+    "2": 0.00794187421683135,
+    "3": 0.0010637455163171356,
+    "9": 0.0
+   },
+   "LOLE_h": 200.56899999945378,
+   "LOLE_zonal_h": {
+    "1": 200.56899999945378,
+    "2": 84.03999999979081,
+    "3": 116.52899999966297,
+    "9": 0.0
+   },
+   "renewable_share_pct": 14.443425221226954,
+   "line_stage_node_pairs_at_limit": 1072,
+   "line_stage_node_pairs": 250842,
+   "max_physical_violation": 7.28759914636612e-08
+  }
+ },
+ "F2": {
+  "sA_nA": {
+   "status": "done",
+   "run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_F2_Cplan_sA_nA",
+   "physical_checks": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_F2_Cplan_sA_nA/physical_checks.json",
+   "siting": "A",
+   "network": "A",
+   "files": {
+    "gen_map": "DesignA_generator_bus_mapping.csv",
+    "network": "DesignA_network_ieee300.xls",
+    "load_map": "DesignA_load_bus_mapping.csv"
+   },
+   "mip_start": null,
+   "fixed_plan": "_runs/g_r1c_L5c_q90_realhours_baseline_C/gurobi_result.json",
+   "status_gurobi": "optimal (within MIPGap)",
+   "objective_MIP_MUSD": 3099836.989954191,
+   "bound_MUSD": 3099836.98995246,
+   "gap": 5.584025988655551e-13,
+   "gap_above_1e4": false,
+   "objective_exact_MUSD": 3099836.9899543016,
+   "runtime_s": 51.40900015830994,
+   "nodes": 1.0,
+   "units": 65,
+   "MW": 18241.0,
+   "by_technology": {
+    "coal": {
+     "units": 1,
+     "MW": 780.0
+    },
+    "conv_ct": {
+     "units": 2,
+     "MW": 200.0
+    },
+    "adv_ct": {
+     "units": 1,
+     "MW": 237.0
+    },
+    "ccgt": {
+     "units": 12,
+     "MW": 8424.0
+    },
+    "wind": {
+     "units": 25,
+     "MW": 5000.0
+    },
+    "solar": {
+     "units": 24,
+     "MW": 3600.0
+    }
+   },
+   "by_zone": {
+    "3": {
+     "units": 16,
+     "MW": 9641.0
+    },
+    "2": {
+     "units": 49,
+     "MW": 8600.0
+    }
+   },
+   "expected_demand_MWh": 215042982.66675454,
+   "EENS_MWh": 103080286.78897399,
+   "EENS_pct": 47.93473635394758,
+   "EENS_by_zone_MWh": {
+    "1": 41470061.93783607,
+    "2": 44890966.80245105,
+    "3": 15503356.449041404,
+    "9": 1215901.599645464
+   },
+   "EENS_pct_by_zone": {
+    "1": 69.21171649767844,
+    "2": 50.860477292383884,
+    "3": 23.616452803398303,
+    "9": 99.99999999999996
+   },
+   "LOLE_h": 8759.999999999996,
+   "LOLE_zonal_h": {
+    "1": 8759.999999999996,
+    "2": 8759.999999999996,
+    "3": 8759.999999999996,
+    "9": 8759.999999999996
+   },
+   "renewable_share_pct": 27.78522966267653,
+   "line_stage_node_pairs_at_limit": 3786,
+   "line_stage_node_pairs": 239202,
+   "max_physical_violation": 1.180021595814651e-05
+  },
+  "sA_nB": {
+   "status": "done",
+   "run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_F2_Cplan_sA_nB",
+   "physical_checks": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_F2_Cplan_sA_nB/physical_checks.json",
+   "siting": "A",
+   "network": "B",
+   "files": {
+    "gen_map": "DesignA_generator_bus_mapping.csv",
+    "network": "DesignB_network_ieee300.xls",
+    "load_map": "DesignsBC_load_bus_mapping.csv"
+   },
+   "mip_start": null,
+   "fixed_plan": "_runs/g_r1c_L5c_q90_realhours_baseline_C/gurobi_result.json",
+   "status_gurobi": "optimal (within MIPGap)",
+   "objective_MIP_MUSD": 3066440.4338789796,
+   "bound_MUSD": 3066440.4338788996,
+   "gap": 2.6114358562218324e-14,
+   "gap_above_1e4": false,
+   "objective_exact_MUSD": 3066440.433879213,
+   "runtime_s": 77.09099984169006,
+   "nodes": 1.0,
+   "units": 65,
+   "MW": 18241.0,
+   "by_technology": {
+    "coal": {
+     "units": 1,
+     "MW": 780.0
+    },
+    "conv_ct": {
+     "units": 2,
+     "MW": 200.0
+    },
+    "adv_ct": {
+     "units": 1,
+     "MW": 237.0
+    },
+    "ccgt": {
+     "units": 12,
+     "MW": 8424.0
+    },
+    "wind": {
+     "units": 25,
+     "MW": 5000.0
+    },
+    "solar": {
+     "units": 24,
+     "MW": 3600.0
+    }
+   },
+   "by_zone": {
+    "3": {
+     "units": 16,
+     "MW": 9641.0
+    },
+    "2": {
+     "units": 49,
+     "MW": 8600.0
+    }
+   },
+   "expected_demand_MWh": 215042982.66675454,
+   "EENS_MWh": 101965454.6804741,
+   "EENS_pct": 47.41631343464335,
+   "EENS_by_zone_MWh": {
+    "1": 35351248.471376956,
+    "2": 51494165.664810605,
+    "3": 13904138.944639951,
+    "9": 1215901.59964661
+   },
+   "EENS_pct_by_zone": {
+    "1": 58.999684898114836,
+    "2": 58.341756260501576,
+    "3": 21.18034518765883,
+    "9": 99.99999999999999
+   },
+   "LOLE_h": 8759.999999999996,
+   "LOLE_zonal_h": {
+    "1": 8759.999999999996,
+    "2": 8759.999999999996,
+    "3": 8759.999999999996,
+    "9": 8759.999999999996
+   },
+   "renewable_share_pct": 27.51129489666568,
+   "line_stage_node_pairs_at_limit": 3032,
+   "line_stage_node_pairs": 243858,
+   "max_physical_violation": 1.1318656902403745e-05
+  },
+  "sA_nC": {
+   "status": "done",
+   "run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_F2_Cplan_sA_nC",
+   "physical_checks": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_F2_Cplan_sA_nC/physical_checks.json",
+   "siting": "A",
+   "network": "C",
+   "files": {
+    "gen_map": "DesignA_generator_bus_mapping.csv",
+    "network": "DesignC_network_ieee300.xls",
+    "load_map": "DesignsBC_load_bus_mapping.csv"
+   },
+   "mip_start": null,
+   "fixed_plan": "_runs/g_r1c_L5c_q90_realhours_baseline_C/gurobi_result.json",
+   "status_gurobi": "optimal (within MIPGap)",
+   "objective_MIP_MUSD": 2718257.1432488784,
+   "bound_MUSD": 2718257.1432488784,
+   "gap": 0.0,
+   "gap_above_1e4": false,
+   "objective_exact_MUSD": 2718257.1432485906,
+   "runtime_s": 68.43099999427795,
+   "nodes": 1.0,
+   "units": 65,
+   "MW": 18241.0,
+   "by_technology": {
+    "coal": {
+     "units": 1,
+     "MW": 780.0
+    },
+    "conv_ct": {
+     "units": 2,
+     "MW": 200.0
+    },
+    "adv_ct": {
+     "units": 1,
+     "MW": 237.0
+    },
+    "ccgt": {
+     "units": 12,
+     "MW": 8424.0
+    },
+    "wind": {
+     "units": 25,
+     "MW": 5000.0
+    },
+    "solar": {
+     "units": 24,
+     "MW": 3600.0
+    }
+   },
+   "by_zone": {
+    "3": {
+     "units": 16,
+     "MW": 9641.0
+    },
+    "2": {
+     "units": 49,
+     "MW": 8600.0
+    }
+   },
+   "expected_demand_MWh": 215042982.66675454,
+   "EENS_MWh": 90344655.63876489,
+   "EENS_pct": 42.01237097737303,
+   "EENS_by_zone_MWh": {
+    "1": 41014123.34153736,
+    "2": 45393460.11691416,
+    "3": 2721170.580666778,
+    "9": 1215901.59964661
+   },
+   "EENS_pct_by_zone": {
+    "1": 68.45077495586585,
+    "2": 51.42979115732306,
+    "3": 4.145192481354109,
+    "9": 99.99999999999999
+   },
+   "LOLE_h": 8759.999999999996,
+   "LOLE_zonal_h": {
+    "1": 8759.999999999996,
+    "2": 8759.999999999996,
+    "3": 8759.999999999996,
+    "9": 8759.999999999996
+   },
+   "renewable_share_pct": 24.947481596272922,
+   "line_stage_node_pairs_at_limit": 2487,
+   "line_stage_node_pairs": 250842,
+   "max_physical_violation": 1.5221686453514849e-06
+  },
+  "sB_nA": {
+   "status": "NOT RUNNABLE",
+   "reason": "siting B uses buses [9049, 9050], which network A does not have (300-bus network); no data patched"
+  },
+  "sB_nB": {
+   "status": "done",
+   "run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_F2_Cplan_sB_nB",
+   "physical_checks": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_F2_Cplan_sB_nB/physical_checks.json",
+   "siting": "B",
+   "network": "B",
+   "files": {
+    "gen_map": "DesignB_generator_bus_mapping.csv",
+    "network": "DesignB_network_ieee300.xls",
+    "load_map": "DesignsBC_load_bus_mapping.csv"
+   },
+   "mip_start": null,
+   "fixed_plan": "_runs/g_r1c_L5c_q90_realhours_baseline_C/gurobi_result.json",
+   "status_gurobi": "optimal (within MIPGap)",
+   "objective_MIP_MUSD": 743782.9923305719,
+   "bound_MUSD": 743782.9923305693,
+   "gap": 3.446538289975675e-15,
+   "gap_above_1e4": false,
+   "objective_exact_MUSD": 743782.9923305727,
+   "runtime_s": 64.23199987411499,
+   "nodes": 1.0,
+   "units": 65,
+   "MW": 18241.0,
+   "by_technology": {
+    "coal": {
+     "units": 1,
+     "MW": 780.0
+    },
+    "conv_ct": {
+     "units": 2,
+     "MW": 200.0
+    },
+    "adv_ct": {
+     "units": 1,
+     "MW": 237.0
+    },
+    "ccgt": {
+     "units": 12,
+     "MW": 8424.0
+    },
+    "wind": {
+     "units": 25,
+     "MW": 5000.0
+    },
+    "solar": {
+     "units": 24,
+     "MW": 3600.0
+    }
+   },
+   "by_zone": {
+    "2": {
+     "units": 26,
+     "MW": 6673.0
+    },
+    "3": {
+     "units": 17,
+     "MW": 5610.0
+    },
+    "1": {
+     "units": 21,
+     "MW": 5808.0
+    },
+    "9": {
+     "units": 1,
+     "MW": 150.0
+    }
+   },
+   "expected_demand_MWh": 215042982.66675454,
+   "EENS_MWh": 24257041.74878213,
+   "EENS_pct": 11.280089890853365,
+   "EENS_by_zone_MWh": {
+    "1": 1087204.8909250912,
+    "2": 14109042.41036589,
+    "3": 9060794.447491148,
+    "9": 0.0
+   },
+   "EENS_pct_by_zone": {
+    "1": 1.8144973305880874,
+    "2": 15.985234496908399,
+    "3": 13.802419181539225,
+    "9": 0.0
+   },
+   "LOLE_h": 8759.999999999996,
+   "LOLE_zonal_h": {
+    "1": 6714.413999999539,
+    "2": 8759.999999999996,
+    "3": 8759.999999999996,
+    "9": 0.0
+   },
+   "renewable_share_pct": 16.216135230892572,
+   "line_stage_node_pairs_at_limit": 4741,
+   "line_stage_node_pairs": 243858,
+   "max_physical_violation": 9.709037840366364e-08
+  },
+  "sB_nC": {
+   "status": "done",
+   "run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_F2_Cplan_sB_nC",
+   "physical_checks": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_F2_Cplan_sB_nC/physical_checks.json",
+   "siting": "B",
+   "network": "C",
+   "files": {
+    "gen_map": "DesignB_generator_bus_mapping.csv",
+    "network": "DesignC_network_ieee300.xls",
+    "load_map": "DesignsBC_load_bus_mapping.csv"
+   },
+   "mip_start": null,
+   "fixed_plan": "_runs/g_r1c_L5c_q90_realhours_baseline_C/gurobi_result.json",
+   "status_gurobi": "optimal (within MIPGap)",
+   "objective_MIP_MUSD": 30945.390759643375,
+   "bound_MUSD": 30945.390759643375,
+   "gap": 0.0,
+   "gap_above_1e4": false,
+   "objective_exact_MUSD": 30945.39075965257,
+   "runtime_s": 68.32099986076355,
+   "nodes": 1.0,
+   "units": 65,
+   "MW": 18241.0,
+   "by_technology": {
+    "coal": {
+     "units": 1,
+     "MW": 780.0
+    },
+    "conv_ct": {
+     "units": 2,
+     "MW": 200.0
+    },
+    "adv_ct": {
+     "units": 1,
+     "MW": 237.0
+    },
+    "ccgt": {
+     "units": 12,
+     "MW": 8424.0
+    },
+    "wind": {
+     "units": 25,
+     "MW": 5000.0
+    },
+    "solar": {
+     "units": 24,
+     "MW": 3600.0
+    }
+   },
+   "by_zone": {
+    "2": {
+     "units": 26,
+     "MW": 6673.0
+    },
+    "3": {
+     "units": 17,
+     "MW": 5610.0
+    },
+    "1": {
+     "units": 21,
+     "MW": 5808.0
+    },
+    "9": {
+     "units": 1,
+     "MW": 150.0
+    }
+   },
+   "expected_demand_MWh": 215042982.66675454,
+   "EENS_MWh": 337553.54660669866,
+   "EENS_pct": 0.15697026818577703,
+   "EENS_by_zone_MWh": {
+    "1": 8349.877635042189,
+    "2": 314015.1490597632,
+    "3": 15188.519911893318,
+    "9": 0.0
+   },
+   "EENS_pct_by_zone": {
+    "1": 0.013935579950003298,
+    "2": 0.3557722520994098,
+    "3": 0.023136858449443548,
+    "9": 0.0
+   },
+   "LOLE_h": 1196.4979999987154,
+   "LOLE_zonal_h": {
+    "1": 200.56899999945378,
+    "2": 1196.4979999987154,
+    "3": 200.56899999945378,
+    "9": 0.0
+   },
+   "renewable_share_pct": 14.463731387767398,
+   "line_stage_node_pairs_at_limit": 1629,
+   "line_stage_node_pairs": 250842,
+   "max_physical_violation": 8.448066068922344e-08
+  },
+  "sC_nA": {
+   "status": "NOT RUNNABLE",
+   "reason": "siting C uses buses [9049, 9050], which network A does not have (300-bus network); no data patched"
+  },
+  "sC_nB": {
+   "status": "done",
+   "run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_F2_Cplan_sC_nB",
+   "physical_checks": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_F2_Cplan_sC_nB/physical_checks.json",
+   "siting": "C",
+   "network": "B",
+   "files": {
+    "gen_map": "DesignC_generator_bus_mapping.csv",
+    "network": "DesignB_network_ieee300.xls",
+    "load_map": "DesignsBC_load_bus_mapping.csv"
+   },
+   "mip_start": null,
+   "fixed_plan": "_runs/g_r1c_L5c_q90_realhours_baseline_C/gurobi_result.json",
+   "status_gurobi": "optimal (within MIPGap)",
+   "objective_MIP_MUSD": 482771.3699295294,
+   "bound_MUSD": 482771.36992952594,
+   "gap": 7.079891151165249e-15,
+   "gap_above_1e4": false,
+   "objective_exact_MUSD": 482771.36992953,
+   "runtime_s": 67.47900009155273,
+   "nodes": 1.0,
+   "units": 65,
+   "MW": 18241.0,
+   "by_technology": {
+    "coal": {
+     "units": 1,
+     "MW": 780.0
+    },
+    "conv_ct": {
+     "units": 2,
+     "MW": 200.0
+    },
+    "adv_ct": {
+     "units": 1,
+     "MW": 237.0
+    },
+    "ccgt": {
+     "units": 12,
+     "MW": 8424.0
+    },
+    "wind": {
+     "units": 25,
+     "MW": 5000.0
+    },
+    "solar": {
+     "units": 24,
+     "MW": 3600.0
+    }
+   },
+   "by_zone": {
+    "2": {
+     "units": 26,
+     "MW": 6673.0
+    },
+    "3": {
+     "units": 17,
+     "MW": 5610.0
+    },
+    "1": {
+     "units": 21,
+     "MW": 5808.0
+    },
+    "9": {
+     "units": 1,
+     "MW": 150.0
+    }
+   },
+   "expected_demand_MWh": 215042982.66675454,
+   "EENS_MWh": 15495623.293469165,
+   "EENS_pct": 7.2058260638442935,
+   "EENS_by_zone_MWh": {
+    "1": 348903.4401793262,
+    "2": 6091378.198522587,
+    "3": 9055341.65476725,
+    "9": 0.0
+   },
+   "EENS_pct_by_zone": {
+    "1": 0.5823045555835414,
+    "2": 6.901397421642156,
+    "3": 13.794112875583226,
+    "9": 0.0
+   },
+   "LOLE_h": 8759.999999999996,
+   "LOLE_zonal_h": {
+    "1": 2665.164999998664,
+    "2": 8759.999999999996,
+    "3": 8759.999999999996,
+    "9": 0.0
+   },
+   "renewable_share_pct": 15.504142113409028,
+   "line_stage_node_pairs_at_limit": 3659,
+   "line_stage_node_pairs": 243858,
+   "max_physical_violation": 8.725328370928764e-08
+  },
+  "sC_nC": {
+   "status": "done",
+   "run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_F2_Cplan_sC_nC",
+   "physical_checks": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_F2_Cplan_sC_nC/physical_checks.json",
+   "siting": "C",
+   "network": "C",
+   "files": {
+    "gen_map": "DesignC_generator_bus_mapping.csv",
+    "network": "DesignC_network_ieee300.xls",
+    "load_map": "DesignsBC_load_bus_mapping.csv"
+   },
+   "mip_start": null,
+   "fixed_plan": "_runs/g_r1c_L5c_q90_realhours_baseline_C/gurobi_result.json",
+   "status_gurobi": "optimal (within MIPGap)",
+   "objective_MIP_MUSD": 21227.545608102173,
+   "bound_MUSD": 21227.54560810173,
+   "gap": 2.0845786459815866e-14,
+   "gap_above_1e4": false,
+   "objective_exact_MUSD": 21227.545608102082,
+   "runtime_s": 55.45599985122681,
+   "nodes": 1.0,
+   "units": 65,
+   "MW": 18241.0,
+   "by_technology": {
+    "coal": {
+     "units": 1,
+     "MW": 780.0
+    },
+    "conv_ct": {
+     "units": 2,
+     "MW": 200.0
+    },
+    "adv_ct": {
+     "units": 1,
+     "MW": 237.0
+    },
+    "ccgt": {
+     "units": 12,
+     "MW": 8424.0
+    },
+    "wind": {
+     "units": 25,
+     "MW": 5000.0
+    },
+    "solar": {
+     "units": 24,
+     "MW": 3600.0
+    }
+   },
+   "by_zone": {
+    "2": {
+     "units": 26,
+     "MW": 6673.0
+    },
+    "3": {
+     "units": 17,
+     "MW": 5610.0
+    },
+    "1": {
+     "units": 21,
+     "MW": 5808.0
+    },
+    "9": {
+     "units": 1,
+     "MW": 150.0
+    }
+   },
+   "expected_demand_MWh": 215042982.66675454,
+   "EENS_MWh": 13179.1147188145,
+   "EENS_pct": 0.006128595574419542,
+   "EENS_by_zone_MWh": {
+    "1": 5471.069940635628,
+    "2": 7009.73389941031,
+    "3": 698.3108787685643,
+    "9": 0.0
+   },
+   "EENS_pct_by_zone": {
+    "1": 0.009130976033686795,
+    "2": 0.007941874216826884,
+    "3": 0.0010637455163174487,
+    "9": 0.0
+   },
+   "LOLE_h": 200.56899999945378,
+   "LOLE_zonal_h": {
+    "1": 200.56899999945378,
+    "2": 84.03999999979081,
+    "3": 116.52899999966297,
+    "9": 0.0
+   },
+   "renewable_share_pct": 14.443425221226908,
+   "line_stage_node_pairs_at_limit": 1056,
+   "line_stage_node_pairs": 250842,
+   "max_physical_violation": 1.4526438008033438e-07
+  }
+ },
+ "F2_fixed_set": {
+  "source": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_baseline_C/gurobi_result.json",
+  "units": 65,
+  "MW": 18241.0,
+  "note": "unit names are per-technology counters with equal capacity per technology in every siting; the same names sit at the buses of each siting"
+ },
+ "F3": {
+  "F1": {
+   "EENS_pct": {
+    "A_to_C_via_networks_A_C": {
+     "start": "siting A, network A",
+     "end": "siting C, network C",
+     "quantity": "EENS_pct",
+     "cells": {
+      "AA": 47.94038806117733,
+      "CA": null,
+      "AC": 42.01236997261282,
+      "CC": 0.006128595574421624
+     },
+     "total_change": -47.934259465602906,
+     "order_network_first": {
+      "network effect at siting A": -5.928018088564514,
+      "siting effect at network C": -42.00624137703839
+     },
+     "status": "one order only: cell CA is NOT RUNNABLE"
+    },
+    "A_to_C_sitings_on_networks_B_C": {
+     "start": "siting A, network B",
+     "end": "siting C, network C",
+     "quantity": "EENS_pct",
+     "cells": {
+      "AB": 47.41631343464298,
+      "CB": 4.647512475977652,
+      "AC": 42.01236997261282,
+      "CC": 0.006128595574421624
+     },
+     "total_change": -47.410184839068556,
+     "order_network_first": {
+      "network effect at siting A": -5.403943462030163,
+      "siting effect at network C": -42.00624137703839
+     },
+     "order_siting_first": {
+      "siting effect at network B": -42.76880095866533,
+      "network effect at siting C": -4.641383880403231
+     },
+     "interaction": 0.762559581626931,
+     "shapley_siting": -42.38752116785186,
+     "shapley_network": -5.022663671216697,
+     "status": "complete 2x2"
+    },
+    "B_to_C_sitings_on_networks_B_C": {
+     "start": "siting B, network B",
+     "end": "siting C, network C",
+     "quantity": "EENS_pct",
+     "cells": {
+      "BB": 11.27006527449379,
+      "CB": 4.647512475977652,
+      "BC": 0.1543973712811386,
+      "CC": 0.006128595574421624
+     },
+     "total_change": -11.263936678919368,
+     "order_network_first": {
+      "network effect at siting B": -11.115667903212652,
+      "siting effect at network C": -0.14826877570671695
+     },
+     "order_siting_first": {
+      "siting effect at network B": -6.622552798516138,
+      "network effect at siting C": -4.641383880403231
+     },
+     "interaction": 6.474284022809421,
+     "shapley_siting": -3.385410787111428,
+     "shapley_network": -7.878525891807941,
+     "status": "complete 2x2"
+    },
+    "A_to_B_sitings_on_networks_B_C": {
+     "start": "siting A, network B",
+     "end": "siting B, network C",
+     "quantity": "EENS_pct",
+     "cells": {
+      "AB": 47.41631343464298,
+      "BB": 11.27006527449379,
+      "AC": 42.01236997261282,
+      "BC": 0.1543973712811386
+     },
+     "total_change": -47.261916063361845,
+     "order_network_first": {
+      "network effect at siting A": -5.403943462030163,
+      "siting effect at network C": -41.85797260133168
+     },
+     "order_siting_first": {
+      "siting effect at network B": -36.14624816014919,
+      "network effect at siting B": -11.115667903212652
+     },
+     "interaction": -5.71172444118249,
+     "shapley_siting": -39.00211038074043,
+     "shapley_network": -8.259805682621408,
+     "status": "complete 2x2"
+    }
+   },
+   "EENS_MWh": {
+    "A_to_C_via_networks_A_C": {
+     "start": "siting A, network A",
+     "end": "siting C, network C",
+     "quantity": "EENS_MWh",
+     "cells": {
+      "AA": 103092440.38877243,
+      "CA": null,
+      "AC": 90344653.47809857,
+      "CC": 13179.114718818979
+     },
+     "total_change": -103079261.2740536,
+     "order_network_first": {
+      "network effect at siting A": -12747786.910673857,
+      "siting effect at network C": -90331474.36337975
+     },
+     "status": "one order only: cell CA is NOT RUNNABLE"
+    },
+    "A_to_C_sitings_on_networks_B_C": {
+     "start": "siting A, network B",
+     "end": "siting C, network C",
+     "quantity": "EENS_MWh",
+     "cells": {
+      "AB": 101965454.68047331,
+      "CB": 9994149.448151877,
+      "AC": 90344653.47809857,
+      "CC": 13179.114718818979
+     },
+     "total_change": -101952275.56575449,
+     "order_network_first": {
+      "network effect at siting A": -11620801.202374741,
+      "siting effect at network C": -90331474.36337975
+     },
+     "order_siting_first": {
+      "siting effect at network B": -91971305.23232144,
+      "network effect at siting C": -9980970.333433058
+     },
+     "interaction": 1639830.8689416796,
+     "shapley_siting": -91151389.7978506,
+     "shapley_network": -10800885.7679039,
+     "status": "complete 2x2"
+    },
+    "B_to_C_sitings_on_networks_B_C": {
+     "start": "siting B, network B",
+     "end": "siting C, network C",
+     "quantity": "EENS_MWh",
+     "cells": {
+      "BB": 24235484.514761604,
+      "CB": 9994149.448151877,
+      "BC": 332020.71236202354,
+      "CC": 13179.114718818979
+     },
+     "total_change": -24222305.400042787,
+     "order_network_first": {
+      "network effect at siting B": -23903463.80239958,
+      "siting effect at network C": -318841.59764320456
+     },
+     "order_siting_first": {
+      "siting effect at network B": -14241335.066609727,
+      "network effect at siting C": -9980970.333433058
+     },
+     "interaction": 13922493.468966523,
+     "shapley_siting": -7280088.332126466,
+     "shapley_network": -16942217.06791632,
+     "status": "complete 2x2"
+    },
+    "A_to_B_sitings_on_networks_B_C": {
+     "start": "siting A, network B",
+     "end": "siting B, network C",
+     "quantity": "EENS_MWh",
+     "cells": {
+      "AB": 101965454.68047331,
+      "BB": 24235484.514761604,
+      "AC": 90344653.47809857,
+      "BC": 332020.71236202354
+     },
+     "total_change": -101633433.96811129,
+     "order_network_first": {
+      "network effect at siting A": -11620801.202374741,
+      "siting effect at network C": -90012632.76573655
+     },
+     "order_siting_first": {
+      "siting effect at network B": -77729970.1657117,
+      "network effect at siting B": -23903463.80239958
+     },
+     "interaction": -12282662.600024834,
+     "shapley_siting": -83871301.46572413,
+     "shapley_network": -17762132.50238716,
+     "status": "complete 2x2"
+    }
+   }
+  },
+  "F2": {
+   "EENS_pct": {
+    "A_to_C_via_networks_A_C": {
+     "start": "siting A, network A",
+     "end": "siting C, network C",
+     "quantity": "EENS_pct",
+     "cells": {
+      "AA": 47.93473635394758,
+      "CA": null,
+      "AC": 42.01237097737303,
+      "CC": 0.006128595574419542
+     },
+     "total_change": -47.92860775837316,
+     "order_network_first": {
+      "network effect at siting A": -5.922365376574547,
+      "siting effect at network C": -42.006242381798614
+     },
+     "status": "one order only: cell CA is NOT RUNNABLE"
+    },
+    "A_to_C_sitings_on_networks_B_C": {
+     "start": "siting A, network B",
+     "end": "siting C, network C",
+     "quantity": "EENS_pct",
+     "cells": {
+      "AB": 47.41631343464335,
+      "CB": 7.2058260638442935,
+      "AC": 42.01237097737303,
+      "CC": 0.006128595574419542
+     },
+     "total_change": -47.41018483906893,
+     "order_network_first": {
+      "network effect at siting A": -5.403942457270318,
+      "siting effect at network C": -42.006242381798614
+     },
+     "order_siting_first": {
+      "siting effect at network B": -40.21048737079906,
+      "network effect at siting C": -7.199697468269874
+     },
+     "interaction": -1.7957550109995566,
+     "shapley_siting": -41.108364876298836,
+     "shapley_network": -6.301819962770097,
+     "status": "complete 2x2"
+    },
+    "B_to_C_sitings_on_networks_B_C": {
+     "start": "siting B, network B",
+     "end": "siting C, network C",
+     "quantity": "EENS_pct",
+     "cells": {
+      "BB": 11.280089890853365,
+      "CB": 7.2058260638442935,
+      "BC": 0.15697026818577703,
+      "CC": 0.006128595574419542
+     },
+     "total_change": -11.273961295278944,
+     "order_network_first": {
+      "network effect at siting B": -11.123119622667588,
+      "siting effect at network C": -0.15084167261135747
+     },
+     "order_siting_first": {
+      "siting effect at network B": -4.074263827009071,
+      "network effect at siting C": -7.199697468269874
+     },
+     "interaction": 3.9234221543977137,
+     "shapley_siting": -2.1125527498102143,
+     "shapley_network": -9.161408545468731,
+     "status": "complete 2x2"
+    },
+    "A_to_B_sitings_on_networks_B_C": {
+     "start": "siting A, network B",
+     "end": "siting B, network C",
+     "quantity": "EENS_pct",
+     "cells": {
+      "AB": 47.41631343464335,
+      "BB": 11.280089890853365,
+      "AC": 42.01237097737303,
+      "BC": 0.15697026818577703
+     },
+     "total_change": -47.25934316645757,
+     "order_network_first": {
+      "network effect at siting A": -5.403942457270318,
+      "siting effect at network C": -41.85540070918725
+     },
+     "order_siting_first": {
+      "siting effect at network B": -36.13622354378998,
+      "network effect at siting B": -11.123119622667588
+     },
+     "interaction": -5.719177165397269,
+     "shapley_siting": -38.995812126488616,
+     "shapley_network": -8.263531039968953,
+     "status": "complete 2x2"
+    }
+   },
+   "EENS_MWh": {
+    "A_to_C_via_networks_A_C": {
+     "start": "siting A, network A",
+     "end": "siting C, network C",
+     "quantity": "EENS_MWh",
+     "cells": {
+      "AA": 103080286.78897399,
+      "CA": null,
+      "AC": 90344655.63876489,
+      "CC": 13179.1147188145
+     },
+     "total_change": -103067107.67425518,
+     "order_network_first": {
+      "network effect at siting A": -12735631.150209099,
+      "siting effect at network C": -90331476.52404608
+     },
+     "status": "one order only: cell CA is NOT RUNNABLE"
+    },
+    "A_to_C_sitings_on_networks_B_C": {
+     "start": "siting A, network B",
+     "end": "siting C, network C",
+     "quantity": "EENS_MWh",
+     "cells": {
+      "AB": 101965454.6804741,
+      "CB": 15495623.293469165,
+      "AC": 90344655.63876489,
+      "CC": 13179.1147188145
+     },
+     "total_change": -101952275.5657553,
+     "order_network_first": {
+      "network effect at siting A": -11620799.041709214,
+      "siting effect at network C": -90331476.52404608
+     },
+     "order_siting_first": {
+      "siting effect at network B": -86469831.38700494,
+      "network effect at siting C": -15482444.17875035
+     },
+     "interaction": -3861645.1370411366,
+     "shapley_siting": -88400653.95552552,
+     "shapley_network": -13551621.610229783,
+     "status": "complete 2x2"
+    },
+    "B_to_C_sitings_on_networks_B_C": {
+     "start": "siting B, network B",
+     "end": "siting C, network C",
+     "quantity": "EENS_MWh",
+     "cells": {
+      "BB": 24257041.74878213,
+      "CB": 15495623.293469165,
+      "BC": 337553.54660669866,
+      "CC": 13179.1147188145
+     },
+     "total_change": -24243862.63406332,
+     "order_network_first": {
+      "network effect at siting B": -23919488.202175435,
+      "siting effect at network C": -324374.43188788416
+     },
+     "order_siting_first": {
+      "siting effect at network B": -8761418.455312967,
+      "network effect at siting C": -15482444.17875035
+     },
+     "interaction": 8437044.023425084,
+     "shapley_siting": -4542896.4436004255,
+     "shapley_network": -19700966.19046289,
+     "status": "complete 2x2"
+    },
+    "A_to_B_sitings_on_networks_B_C": {
+     "start": "siting A, network B",
+     "end": "siting B, network C",
+     "quantity": "EENS_MWh",
+     "cells": {
+      "AB": 101965454.6804741,
+      "BB": 24257041.74878213,
+      "AC": 90344655.63876489,
+      "BC": 337553.54660669866
+     },
+     "total_change": -101627901.1338674,
+     "order_network_first": {
+      "network effect at siting A": -11620799.041709214,
+      "siting effect at network C": -90007102.09215818
+     },
+     "order_siting_first": {
+      "siting effect at network B": -77708412.93169197,
+      "network effect at siting B": -23919488.202175435
+     },
+     "interaction": -12298689.160466224,
+     "shapley_siting": -83857757.51192507,
+     "shapley_network": -17770143.621942326,
+     "status": "complete 2x2"
+    }
+   }
+  }
+ },
+ "binding_count_note": "line-stage-node pairs at the thermal limit (|activity| >= (1 - 1e-6) x range) are counted on one optimal solution of the exact LP; the LP is degenerate, so alternative optima can give other counts (siting C, network C: 1,072 in the stored Design C check against 1,056 in the F2 run, same objective)",
+ "gap_note": "F1 gap column: gap of the selected incumbent to the best bound over its starts (dual-start rule where a cell stayed above 1e-4)",
+ "wording_limits": "Effects are measured on these three designs only; they are not general siting or network elasticities."
+}

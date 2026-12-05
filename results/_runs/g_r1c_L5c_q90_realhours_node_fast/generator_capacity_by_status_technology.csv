@@ -1,0 +1,14 @@
+status,tech,units,capacity_MW
+existing,adv_ct,10,2100
+existing,ccgt,10,9000
+existing,coal,10,7800
+existing,conv_ct,8,2400
+existing,nuclear,2,2000
+existing,solar,10,1100
+existing,wind,15,3000
+candidate,adv_ct,10,2370
+candidate,ccgt,15,10530
+candidate,coal,5,3900
+candidate,conv_ct,8,800
+candidate,solar,24,3600
+candidate,wind,25,5000

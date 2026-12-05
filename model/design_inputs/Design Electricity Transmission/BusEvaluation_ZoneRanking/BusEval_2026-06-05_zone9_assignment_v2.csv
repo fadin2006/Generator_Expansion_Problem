@@ -1,0 +1,5 @@
+bus_i,tech,type,Pmax_MW,invest_M,baseKV,Pd_model_MW,export_MVA,min_rateA_MVA,export_eff,rb,v2_total_score
+9050,Conv. CT,Existing,300,0.0,115.0,0.0,650.0,650.0,1.0,2.1667,0.468
+9049,Conv. CT,Existing,300,0.0,115.0,0.0,400.0,400.0,1.0,1.3333,0.4028
+9001,Conv. CT (min),Candidate,100,16.515,115.0,0.0,19279.0,46.0,0.0143,0.46,0.2499
+9050,Wind,Candidate,200,56.31,115.0,0.0,650.0,650.0,1.0,3.25,0.468

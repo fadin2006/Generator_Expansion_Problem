@@ -1,0 +1,109 @@
+{
+ "date": "2026-12-05 03:07",
+ "purpose": "R4 / D2: copula against independent sampling (R1-C6a, R2-C11, R3-C7b)",
+ "scenario_set": {
+  "folder": "Revision_R1/data_R1c/L5c_strata_q90_independent",
+  "switch": "R1C2_COPULA_INDEPENDENT=1 (02_GaussianCopula_Samples_R1_v02.py via run_all_v02.py)",
+  "manifest": "Revision_R1/data_R1c/L5c_strata_q90_independent/_logs/run_all_manifest.json",
+  "all_steps_ok": null,
+  "step02": {
+   "step": "02",
+   "script": "02_GaussianCopula_Samples_R1_v02.py",
+   "exit_code": 0,
+   "seconds": 14.7,
+   "log": "Dissertation Writing draft/Journal 3/Review_Round1/Revision_R1/data_R1c/L5c_strata_q90_independent/_logs/run_02.log"
+  }
+ },
+ "dual_start": {
+  "records": {
+   "startbase": {
+    "run": "g_r1c_L5c_q90_indep_realhours_startbase",
+    "objective_MUSD": 21307.049136457852,
+    "bound_MUSD": 20964.188912359194,
+    "gap_pct": 1.60913987621121,
+    "runtime_s": 130.21099996566772,
+    "nodes": 1.0,
+    "units": 65,
+    "same_plan_as_base": true
+   },
+   "startL5b": {
+    "run": "g_r1c_L5c_q90_indep_realhours_startL5b",
+    "objective_MUSD": 21498.70311556836,
+    "bound_MUSD": 21119.527333046506,
+    "gap_pct": 1.7637146784322852,
+    "runtime_s": 936.4070000648499,
+    "nodes": 4.0,
+    "units": 65,
+    "same_plan_as_base": false
+   }
+  },
+  "selected": "startbase",
+  "best_bound_MUSD": 21119.527333046506,
+  "gap_to_best_bound_pct": 0.8800927909368901
+ },
+ "plan": {
+  "units": 65,
+  "MW": 18515.0,
+  "same_as_base": true,
+  "units_differing": []
+ },
+ "cross_evaluation_MUSD": {
+  "indep_plan_indep_scen": 21307.04913645718,
+  "base_plan_indep_scen": 21307.04913645718,
+  "indep_plan_copula_scen": 21343.730619251026,
+  "base_plan_copula_scen": 21343.730619251026,
+  "indep_minus_base_under_indep": 0.0,
+  "indep_minus_base_under_copula": 0.0,
+  "achieved_gap_abs_MUSD": 342.8602240986595
+ },
+ "in_sample": {
+  "EENS_indep_scen_MWh": 17968.34152834076,
+  "LOLE_indep_scen_h": 199.3159999994129,
+  "EENS_base_copula_MWh": 18655.598540034967,
+  "LOLE_base_copula_h": 200.56899999945378
+ },
+ "out_of_sample": {
+  "unserved_MWh": 36851.01569299321,
+  "hours_with_shedding": 386,
+  "note": "same plan as the base, so the stored base test on the 8,760 h applies (the hourly test does not use the scenarios)"
+ },
+ "sources": {
+  "runs": [
+   "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_indep_realhours_startbase",
+   "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_indep_realhours_startL5b"
+  ],
+  "own": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_indep_realhours_reeval_ownplan",
+  "base_in_indep": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_indep_realhours_reeval_baseplan",
+  "indep_in_base": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_reeval_indepplan"
+ },
+ "proposed_text": {
+  "reply_R1_C6a_R2_C11_R3_C7b": "We re-ran the scenario chain with independent sampling: the copula correlation is set to zero and all other steps are unchanged. Solved from two starts, the extended model keeps the same 65 units (18,515 MW); the base-plan start gives 21,307.0 M USD and the L5b-plan start 21,498.7 M USD. Under the independent scenarios the plan costs 21,307.0 M USD with 17,968.3 MWh in-sample EENS, against 21,343.7 M USD and 18,655.6 MWh under the copula scenarios. Out of sample it is the same plan, with 36,851 MWh unserved on the 8,760 hours of 2018. Within the 2% MIP gap, the dependence structure changes the expected cost and shortfall the model sees, not the plan.",
+  "manuscript_sentence_6_4": "Sampling wind, solar and demand independently leaves the plan unchanged (65 units); it changes the in-sample EENS from 18,655.6 to 17,968.3 MWh."
+ },
+ "robustness_row": {
+  "variant": "Independent sampling",
+  "key": "independent",
+  "price_basis": "tiered base prices",
+  "weighting": "real stage hours",
+  "scenario_set": "L5c q90 independent (Sigma = I, 220 scenarios)",
+  "starts": "two: base plan 21307.0, L5b plan 21498.7 M USD",
+  "selection": "best incumbent (base-plan start)",
+  "units": 65,
+  "new_MW": 18515.0,
+  "objective_MUSD": 21307.049136457852,
+  "bound_MUSD": 20964.188912359194,
+  "gap_pct": 1.60913987621121,
+  "best_bound_all_starts_MUSD": 21119.527333046506,
+  "gap_to_best_bound_pct": 0.8800927909368901,
+  "gap_abs_MUSD": 342.8602240986595,
+  "EENS_in_sample_MWh": 17968.34152834076,
+  "LOLE_h": 199.3159999994129,
+  "oos_unserved_MWh_row_basis": 36851.01569299321,
+  "oos_basis": "tiered base prices (same plan as the base; the base test applies)",
+  "oos_unserved_MWh_tiered": 36851.01569299321,
+  "plan_vs_base": "same plan",
+  "variant_plan_minus_base_plan_at_base_prices_MUSD": 0.0,
+  "base_plan_minus_variant_plan_at_variant_prices_MUSD": 0.0,
+  "verdict": "plan unchanged; only the expected cost and shortfall under the independent scenarios differ"
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "started": "2026-12-02T23:43:28",
+ "python": "3.10.14",
+ "switches": {
+  "USE_HOURLY_MEAN": true,
+  "LIFT_ZERO_WIND": false,
+  "STOPPAGE_CORRECTION": false,
+  "WIND_MARGINAL": "mixed_empirical",
+  "SOLAR_MARGINAL": "parametric_aic",
+  "LOAD_MARGINAL": "parametric_aic",
+  "SIGMA_SCORES": "rank",
+  "N_TIE_ORDERINGS": 1,
+  "N_SAMPLES": 1000,
+  "STATE_METHOD": "zero_demand_strata",
+  "STATE_VALUE": "cluster_mean",
+  "PV_SCALING": "annual",
+  "JOINT_SET": true,
+  "PATH_PROB": "product",
+  "ALPHA": 0.03,
+  "K_MAX": 2000,
+  "DEMAND_PEAK_ADJUSTMENT": false,
+  "SEED": 20261124,
+  "LOAD_SCALE": 0.8,
+  "LOAD_SOURCE": "turkey_2018",
+  "LOAD_PEAK_MW": 44174.4,
+  "TIME_BASE": "TRT_UTC+3",
+  "CLIP_BOUND": "annual",
+  "LOAD_SCALING": "energy",
+  "LOAD_MEAN_MW": null,
+  "REDUCTION_MARGINALS": "coverage_ipf",
+  "REDUCTION_ZERO_WEIGHT": 1.0,
+  "STATE_DEMAND_QUANTILE": 0.9,
+  "REDUCTION_HIGH_WEIGHT": 1.0,
+  "CASE": "R1c_L5c_q90"
+ },
+ "steps": [
+  {
+   "step": "00",
+   "script": "00_HourlyWind_from_SCADA_R1.py",
+   "exit_code": 0,
+   "seconds": 2.2,
+   "log": "Dissertation Writing draft/Journal 3/Review_Round1/Revision_R1/data_R1c/L5c_strata_q90/_logs/run_00.log"
+  },
+  {
+   "step": "01",
+   "script": "01_DataPrep_RawToProcessed_R1.py",
+   "exit_code": 0,
+   "seconds": 1.0,
+   "log": "Dissertation Writing draft/Journal 3/Review_Round1/Revision_R1/data_R1c/L5c_strata_q90/_logs/run_01.log"
+  },
+  {
+   "step": "02",
+   "script": "02_GaussianCopula_Samples_R1.py",
+   "exit_code": 0,
+   "seconds": 12.3,
+   "log": "Dissertation Writing draft/Journal 3/Review_Round1/Revision_R1/data_R1c/L5c_strata_q90/_logs/run_02.log"
+  },
+  {
+   "step": "03",
+   "script": "03_SampleVectors_for_Reduction_R1.py",
+   "exit_code": 0,
+   "seconds": 1.0,
+   "log": "Dissertation Writing draft/Journal 3/Review_Round1/Revision_R1/data_R1c/L5c_strata_q90/_logs/run_03.log"
+  },
+  {
+   "step": "04",
+   "script": "04_ScenarioReduction_156Scenarios_R1.py",
+   "exit_code": 0,
+   "seconds": 425.3,
+   "log": "Dissertation Writing draft/Journal 3/Review_Round1/Revision_R1/data_R1c/L5c_strata_q90/_logs/run_04.log"
+  },
+  {
+   "step": "verify",
+   "script": "verify_outputs.py",
+   "exit_code": 0,
+   "seconds": 0.9,
+   "log": "Dissertation Writing draft/Journal 3/Review_Round1/Revision_R1/data_R1c/L5c_strata_q90/_logs/run_verify.log"
+  }
+ ],
+ "files_sha256": {
+  "Wind_Speed_1_year_R1.csv": "6ca133254db2432de41466586056531dbf08cfdfacbb0dfa72a0849a111ca2b6",
+  "Solar_Wind_Load_Scaled_Combined_R1.csv": "40d33603f6c4ea6ace009cf9d49cdd17ce6c61f4a307c2c34813f42ba33bb9b6",
+  "sample_vectors_split_grouped_wide_joint.csv": "6a601fc2267bf5d0759cc95bc16d3a1e1542e2f30dedf90f9b97677869841bb8",
+  "reduced_wind_8stage.csv": "18c822fefebc0a1465953099022611f0d09d1237608d7a4536131749fe743c1f",
+  "reduced_solar_8stage_110MW.csv": "db24e855658bf2ebbb2a4c85baba6e0017047702f6e174e93c052d8b1c2506d5",
+  "reduced_solar_8stage_150MW.csv": "2b9c31ac0ef38d896d7e2b570b2ee5a0eec86c0de00b2519e077735c6e580084",
+  "reduced_load_8stage.csv": "626bdc80fc64f0aed65ca09818b1a9d375bf0978b632de0f20a8208ea0792bad"
+ },
+ "finished": "2026-12-02T23:50:51",
+ "all_steps_ok": true
+}

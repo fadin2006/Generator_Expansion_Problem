@@ -1,0 +1,382 @@
+{
+ "tag": "g_r1c_L5c_q90_realhours_reeval_vollx2sbplan_baseprice",
+ "purpose": "fixed-plan LP re-evaluation (copy _vs, stage hours real, tier prices x1.0); step 9 VOLL level",
+ "stage_hours_rh": {
+  "mode": "real",
+  "hours": {
+   "2": 1162.0,
+   "3": 1046.0,
+   "4": 1253.0,
+   "5": 955.0,
+   "6": 989.0,
+   "7": 1195.0,
+   "8": 845.0,
+   "9": 1315.0
+  },
+  "flat_voll": null,
+  "voll_scale": null,
+  "tier_prices_USD_per_MWh": {
+   "1": 30000.0,
+   "2": 90000.0,
+   "3": 300000.0
+  }
+ },
+ "compare_file": null,
+ "mip_objective_of_plan_run": 21588914142.806496,
+ "mip_bound_of_plan_run": 21234816666.962082,
+ "mip_gap_of_plan_run": 0.016401819633082394,
+ "units_built": 65,
+ "plan_from": "_runs\\g_r1c_L5c_q90_realhours_voll_x2_startbase\\gurobi_result.json",
+ "units_from": "r1c_L5c_strata_q90_full_node_jointPV_realhours",
+ "data": "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round1\\Revision_R1\\data_R1c\\L5c_strata_q90",
+ "solver": "Gurobi 12.0.3",
+ "lp_parameters": {
+  "Threads": 6,
+  "Method": 2,
+  "Presolve": 2,
+  "Seed": 0
+ },
+ "model": {
+  "notebook_rows": 2231310,
+  "columns": 1381640,
+  "nonzeros": 5036904,
+  "integer_columns": 3024,
+  "stage_node_pairs": 582,
+  "scenarios": 220
+ },
+ "investment_columns_fixed": 696,
+ "y_zone_relaxed": 2328,
+ "build_seconds": 57.65059589999146,
+ "lp_seconds": 31.464631800015923,
+ "lp_status": "optimal",
+ "objective_USD": 21556211925.49321,
+ "investment_USD": 5312249700.0,
+ "operating_and_penalty_USD": 16243962225.49321,
+ "objective_breakdown_by_variable_family": {
+  "P_c": 681748061.9107808,
+  "P_j": 154583445.37157157,
+  "V": 3602336.3429999924,
+  "Y": 9519603477.748455,
+  "Z": 14014960.310118137,
+  "p_seg": 5870409943.809333,
+  "x": 5312249700.0,
+  "constant_c0": 0.0
+ },
+ "totals": {
+  "generation_TWh": 215.04298266675434,
+  "renewable_TWh": 31.1090921861653,
+  "renewable_share_pct": 14.466453078533666,
+  "CO2_Mt": 75.31176046773105,
+  "intensity_t_per_MWh": 0.35021724277531724,
+  "EENS_MWh": 0,
+  "LOLE_h": 0.0,
+  "expected_demand_MWh": 215042982.66675436
+ },
+ "checks_vs_stored": {
+  "objective_mip": {
+   "stored": 21588914142.806496,
+   "reeval": 21556211925.49321,
+   "diff": -32702217.313285828,
+   "rel_diff": -0.0015147689734169574
+  },
+  "objective_reeval_decomp": {
+   "stored": NaN,
+   "reeval": 21556211925.49321,
+   "diff": NaN,
+   "rel_diff": NaN
+  },
+  "operating_and_penalty_decomp": {
+   "stored": NaN,
+   "reeval": 16243962225.49321,
+   "diff": NaN,
+   "rel_diff": NaN
+  },
+  "TP_MWh": {
+   "stored": NaN,
+   "reeval": 215042982.66675434,
+   "diff": NaN,
+   "rel_diff": NaN
+  },
+  "RP_MWh": {
+   "stored": NaN,
+   "reeval": 31109092.1861653,
+   "diff": NaN,
+   "rel_diff": NaN
+  },
+  "TE_t": {
+   "stored": NaN,
+   "reeval": 75311760.46773104,
+   "diff": NaN,
+   "rel_diff": NaN
+  },
+  "EENS_MWh": {
+   "stored": NaN,
+   "reeval": 0,
+   "diff": NaN,
+   "rel_diff": NaN
+  },
+  "LOLE_h": {
+   "stored": NaN,
+   "reeval": 0.0,
+   "diff": NaN,
+   "rel_diff": NaN
+  }
+ },
+ "checks_family_vs_stored": {},
+ "internal_checks": {
+  "sum_dispatch_minus_TP_MWh": -1.7881393432617188e-07,
+  "sum_renewable_dispatch_minus_RP_MWh": 1.862645149230957e-08,
+  "sum_co2_by_tech_minus_TE_t": -4.470348358154297e-08,
+  "max_node_balance_error_MW": 5.311449058353901e-10,
+  "stage_generation_minus_demand_plus_EENS_MWh": {
+   "spring_day": -3.3527612686157227e-08,
+   "spring_night": -2.9802322387695312e-08,
+   "summer_day": 2.60770320892334e-08,
+   "summer_night": -5.587935447692871e-08,
+   "fall_day": -5.960464477539063e-08,
+   "fall_night": -3.3527612686157227e-08,
+   "winter_day": -3.725290298461914e-08,
+   "winter_night": -2.9802322387695312e-08
+  },
+  "sum_event_penalties_minus_u_seg_family_USD": 0.0,
+  "sum_event_ENS_minus_EENS_MWh": 0
+ },
+ "dispatch_by_tech_stage_MWh": {
+  "coal": {
+   "spring_day": 595149.6039607425,
+   "spring_night": 782486.451019964,
+   "summer_day": 2744709.627205925,
+   "summer_night": 1770783.6971326133,
+   "fall_day": 655125.4705425436,
+   "fall_night": 700654.01096388,
+   "winter_day": 2796708.4580064835,
+   "winter_night": 4463157.662318695
+  },
+  "conv_ct": {
+   "spring_day": 179412.79999956625,
+   "spring_night": 152513.59473082097,
+   "summer_day": 507599.6042613528,
+   "summer_night": 380197.3012340408,
+   "fall_day": 19297.593131596837,
+   "fall_night": 166383.45129226468,
+   "winter_day": 514029.16482224705,
+   "winter_night": 432204.6819517934
+  },
+  "adv_ct": {
+   "spring_day": 174703.21399957762,
+   "spring_night": 147812.16322211182,
+   "summer_day": 461728.210882628,
+   "summer_night": 215531.6014866425,
+   "fall_day": 2322.6553927933674,
+   "fall_night": 168208.4743236184,
+   "winter_day": 412360.27082683245,
+   "winter_night": 391002.72705101816
+  },
+  "ccgt": {
+   "spring_day": 20185858.441717707,
+   "spring_night": 17792162.4418479,
+   "summer_day": 21823857.30896733,
+   "summer_night": 16637485.72527409,
+   "fall_day": 17201341.839251474,
+   "fall_night": 19730336.6466443,
+   "winter_day": 14326705.174547806,
+   "winter_night": 19882060.41257844
+  },
+  "nuclear": {
+   "spring_day": 2323999.9999999986,
+   "spring_night": 2091999.9999999993,
+   "summer_day": 2505999.9999999995,
+   "summer_night": 1909999.9999999998,
+   "fall_day": 1977999.9999999993,
+   "fall_night": 2389999.999999999,
+   "winter_day": 1689999.9999999995,
+   "winter_night": 2629999.999999998
+  },
+  "wind": {
+   "spring_day": 2496718.936321399,
+   "spring_night": 2742767.142721167,
+   "summer_day": 2798718.6427209503,
+   "summer_night": 2396100.1570007685,
+   "fall_day": 2626140.3588003884,
+   "fall_night": 4026575.922000273,
+   "winter_day": 2144960.438400105,
+   "winter_night": 3782056.4564000126
+  },
+  "solar": {
+   "spring_day": 2165153.5108887344,
+   "spring_night": 0.0,
+   "summer_day": 2590175.1742297625,
+   "summer_night": 0.0,
+   "fall_day": 2126542.3155453918,
+   "fall_night": 0.0,
+   "winter_day": 1213183.1311363701,
+   "winter_night": 0.0
+  }
+ },
+ "dispatch_by_tech_status_MWh": {
+  "coal|existing": 8278083.914178997,
+  "coal|new": 6230691.066971851,
+  "conv_ct|existing": 2351638.191423683,
+  "conv_ct|new": 0.0,
+  "adv_ct|existing": 1778721.5935694359,
+  "adv_ct|new": 194947.72361578664,
+  "ccgt|existing": 76004876.92535156,
+  "ccgt|new": 71574931.06547748,
+  "nuclear|existing": 17519999.999999993,
+  "nuclear|new": 0.0,
+  "wind|existing": 8630264.270386893,
+  "wind|new": 14383773.78397817,
+  "solar|existing": 1894587.1372298459,
+  "solar|new": 6200466.994570413
+ },
+ "co2_by_tech_stage_t": {
+  "coal": {
+   "spring_day": 565392.1237627055,
+   "spring_night": 743362.1284689655,
+   "summer_day": 2607474.1458456283,
+   "summer_night": 1682244.5122759829,
+   "fall_day": 622369.1970154166,
+   "fall_night": 665621.3104156858,
+   "winter_day": 2656873.0351061625,
+   "winter_night": 4239999.7792027565
+  },
+  "conv_ct": {
+   "spring_day": 107647.67999973975,
+   "spring_night": 91508.15683849262,
+   "summer_day": 304559.7625568117,
+   "summer_night": 228118.3807404244,
+   "fall_day": 11578.555878958103,
+   "fall_night": 99830.0707753588,
+   "winter_day": 308417.49889334856,
+   "winter_night": 259322.80917107538
+  },
+  "adv_ct": {
+   "spring_day": 96086.76769976772,
+   "spring_night": 81296.6897721615,
+   "summer_day": 253950.51598544532,
+   "summer_night": 118542.3808176534,
+   "fall_day": 1277.460466036352,
+   "fall_night": 92514.66087799011,
+   "winter_day": 226798.1489547578,
+   "winter_night": 215051.4998780603
+  },
+  "ccgt": {
+   "spring_day": 8074343.376687089,
+   "spring_night": 7116864.976739165,
+   "summer_day": 8729542.923586944,
+   "summer_night": 6654994.29010963,
+   "fall_day": 6880536.735700571,
+   "fall_night": 7892134.658657695,
+   "winter_day": 5730682.069819139,
+   "winter_night": 7952824.165031382
+  },
+  "nuclear": {
+   "spring_day": 0.0,
+   "spring_night": 0.0,
+   "summer_day": 0.0,
+   "summer_night": 0.0,
+   "fall_day": 0.0,
+   "fall_night": 0.0,
+   "winter_day": 0.0,
+   "winter_night": 0.0
+  },
+  "wind": {
+   "spring_day": 0.0,
+   "spring_night": 0.0,
+   "summer_day": 0.0,
+   "summer_night": 0.0,
+   "fall_day": 0.0,
+   "fall_night": 0.0,
+   "winter_day": 0.0,
+   "winter_night": 0.0
+  },
+  "solar": {
+   "spring_day": 0.0,
+   "spring_night": 0.0,
+   "summer_day": 0.0,
+   "summer_night": 0.0,
+   "fall_day": 0.0,
+   "fall_night": 0.0,
+   "winter_day": 0.0,
+   "winter_night": 0.0
+  }
+ },
+ "gen_cost_by_tech_USD": {
+  "coal": 359962707.2823523,
+  "conv_ct": 119412758.99912937,
+  "adv_ct": 110794434.39183797,
+  "ccgt": 5640202750.418359,
+  "nuclear": 476368800.0,
+  "wind": 0.0,
+  "solar": 0.0
+ },
+ "expected_demand_by_stage_MWh": {
+  "spring_day": 28120996.50688776,
+  "spring_night": 23709741.793541998,
+  "summer_day": 33432788.568267923,
+  "summer_night": 23310098.48212821,
+  "fall_day": 24608770.232664242,
+  "fall_night": 27182158.505224373,
+  "winter_day": 23097946.63773988,
+  "winter_night": 31580481.94029998
+ },
+ "EENS_by_stage_MWh": {
+  "spring_day": 0,
+  "spring_night": 0,
+  "summer_day": 0,
+  "summer_night": 0,
+  "fall_day": 0,
+  "fall_night": 0,
+  "winter_day": 0,
+  "winter_night": 0
+ },
+ "EENS_by_zone_MWh": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "9": 0
+ },
+ "LOLP_system_by_stage": {
+  "spring_day": 0,
+  "spring_night": 0,
+  "summer_day": 0,
+  "summer_night": 0,
+  "fall_day": 0,
+  "fall_night": 0,
+  "winter_day": 0,
+  "winter_night": 0
+ },
+ "LOLE_zonal_h": {
+  "1": 0.0,
+  "2": 0.0,
+  "3": 0.0,
+  "9": 0.0
+ },
+ "shed_events_count": 0,
+ "shed_events_top10": [],
+ "tol_shed_MW": 0.001,
+ "emission_rates_t_per_MWh": {
+  "coal": 0.95,
+  "conv_ct": 0.6,
+  "adv_ct": 0.55,
+  "ccgt": 0.4,
+  "nuclear": 0.0,
+  "wind": 0.0,
+  "solar": 0.0
+ },
+ "load_shedding_tier_prices_USD_per_MWh": {
+  "1": 30000.0,
+  "2": 90000.0,
+  "3": 300000.0
+ },
+ "stage_hours": {
+  "spring_day": 1162.0,
+  "spring_night": 1046.0,
+  "summer_day": 1253.0,
+  "summer_night": 955.0,
+  "fall_day": 989.0,
+  "fall_night": 1195.0,
+  "winter_day": 845.0,
+  "winter_night": 1315.0
+ }
+}

@@ -1,0 +1,1 @@
+bus,zone,expected_ENS_MWh,share_pct,events,events_incident_line_at_limit,events_line_within_2_hops_at_limit,events_network_limited,largest_U_MW,min_idle_firm_capacity_MW,lines_at_limit_most_often (line:events),max_nodal_price_USD_per_MWh,binding_network_constraints_most_often (constraint:events)

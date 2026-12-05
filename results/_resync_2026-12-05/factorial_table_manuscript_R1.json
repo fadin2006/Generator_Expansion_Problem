@@ -1,0 +1,555 @@
+{
+ "date": "2026-12-05 04:23",
+ "shape": "final (v02 shape, 5 Dec 04:30): every cell present; non-finished cells have null values and final=false",
+ "source": "Revision_R1/code/model_B1/RESULTS_R1c_L5c_factorial_siting_network.json",
+ "caption_note": "EENS in % of expected demand (215.04 TWh in every cell), built capacity in MW in brackets; rows = siting, columns = network; n/a = siting buses absent from the network (not runnable, not estimated)",
+ "rows": [
+  "A",
+  "B",
+  "C"
+ ],
+ "columns": [
+  "A",
+  "B",
+  "C"
+ ],
+ "F1": {
+  "A": {
+   "A": {
+    "status": "done",
+    "final": true,
+    "eens_pct": 47.94038806117733,
+    "eens_MWh": 103092440.38877243,
+    "MW": 8600.0,
+    "units": 49,
+    "lole_h": 8759.999999999996,
+    "gap": 0.0,
+    "text": "47.940% [8,600 MW]",
+    "reason": null
+   },
+   "B": {
+    "status": "done",
+    "final": true,
+    "eens_pct": 47.41631343464298,
+    "eens_MWh": 101965454.68047331,
+    "MW": 12110.0,
+    "units": 54,
+    "lole_h": 8759.999999999996,
+    "gap": 0.0,
+    "text": "47.416% [12,110 MW]",
+    "reason": null
+   },
+   "C": {
+    "status": "done",
+    "final": true,
+    "eens_pct": 42.01236997261282,
+    "eens_MWh": 90344653.47809857,
+    "MW": 12110.0,
+    "units": 54,
+    "lole_h": 8759.999999999996,
+    "gap": 5.4843083850943735e-15,
+    "text": "42.012% [12,110 MW]",
+    "reason": null
+   }
+  },
+  "B": {
+   "A": {
+    "status": "NOT RUNNABLE",
+    "final": false,
+    "eens_pct": null,
+    "eens_MWh": null,
+    "MW": null,
+    "units": null,
+    "lole_h": null,
+    "gap": null,
+    "text": null,
+    "reason": "siting B uses buses [9049, 9050], which network A does not have (300-bus network); no data patched"
+   },
+   "B": {
+    "status": "done",
+    "final": true,
+    "eens_pct": 11.27006527449379,
+    "eens_MWh": 24235484.514761604,
+    "MW": 15236.0,
+    "units": 65,
+    "lole_h": 8759.999999999996,
+    "gap": 2.9266971453786108e-05,
+    "text": "11.270% [15,236 MW]",
+    "reason": null
+   },
+   "C": {
+    "status": "done",
+    "final": true,
+    "eens_pct": 0.1543973712811386,
+    "eens_MWh": 332020.71236202354,
+    "MW": 18409.0,
+    "units": 68,
+    "lole_h": 1196.4979999987154,
+    "gap": 9.652016888052156e-05,
+    "text": "0.154% [18,409 MW]",
+    "reason": null
+   }
+  },
+  "C": {
+   "A": {
+    "status": "NOT RUNNABLE",
+    "final": false,
+    "eens_pct": null,
+    "eens_MWh": null,
+    "MW": null,
+    "units": null,
+    "lole_h": null,
+    "gap": null,
+    "text": null,
+    "reason": "siting C uses buses [9049, 9050], which network A does not have (300-bus network); no data patched"
+   },
+   "B": {
+    "status": "done",
+    "final": true,
+    "eens_pct": 4.647512475977652,
+    "eens_MWh": 9994149.448151877,
+    "MW": 20690.0,
+    "units": 71,
+    "lole_h": 8759.999999999996,
+    "gap": 9.175280812139746e-05,
+    "text": "4.648% [20,690 MW]",
+    "reason": null
+   },
+   "C": {
+    "status": "done",
+    "final": true,
+    "eens_pct": 0.006128595574421624,
+    "eens_MWh": 13179.114718818979,
+    "MW": 18241.0,
+    "units": 65,
+    "lole_h": 200.56899999945378,
+    "gap": 5.760708739349488e-05,
+    "text": "0.006% [18,241 MW]",
+    "reason": null
+   }
+  }
+ },
+ "F2": {
+  "A": {
+   "A": {
+    "status": "done",
+    "final": true,
+    "eens_pct": 47.93473635394758,
+    "eens_MWh": 103080286.78897399,
+    "MW": 18241.0,
+    "units": 65,
+    "lole_h": 8759.999999999996,
+    "gap": 5.584025988655551e-13,
+    "text": "47.935% [18,241 MW]",
+    "reason": null
+   },
+   "B": {
+    "status": "done",
+    "final": true,
+    "eens_pct": 47.41631343464335,
+    "eens_MWh": 101965454.6804741,
+    "MW": 18241.0,
+    "units": 65,
+    "lole_h": 8759.999999999996,
+    "gap": 2.6114358562218324e-14,
+    "text": "47.416% [18,241 MW]",
+    "reason": null
+   },
+   "C": {
+    "status": "done",
+    "final": true,
+    "eens_pct": 42.01237097737303,
+    "eens_MWh": 90344655.63876489,
+    "MW": 18241.0,
+    "units": 65,
+    "lole_h": 8759.999999999996,
+    "gap": 0.0,
+    "text": "42.012% [18,241 MW]",
+    "reason": null
+   }
+  },
+  "B": {
+   "A": {
+    "status": "NOT RUNNABLE",
+    "final": false,
+    "eens_pct": null,
+    "eens_MWh": null,
+    "MW": null,
+    "units": null,
+    "lole_h": null,
+    "gap": null,
+    "text": null,
+    "reason": "siting B uses buses [9049, 9050], which network A does not have (300-bus network); no data patched"
+   },
+   "B": {
+    "status": "done",
+    "final": true,
+    "eens_pct": 11.280089890853365,
+    "eens_MWh": 24257041.74878213,
+    "MW": 18241.0,
+    "units": 65,
+    "lole_h": 8759.999999999996,
+    "gap": 3.446538289975675e-15,
+    "text": "11.280% [18,241 MW]",
+    "reason": null
+   },
+   "C": {
+    "status": "done",
+    "final": true,
+    "eens_pct": 0.15697026818577703,
+    "eens_MWh": 337553.54660669866,
+    "MW": 18241.0,
+    "units": 65,
+    "lole_h": 1196.4979999987154,
+    "gap": 0.0,
+    "text": "0.157% [18,241 MW]",
+    "reason": null
+   }
+  },
+  "C": {
+   "A": {
+    "status": "NOT RUNNABLE",
+    "final": false,
+    "eens_pct": null,
+    "eens_MWh": null,
+    "MW": null,
+    "units": null,
+    "lole_h": null,
+    "gap": null,
+    "text": null,
+    "reason": "siting C uses buses [9049, 9050], which network A does not have (300-bus network); no data patched"
+   },
+   "B": {
+    "status": "done",
+    "final": true,
+    "eens_pct": 7.2058260638442935,
+    "eens_MWh": 15495623.293469165,
+    "MW": 18241.0,
+    "units": 65,
+    "lole_h": 8759.999999999996,
+    "gap": 7.079891151165249e-15,
+    "text": "7.206% [18,241 MW]",
+    "reason": null
+   },
+   "C": {
+    "status": "done",
+    "final": true,
+    "eens_pct": 0.006128595574419542,
+    "eens_MWh": 13179.1147188145,
+    "MW": 18241.0,
+    "units": 65,
+    "lole_h": 200.56899999945378,
+    "gap": 2.0845786459815866e-14,
+    "text": "0.006% [18,241 MW]",
+    "reason": null
+   }
+  }
+ },
+ "F1_text": {
+  "A": {
+   "A": "47.940% [8,600 MW]",
+   "B": "47.416% [12,110 MW]",
+   "C": "42.012% [12,110 MW]"
+  },
+  "B": {
+   "A": "NOT RUNNABLE",
+   "B": "11.270% [15,236 MW]",
+   "C": "0.154% [18,409 MW]"
+  },
+  "C": {
+   "A": "NOT RUNNABLE",
+   "B": "4.648% [20,690 MW]",
+   "C": "0.006% [18,241 MW]"
+  }
+ },
+ "F2_text": {
+  "A": {
+   "A": "47.935% [18,241 MW]",
+   "B": "47.416% [18,241 MW]",
+   "C": "42.012% [18,241 MW]"
+  },
+  "B": {
+   "A": "NOT RUNNABLE",
+   "B": "11.280% [18,241 MW]",
+   "C": "0.157% [18,241 MW]"
+  },
+  "C": {
+   "A": "NOT RUNNABLE",
+   "B": "7.206% [18,241 MW]",
+   "C": "0.006% [18,241 MW]"
+  }
+ },
+ "decomposition_pp": {
+  "F1": {
+   "A_to_C_via_networks_A_C": {
+    "start": "siting A, network A",
+    "end": "siting C, network C",
+    "status": "one order only: cell CA is NOT RUNNABLE",
+    "total_change": -47.934259465602906,
+    "order_network_first": {
+     "network effect at siting A": -5.928018088564514,
+     "siting effect at network C": -42.00624137703839
+    },
+    "order_siting_first": null,
+    "interaction": null,
+    "shapley_siting": null,
+    "shapley_network": null
+   },
+   "A_to_C_sitings_on_networks_B_C": {
+    "start": "siting A, network B",
+    "end": "siting C, network C",
+    "status": "complete 2x2",
+    "total_change": -47.410184839068556,
+    "order_network_first": {
+     "network effect at siting A": -5.403943462030163,
+     "siting effect at network C": -42.00624137703839
+    },
+    "order_siting_first": {
+     "siting effect at network B": -42.76880095866533,
+     "network effect at siting C": -4.641383880403231
+    },
+    "interaction": 0.762559581626931,
+    "shapley_siting": -42.38752116785186,
+    "shapley_network": -5.022663671216697
+   },
+   "B_to_C_sitings_on_networks_B_C": {
+    "start": "siting B, network B",
+    "end": "siting C, network C",
+    "status": "complete 2x2",
+    "total_change": -11.263936678919368,
+    "order_network_first": {
+     "network effect at siting B": -11.115667903212652,
+     "siting effect at network C": -0.14826877570671695
+    },
+    "order_siting_first": {
+     "siting effect at network B": -6.622552798516138,
+     "network effect at siting C": -4.641383880403231
+    },
+    "interaction": 6.474284022809421,
+    "shapley_siting": -3.385410787111428,
+    "shapley_network": -7.878525891807941
+   },
+   "A_to_B_sitings_on_networks_B_C": {
+    "start": "siting A, network B",
+    "end": "siting B, network C",
+    "status": "complete 2x2",
+    "total_change": -47.261916063361845,
+    "order_network_first": {
+     "network effect at siting A": -5.403943462030163,
+     "siting effect at network C": -41.85797260133168
+    },
+    "order_siting_first": {
+     "siting effect at network B": -36.14624816014919,
+     "network effect at siting B": -11.115667903212652
+    },
+    "interaction": -5.71172444118249,
+    "shapley_siting": -39.00211038074043,
+    "shapley_network": -8.259805682621408
+   }
+  },
+  "F2": {
+   "A_to_C_via_networks_A_C": {
+    "start": "siting A, network A",
+    "end": "siting C, network C",
+    "status": "one order only: cell CA is NOT RUNNABLE",
+    "total_change": -47.92860775837316,
+    "order_network_first": {
+     "network effect at siting A": -5.922365376574547,
+     "siting effect at network C": -42.006242381798614
+    },
+    "order_siting_first": null,
+    "interaction": null,
+    "shapley_siting": null,
+    "shapley_network": null
+   },
+   "A_to_C_sitings_on_networks_B_C": {
+    "start": "siting A, network B",
+    "end": "siting C, network C",
+    "status": "complete 2x2",
+    "total_change": -47.41018483906893,
+    "order_network_first": {
+     "network effect at siting A": -5.403942457270318,
+     "siting effect at network C": -42.006242381798614
+    },
+    "order_siting_first": {
+     "siting effect at network B": -40.21048737079906,
+     "network effect at siting C": -7.199697468269874
+    },
+    "interaction": -1.7957550109995566,
+    "shapley_siting": -41.108364876298836,
+    "shapley_network": -6.301819962770097
+   },
+   "B_to_C_sitings_on_networks_B_C": {
+    "start": "siting B, network B",
+    "end": "siting C, network C",
+    "status": "complete 2x2",
+    "total_change": -11.273961295278944,
+    "order_network_first": {
+     "network effect at siting B": -11.123119622667588,
+     "siting effect at network C": -0.15084167261135747
+    },
+    "order_siting_first": {
+     "siting effect at network B": -4.074263827009071,
+     "network effect at siting C": -7.199697468269874
+    },
+    "interaction": 3.9234221543977137,
+    "shapley_siting": -2.1125527498102143,
+    "shapley_network": -9.161408545468731
+   },
+   "A_to_B_sitings_on_networks_B_C": {
+    "start": "siting A, network B",
+    "end": "siting B, network C",
+    "status": "complete 2x2",
+    "total_change": -47.25934316645757,
+    "order_network_first": {
+     "network effect at siting A": -5.403942457270318,
+     "siting effect at network C": -41.85540070918725
+    },
+    "order_siting_first": {
+     "siting effect at network B": -36.13622354378998,
+     "network effect at siting B": -11.123119622667588
+    },
+    "interaction": -5.719177165397269,
+    "shapley_siting": -38.995812126488616,
+    "shapley_network": -8.263531039968953
+   }
+  }
+ },
+ "decomposition_MWh": {
+  "F1": {
+   "A_to_C_via_networks_A_C": {
+    "start": "siting A, network A",
+    "end": "siting C, network C",
+    "status": "one order only: cell CA is NOT RUNNABLE",
+    "total_change": -103079261.2740536,
+    "order_network_first": {
+     "network effect at siting A": -12747786.910673857,
+     "siting effect at network C": -90331474.36337975
+    },
+    "order_siting_first": null,
+    "interaction": null,
+    "shapley_siting": null,
+    "shapley_network": null
+   },
+   "A_to_C_sitings_on_networks_B_C": {
+    "start": "siting A, network B",
+    "end": "siting C, network C",
+    "status": "complete 2x2",
+    "total_change": -101952275.56575449,
+    "order_network_first": {
+     "network effect at siting A": -11620801.202374741,
+     "siting effect at network C": -90331474.36337975
+    },
+    "order_siting_first": {
+     "siting effect at network B": -91971305.23232144,
+     "network effect at siting C": -9980970.333433058
+    },
+    "interaction": 1639830.8689416796,
+    "shapley_siting": -91151389.7978506,
+    "shapley_network": -10800885.7679039
+   },
+   "B_to_C_sitings_on_networks_B_C": {
+    "start": "siting B, network B",
+    "end": "siting C, network C",
+    "status": "complete 2x2",
+    "total_change": -24222305.400042787,
+    "order_network_first": {
+     "network effect at siting B": -23903463.80239958,
+     "siting effect at network C": -318841.59764320456
+    },
+    "order_siting_first": {
+     "siting effect at network B": -14241335.066609727,
+     "network effect at siting C": -9980970.333433058
+    },
+    "interaction": 13922493.468966523,
+    "shapley_siting": -7280088.332126466,
+    "shapley_network": -16942217.06791632
+   },
+   "A_to_B_sitings_on_networks_B_C": {
+    "start": "siting A, network B",
+    "end": "siting B, network C",
+    "status": "complete 2x2",
+    "total_change": -101633433.96811129,
+    "order_network_first": {
+     "network effect at siting A": -11620801.202374741,
+     "siting effect at network C": -90012632.76573655
+    },
+    "order_siting_first": {
+     "siting effect at network B": -77729970.1657117,
+     "network effect at siting B": -23903463.80239958
+    },
+    "interaction": -12282662.600024834,
+    "shapley_siting": -83871301.46572413,
+    "shapley_network": -17762132.50238716
+   }
+  },
+  "F2": {
+   "A_to_C_via_networks_A_C": {
+    "start": "siting A, network A",
+    "end": "siting C, network C",
+    "status": "one order only: cell CA is NOT RUNNABLE",
+    "total_change": -103067107.67425518,
+    "order_network_first": {
+     "network effect at siting A": -12735631.150209099,
+     "siting effect at network C": -90331476.52404608
+    },
+    "order_siting_first": null,
+    "interaction": null,
+    "shapley_siting": null,
+    "shapley_network": null
+   },
+   "A_to_C_sitings_on_networks_B_C": {
+    "start": "siting A, network B",
+    "end": "siting C, network C",
+    "status": "complete 2x2",
+    "total_change": -101952275.5657553,
+    "order_network_first": {
+     "network effect at siting A": -11620799.041709214,
+     "siting effect at network C": -90331476.52404608
+    },
+    "order_siting_first": {
+     "siting effect at network B": -86469831.38700494,
+     "network effect at siting C": -15482444.17875035
+    },
+    "interaction": -3861645.1370411366,
+    "shapley_siting": -88400653.95552552,
+    "shapley_network": -13551621.610229783
+   },
+   "B_to_C_sitings_on_networks_B_C": {
+    "start": "siting B, network B",
+    "end": "siting C, network C",
+    "status": "complete 2x2",
+    "total_change": -24243862.63406332,
+    "order_network_first": {
+     "network effect at siting B": -23919488.202175435,
+     "siting effect at network C": -324374.43188788416
+    },
+    "order_siting_first": {
+     "siting effect at network B": -8761418.455312967,
+     "network effect at siting C": -15482444.17875035
+    },
+    "interaction": 8437044.023425084,
+    "shapley_siting": -4542896.4436004255,
+    "shapley_network": -19700966.19046289
+   },
+   "A_to_B_sitings_on_networks_B_C": {
+    "start": "siting A, network B",
+    "end": "siting B, network C",
+    "status": "complete 2x2",
+    "total_change": -101627901.1338674,
+    "order_network_first": {
+     "network effect at siting A": -11620799.041709214,
+     "siting effect at network C": -90007102.09215818
+    },
+    "order_siting_first": {
+     "siting effect at network B": -77708412.93169197,
+     "network effect at siting B": -23919488.202175435
+    },
+    "interaction": -12298689.160466224,
+    "shapley_siting": -83857757.51192507,
+    "shapley_network": -17770143.621942326
+   }
+  }
+ },
+ "wording_limits": "Effects are measured on these three designs only; they are not general siting or network elasticities."
+}

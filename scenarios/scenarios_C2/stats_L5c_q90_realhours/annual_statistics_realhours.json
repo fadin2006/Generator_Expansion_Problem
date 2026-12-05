@@ -1,0 +1,141 @@
+{
+ "stage_hours": {
+  "model": {
+   "spring_day": 1104.0,
+   "spring_night": 1104.0,
+   "summer_day": 1104.0,
+   "summer_night": 1104.0,
+   "fall_day": 1092.0,
+   "fall_night": 1092.0,
+   "winter_day": 1080.0,
+   "winter_night": 1080.0
+  },
+  "real": {
+   "spring_day": 1162.0,
+   "spring_night": 1046.0,
+   "summer_day": 1253.0,
+   "summer_night": 955.0,
+   "fall_day": 989.0,
+   "fall_night": 1195.0,
+   "winter_day": 845.0,
+   "winter_night": 1315.0
+  },
+  "real_minus_model_pct": {
+   "spring_day": 5.253623188405787,
+   "spring_night": -5.253623188405799,
+   "summer_day": 13.496376811594214,
+   "summer_night": -13.496376811594201,
+   "fall_day": -9.432234432234432,
+   "fall_night": 9.432234432234443,
+   "winter_day": -21.759259259259256,
+   "winter_night": 21.759259259259256
+  }
+ },
+ "selection_uses_hours": false,
+ "K_star": 220,
+ "annual": {
+  "wind": {
+   "data_mean_8760h": 65.09384254321067,
+   "data_mean_stage_hours_model": 64.99838167081566,
+   "data_mean_stage_hours_real": 65.09384254321068,
+   "scenario_mean_stage_hours_model": 65.43841881645214,
+   "scenario_mean_stage_hours_real": 65.67933234693145,
+   "stage_means_data": {
+    "spring_day": 54.12389015936047,
+    "spring_night": 66.43583158158475,
+    "summer_day": 52.917544256314855,
+    "summer_night": 62.2512311679656,
+    "fall_day": 68.1706035868603,
+    "fall_night": 81.94325451884536,
+    "winter_day": 63.99090917162536,
+    "winter_night": 70.46948852699083
+   },
+   "stage_means_scenarios": {
+    "spring_day": 53.71598400002952,
+    "spring_night": 65.55370800002719,
+    "summer_day": 55.84035600001826,
+    "summer_night": 62.725135000019336,
+    "fall_day": 66.38373000000897,
+    "fall_night": 84.23799000000471,
+    "winter_day": 63.46036800000235,
+    "winter_night": 71.90221399999922
+   },
+   "data_cf_pct_8760h": 32.546921271605335,
+   "data_cf_pct_stage_hours_model": 32.49919083540783,
+   "data_cf_pct_stage_hours_real": 32.54692127160534,
+   "scenario_cf_pct_stage_hours_model": 32.71920940822607,
+   "scenario_cf_pct_stage_hours_real": 32.83966617346572,
+   "zero_share_scen_pct_model": 16.136712328746736,
+   "zero_share_scen_pct_real": 15.987694063906499,
+   "zero_share_data_pct_8760h": 16.621004566210047,
+   "zero_share_data_pct_real": 16.621004566210047
+  },
+  "solar_110": {
+   "data_mean_8760h": 22.309169996907933,
+   "data_mean_stage_hours_model": 22.646376445114996,
+   "data_mean_stage_hours_real": 22.30916999690793,
+   "scenario_mean_stage_hours_model": 22.00918345205293,
+   "scenario_mean_stage_hours_real": 21.627707046002595,
+   "stage_means_data": {
+    "spring_day": 46.96111025296483,
+    "spring_night": 0.0,
+    "summer_day": 49.41655154961547,
+    "summer_night": 0.0,
+    "fall_day": 51.8063817928537,
+    "fall_night": 0.0,
+    "winter_day": 32.78587973274302,
+    "winter_night": 0.0
+   },
+   "stage_means_scenarios": {
+    "spring_day": 43.60912699999237,
+    "spring_night": 0.0,
+    "summer_day": 48.38078299999503,
+    "summer_night": 0.0,
+    "fall_day": 50.32369999999789,
+    "fall_night": 0.0,
+    "winter_day": 33.601949999999896,
+    "winter_night": 0.0
+   },
+   "data_cf_pct_8760h": 20.281063633552666,
+   "data_cf_pct_stage_hours_model": 20.587614950104545,
+   "data_cf_pct_stage_hours_real": 20.281063633552666,
+   "scenario_cf_pct_stage_hours_model": 20.00834859277539,
+   "scenario_cf_pct_stage_hours_real": 19.66155186000236
+  },
+  "load": {
+   "data_mean_8760h": 24521.58821917808,
+   "data_mean_stage_hours_model": 24597.464450830445,
+   "data_mean_stage_hours_real": 24521.58821917808,
+   "scenario_mean_stage_hours_model": 24613.61709635479,
+   "scenario_mean_stage_hours_real": 24548.285692551603,
+   "stage_means_data": {
+    "spring_day": 24265.01223446203,
+    "spring_night": 22618.254891527584,
+    "summer_day": 26445.903286579054,
+    "summer_night": 24488.109373282394,
+    "fall_day": 24928.47817676703,
+    "fall_night": 22711.409633423784,
+    "winter_day": 27428.489884025865,
+    "winter_night": 23924.060316869298
+   },
+   "stage_means_scenarios": {
+    "spring_day": 24200.513344997817,
+    "spring_night": 22667.057163997822,
+    "summer_day": 26682.193589998085,
+    "summer_night": 24408.48008599787,
+    "fall_day": 24882.477484998955,
+    "fall_night": 22746.576154999213,
+    "winter_day": 27334.84809199956,
+    "winter_night": 24015.575619999734
+   },
+   "sd_data_8760h": 3587.1209740817676,
+   "sd_scen_pooled_model": 2208.193111785604,
+   "sd_scen_pooled_real": 2192.863177015137,
+   "sd_data_pooled_model": 3586.2657473509526,
+   "sd_data_pooled_real": 3588.2403779069928,
+   "expected_annual_demand_TWh_model": 215.61528576406795,
+   "expected_annual_demand_TWh_real": 215.04298266675204,
+   "data_annual_demand_TWh": 214.80911279999998
+  }
+ }
+}

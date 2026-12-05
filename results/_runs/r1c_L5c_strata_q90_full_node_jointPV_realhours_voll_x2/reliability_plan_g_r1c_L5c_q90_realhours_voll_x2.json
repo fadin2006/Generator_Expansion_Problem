@@ -1,0 +1,144 @@
+{
+ "tag": "r1c_L5c_strata_q90_full_node_jointPV_realhours_voll_x2",
+ "plan_from": "g_r1c_L5c_q90_realhours_voll_x2",
+ "objective_for_this_plan": 21595388776.188675,
+ "expected_operating_and_penalty_cost": 16675521076.188673,
+ "plan_summary": {
+  "units_built": 66,
+  "by_technology": {
+   "coal": {
+    "units": 2,
+    "MW": 1560.0
+   },
+   "conv_ct": {
+    "units": 2,
+    "MW": 200.0
+   },
+   "adv_ct": {
+    "units": 1,
+    "MW": 237.0
+   },
+   "ccgt": {
+    "units": 12,
+    "MW": 8424.0
+   },
+   "wind": {
+    "units": 25,
+    "MW": 5000.0
+   },
+   "solar": {
+    "units": 24,
+    "MW": 3600.0
+   }
+  },
+  "not_built": [
+   "coal_1",
+   "coal_3",
+   "coal_5",
+   "conv_ct_1",
+   "conv_ct_2",
+   "conv_ct_3",
+   "conv_ct_4",
+   "conv_ct_7",
+   "conv_ct_8",
+   "adv_ct_1",
+   "adv_ct_2",
+   "adv_ct_3",
+   "adv_ct_4",
+   "adv_ct_5",
+   "adv_ct_7",
+   "adv_ct_8",
+   "adv_ct_9",
+   "adv_ct_10",
+   "ccgt_6",
+   "ccgt_7",
+   "ccgt_9"
+  ],
+  "investment": 4919867700.0
+ },
+ "EENS_MWh": 7186.20285593585,
+ "EENS_by_stage_MWh": {
+  "spring_day": 0.0,
+  "spring_night": 0.0,
+  "summer_day": 0.0,
+  "summer_night": 7186.20285593585,
+  "fall_day": 0.0,
+  "fall_night": 0.0,
+  "winter_day": 0.0,
+  "winter_night": 0.0
+ },
+ "EENS_share_by_stage_pct": {
+  "spring_day": 0.0,
+  "spring_night": 0.0,
+  "summer_day": 0.0,
+  "summer_night": 100.0,
+  "fall_day": 0.0,
+  "fall_night": 0.0,
+  "winter_day": 0.0,
+  "winter_night": 0.0
+ },
+ "LOLP_system_by_stage": {
+  "spring_day": 0.0,
+  "spring_night": 0.0,
+  "summer_day": 0.0,
+  "summer_night": 0.08799999999978096,
+  "fall_day": 0.0,
+  "fall_night": 0.0,
+  "winter_day": 0.0,
+  "winter_night": 0.0
+ },
+ "LOLP_system_max": 0.08799999999978096,
+ "LOLE_system_h": 84.03999999979082,
+ "LOLP_zonal_max": 0.08799999999978096,
+ "LOLE_zonal_h": {
+  "1": 0.0,
+  "2": 84.03999999979082,
+  "3": 0.0,
+  "9": 0.0
+ },
+ "LOLE_zonal_max_h": 84.03999999979082,
+ "largest_node_shed_MW_by_stage": {
+  "spring_day": 0.0,
+  "spring_night": 0.0,
+  "summer_day": 0.0,
+  "summer_night": 85.5093152778933,
+  "fall_day": 0.0,
+  "fall_night": 0.0,
+  "winter_day": 0.0,
+  "winter_night": 0.0
+ },
+ "tol_shed_MW": 0.001,
+ "stage_hours": {
+  "spring_day": 1162.0,
+  "spring_night": 1046.0,
+  "summer_day": 1253.0,
+  "summer_night": 955.0,
+  "fall_day": 989.0,
+  "fall_night": 1195.0,
+  "winter_day": 845.0,
+  "winter_night": 1315.0
+ },
+ "seconds": 178.24254340000334,
+ "expected_cumulative_at_leaves": {
+  "TP_MWh": 215035796.46389815,
+  "RP_MWh": 31106860.318133563,
+  "TE_t": 75304901.95965797,
+  "last_stage": 9,
+  "renewable_share_pct": 14.465898622304971,
+  "emission_intensity_t_per_MWh": 0.3501970518303948
+ },
+ "objective_breakdown_by_variable_family": {
+  "P_c": 751857269.0702885,
+  "P_j": 83642551.65456888,
+  "R_c": 0.0,
+  "R_j": 0.0,
+  "V": 3602336.342999996,
+  "Y": 9520239179.716845,
+  "Z": 12711959.188097263,
+  "p_seg": 5872295608.859176,
+  "u_seg": 431172171.3561512,
+  "investment": 4919867700.0,
+  "constant_c0": 0.0,
+  "sum_of_operating_parts_minus_operating_cost": -0.0005474090576171875
+ }
+}

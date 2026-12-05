@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-05 02:36",
+ "purpose": "R7 / U03: out-of-sample unserved energy by stage, base plan, 8,760 h of 2018",
+ "source": "Revision_R1/code/model_B1/_runs/peak_oos_R1c_L5c_q90_realhours/hours_L5c_q90_realhours.csv",
+ "total_check": "Revision_R1/code/model_B1/_runs/peak_oos_R1c_L5c_q90_realhours/RESULTS_R1c_L5c_q90_realhours_peak_oos.json",
+ "total_unserved_MWh": 36851.01569299321,
+ "hours_with_shedding": 386,
+ "by_stage": {
+  "spring_day": {
+   "hours": 1162,
+   "unserved_MWh": 0.0,
+   "share_pct": 0.0,
+   "hours_with_shedding": 0,
+   "largest_hourly_shed_MW": 0.0,
+   "unserved_by_zone_MWh": {}
+  },
+  "spring_night": {
+   "hours": 1046,
+   "unserved_MWh": 0.0,
+   "share_pct": 0.0,
+   "hours_with_shedding": 0,
+   "largest_hourly_shed_MW": 0.0,
+   "unserved_by_zone_MWh": {}
+  },
+  "summer_day": {
+   "hours": 1253,
+   "unserved_MWh": 13310.471448354594,
+   "share_pct": 36.11968679301673,
+   "hours_with_shedding": 212,
+   "largest_hourly_shed_MW": 742.0061499615401,
+   "unserved_by_zone_MWh": {
+    "Z1": 5956.2161028131395,
+    "Z2": 3677.33687749878,
+    "Z3": 3676.918468042678
+   }
+  },
+  "summer_night": {
+   "hours": 955,
+   "unserved_MWh": 20634.73183011768,
+   "share_pct": 55.99501517685747,
+   "hours_with_shedding": 113,
+   "largest_hourly_shed_MW": 517.4648755643988,
+   "unserved_by_zone_MWh": {
+    "Z1": 2475.3473451066757,
+    "Z2": 16594.037963973027,
+    "Z3": 1565.3465210379711
+   }
+  },
+  "fall_day": {
+   "hours": 989,
+   "unserved_MWh": 77.00139514320783,
+   "share_pct": 0.2089532505283124,
+   "hours_with_shedding": 11,
+   "largest_hourly_shed_MW": 16.926318711282633,
+   "unserved_by_zone_MWh": {
+    "Z1": 77.00139514320784
+   }
+  },
+  "fall_night": {
+   "hours": 1195,
+   "unserved_MWh": 1080.664457014391,
+   "share_pct": 2.9325228536912937,
+   "hours_with_shedding": 11,
+   "largest_hourly_shed_MW": 229.29249776908105,
+   "unserved_by_zone_MWh": {
+    "Z1": 86.93655342671536,
+    "Z2": 956.0309369593696,
+    "Z3": 37.696966628305944
+   }
+  },
+  "winter_day": {
+   "hours": 845,
+   "unserved_MWh": 867.7889940243923,
+   "share_pct": 2.354857736497592,
+   "hours_with_shedding": 19,
+   "largest_hourly_shed_MW": 140.5856552789466,
+   "unserved_by_zone_MWh": {
+    "Z1": 36.20910356216901,
+    "Z2": 822.6821789542654,
+    "Z3": 8.897711507957847
+   }
+  },
+  "winter_night": {
+   "hours": 1315,
+   "unserved_MWh": 880.3575683389416,
+   "share_pct": 2.388964189408574,
+   "hours_with_shedding": 20,
+   "largest_hourly_shed_MW": 125.81293598441086,
+   "unserved_by_zone_MWh": {
+    "Z1": 16.59654794819128,
+    "Z2": 860.4909592279619,
+    "Z3": 3.270061162788579
+   }
+  }
+ },
+ "summer_share_pct": 92.1147019698742,
+ "outside_summer_share_pct": 7.8852980301257976,
+ "in_sample_by_stage_MWh": {
+  "spring_day": 0.0,
+  "spring_night": 0.0,
+  "summer_day": 7886.569629110982,
+  "summer_night": 10769.028910923986,
+  "fall_day": 0.0,
+  "fall_night": 0.0,
+  "winter_day": 0.0,
+  "winter_night": 0.0
+ },
+ "in_sample_total_MWh": 18655.598540034967,
+ "in_sample_summer_night_share_pct": 57.72545377096114,
+ "in_sample_source": "Revision_R1/code/figures_R1/figures_tables_R1_L5c_realhours.json S4_EENS_zone_stage_MWh",
+ "proposed_sentence": "With all corrections together, summer night still carries the largest share of unserved energy (57.7% in sample, 56.0% on the 8,760 hours of 2018, 113 hours), summer day carries most of the rest, and 7.9% falls outside summer."
+}

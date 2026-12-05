@@ -1,0 +1,79 @@
+{
+ "note": "Section 3.2.1 stage hours (R2-C13, J3 decision 12); before = half a season, after = observed split hours",
+ "rows": [
+  {
+   "split": "Spring day",
+   "stage": 2,
+   "observed_h": 1162,
+   "model_weight_before_h": 1104,
+   "model_weight_after_h": 1162,
+   "change_pct": 5.3
+  },
+  {
+   "split": "Spring night",
+   "stage": 3,
+   "observed_h": 1046,
+   "model_weight_before_h": 1104,
+   "model_weight_after_h": 1046,
+   "change_pct": -5.3
+  },
+  {
+   "split": "Summer day",
+   "stage": 4,
+   "observed_h": 1253,
+   "model_weight_before_h": 1104,
+   "model_weight_after_h": 1253,
+   "change_pct": 13.5
+  },
+  {
+   "split": "Summer night",
+   "stage": 5,
+   "observed_h": 955,
+   "model_weight_before_h": 1104,
+   "model_weight_after_h": 955,
+   "change_pct": -13.5
+  },
+  {
+   "split": "Fall day",
+   "stage": 6,
+   "observed_h": 989,
+   "model_weight_before_h": 1092,
+   "model_weight_after_h": 989,
+   "change_pct": -9.4
+  },
+  {
+   "split": "Fall night",
+   "stage": 7,
+   "observed_h": 1195,
+   "model_weight_before_h": 1092,
+   "model_weight_after_h": 1195,
+   "change_pct": 9.4
+  },
+  {
+   "split": "Winter day",
+   "stage": 8,
+   "observed_h": 845,
+   "model_weight_before_h": 1080,
+   "model_weight_after_h": 845,
+   "change_pct": -21.8
+  },
+  {
+   "split": "Winter night",
+   "stage": 9,
+   "observed_h": 1315,
+   "model_weight_before_h": 1080,
+   "model_weight_after_h": 1315,
+   "change_pct": 21.8
+  }
+ ],
+ "total": {
+  "observed_h": 8760,
+  "model_weight_before_h": 8760,
+  "model_weight_after_h": 8760
+ },
+ "sources": [
+  "data_R1c\\L5c_strata_q90",
+  "code/scenarios_C2/config_R1.py",
+  "code/model_B1/_runs/g_r1c_L5c_q90_realhours_node_fast/gurobi_result.json"
+ ]
+}

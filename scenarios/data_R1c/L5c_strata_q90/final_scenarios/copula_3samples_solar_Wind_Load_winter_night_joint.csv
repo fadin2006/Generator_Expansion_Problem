@@ -1,0 +1,4 @@
+scenario,solar_MW,wind_MW,demand_MW,weight,method,orig_index,score,solar150_MW,n_members,state_value,stratum
+1,0.0,0.0,24007.655,0.216,zero_demand_strata,576,588.29835,0.0,216,cluster_mean,zero_wind
+2,0.0,90.476,23487.323,0.71,zero_demand_strata,717,588.29835,0.0,710,cluster_mean,normal
+3,0.0,103.571,29107.065,0.074,zero_demand_strata,792,588.29835,0.0,74,cluster_mean,high_demand

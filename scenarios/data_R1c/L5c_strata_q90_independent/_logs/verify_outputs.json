@@ -1,0 +1,269 @@
+{
+ "main_case": {
+  "1_loads_with_notebook_09_code": {
+   "rows": 213,
+   "stage_columns": [
+    "spring_day",
+    "spring_night",
+    "summer_day",
+    "summer_night",
+    "fall_day",
+    "fall_night",
+    "winter_day",
+    "winter_night"
+   ],
+   "pass": true
+  },
+  "2_columns_equal_to_original_files": {
+   "by_file": {
+    "wind": true,
+    "solar_110": true,
+    "solar_150": true,
+    "load": true
+   },
+   "pass": true
+  },
+  "3_identifiers_and_probabilities": {
+   "identical_to_wind_file": {
+    "wind": true,
+    "solar_110": true,
+    "solar_150": true,
+    "load": true
+   },
+   "probability_sum": 0.9999999999999895,
+   "smallest_probability": 0.0017363467936204,
+   "distinct_paths": 213,
+   "pass": true
+  },
+  "4_solar150_equals_solar110_x_150_over_110": {
+   "largest_absolute_deviation_MW": 0.0010000000000047748,
+   "pass": true
+  },
+  "5_stage_values_equal_states_of_identifier_digits": {
+   "mismatches": 0,
+   "pass": true
+  },
+  "6_ranges_and_night_solar_zero": {
+   "pass": true
+  },
+  "7_annual_wind_mean": {
+   "data_mean_8760h_MW": 65.09384254321067,
+   "data_mean_model_stage_hours_MW": 64.99838167081566,
+   "scenario_mean_model_stage_hours_MW": 65.46098560138552,
+   "scenario_mean_split_hours_MW": 65.70030698312057,
+   "data_cf_8760h_pct": 32.546921271605335,
+   "data_cf_model_stage_hours_pct": 32.49919083540783,
+   "scenario_cf_model_stage_hours_pct": 32.73049280069276,
+   "scenario_cf_split_hours_pct": 32.850153491560285,
+   "scenario_minus_data_8760h_MW": 0.3671430581748467,
+   "scenario_minus_data_same_weights_MW": 0.4626039305698555,
+   "tolerance_MW": 3.0,
+   "pass": true
+  },
+  "8_pv_capacity_factor": {
+   "solar_110": {
+    "data_mean_8760h_MW": 22.309169996907933,
+    "data_mean_model_stage_hours_MW": 22.646376445114996,
+    "scenario_mean_model_stage_hours_MW": 22.00923699589076,
+    "scenario_mean_split_hours_MW": 21.627732149657895,
+    "data_cf_8760h_pct": 20.281063633552666,
+    "data_cf_model_stage_hours_pct": 20.587614950104545,
+    "scenario_cf_model_stage_hours_pct": 20.0083972689916,
+    "scenario_cf_split_hours_pct": 19.661574681507176
+   },
+   "solar_150": {
+    "data_mean_8760h_MW": 30.421595450329,
+    "data_mean_model_stage_hours_MW": 30.881422425156817,
+    "scenario_mean_model_stage_hours_MW": 30.012685501370335,
+    "scenario_mean_split_hours_MW": 29.492459666210536,
+    "data_cf_8760h_pct": 20.281063633552666,
+    "data_cf_model_stage_hours_pct": 20.587614950104545,
+    "scenario_cf_model_stage_hours_pct": 20.008457000913555,
+    "scenario_cf_split_hours_pct": 19.661639777473688
+   },
+   "scenario_minus_data_points": -0.27266636456106497,
+   "tolerance_points": 1.0,
+   "pass": true
+  },
+  "structural_pass": true,
+  "all_pass": true
+ },
+ "alt_demand_peak_adjusted": {
+  "1_loads_with_notebook_09_code": {
+   "rows": 213,
+   "stage_columns": [
+    "spring_day",
+    "spring_night",
+    "summer_day",
+    "summer_night",
+    "fall_day",
+    "fall_night",
+    "winter_day",
+    "winter_night"
+   ],
+   "pass": true
+  },
+  "2_columns_equal_to_original_files": {
+   "by_file": {
+    "wind": true,
+    "solar_110": true,
+    "solar_150": true,
+    "load": true
+   },
+   "pass": true
+  },
+  "3_identifiers_and_probabilities": {
+   "identical_to_wind_file": {
+    "wind": true,
+    "solar_110": true,
+    "solar_150": true,
+    "load": true
+   },
+   "probability_sum": 0.9999999999999895,
+   "smallest_probability": 0.0017363467936204,
+   "distinct_paths": 213,
+   "pass": true
+  },
+  "4_solar150_equals_solar110_x_150_over_110": {
+   "largest_absolute_deviation_MW": 0.0010000000000047748,
+   "pass": true
+  },
+  "5_stage_values_equal_states_of_identifier_digits": {
+   "mismatches": 0,
+   "pass": true
+  },
+  "6_ranges_and_night_solar_zero": {
+   "pass": true
+  },
+  "7_annual_wind_mean": {
+   "data_mean_8760h_MW": 65.09384254321067,
+   "data_mean_model_stage_hours_MW": 64.99838167081566,
+   "scenario_mean_model_stage_hours_MW": 65.46098560138552,
+   "scenario_mean_split_hours_MW": 65.70030698312057,
+   "data_cf_8760h_pct": 32.546921271605335,
+   "data_cf_model_stage_hours_pct": 32.49919083540783,
+   "scenario_cf_model_stage_hours_pct": 32.73049280069276,
+   "scenario_cf_split_hours_pct": 32.850153491560285,
+   "scenario_minus_data_8760h_MW": 0.3671430581748467,
+   "scenario_minus_data_same_weights_MW": 0.4626039305698555,
+   "tolerance_MW": 3.0,
+   "pass": true
+  },
+  "8_pv_capacity_factor": {
+   "solar_110": {
+    "data_mean_8760h_MW": 22.309169996907933,
+    "data_mean_model_stage_hours_MW": 22.646376445114996,
+    "scenario_mean_model_stage_hours_MW": 22.00923699589076,
+    "scenario_mean_split_hours_MW": 21.627732149657895,
+    "data_cf_8760h_pct": 20.281063633552666,
+    "data_cf_model_stage_hours_pct": 20.587614950104545,
+    "scenario_cf_model_stage_hours_pct": 20.0083972689916,
+    "scenario_cf_split_hours_pct": 19.661574681507176
+   },
+   "solar_150": {
+    "data_mean_8760h_MW": 30.421595450329,
+    "data_mean_model_stage_hours_MW": 30.881422425156817,
+    "scenario_mean_model_stage_hours_MW": 30.012685501370335,
+    "scenario_mean_split_hours_MW": 29.492459666210536,
+    "data_cf_8760h_pct": 20.281063633552666,
+    "data_cf_model_stage_hours_pct": 20.587614950104545,
+    "scenario_cf_model_stage_hours_pct": 20.008457000913555,
+    "scenario_cf_split_hours_pct": 19.661639777473688
+   },
+   "scenario_minus_data_points": -0.27266636456106497,
+   "tolerance_points": 1.0,
+   "pass": true
+  },
+  "structural_pass": true,
+  "all_pass": true
+ },
+ "alt_path_prob_equal": {
+  "1_loads_with_notebook_09_code": {
+   "rows": 136,
+   "stage_columns": [
+    "spring_day",
+    "spring_night",
+    "summer_day",
+    "summer_night",
+    "fall_day",
+    "fall_night",
+    "winter_day",
+    "winter_night"
+   ],
+   "pass": true
+  },
+  "2_columns_equal_to_original_files": {
+   "by_file": {
+    "wind": true,
+    "solar_110": true,
+    "solar_150": true,
+    "load": true
+   },
+   "pass": true
+  },
+  "3_identifiers_and_probabilities": {
+   "identical_to_wind_file": {
+    "wind": true,
+    "solar_110": true,
+    "solar_150": true,
+    "load": true
+   },
+   "probability_sum": 0.9999999999999938,
+   "smallest_probability": 6.553108811061243e-06,
+   "distinct_paths": 136,
+   "pass": true
+  },
+  "4_solar150_equals_solar110_x_150_over_110": {
+   "largest_absolute_deviation_MW": 0.0010000000000047748,
+   "pass": true
+  },
+  "5_stage_values_equal_states_of_identifier_digits": {
+   "mismatches": 0,
+   "pass": true
+  },
+  "6_ranges_and_night_solar_zero": {
+   "pass": true
+  },
+  "7_annual_wind_mean": {
+   "data_mean_8760h_MW": 65.09384254321067,
+   "data_mean_model_stage_hours_MW": 64.99838167081566,
+   "scenario_mean_model_stage_hours_MW": 65.4609856013647,
+   "scenario_mean_split_hours_MW": 65.70030698310134,
+   "data_cf_8760h_pct": 32.546921271605335,
+   "data_cf_model_stage_hours_pct": 32.49919083540783,
+   "scenario_cf_model_stage_hours_pct": 32.73049280068235,
+   "scenario_cf_split_hours_pct": 32.85015349155067,
+   "scenario_minus_data_8760h_MW": 0.3671430581540278,
+   "scenario_minus_data_same_weights_MW": 0.4626039305490366,
+   "tolerance_MW": 3.0,
+   "pass": true
+  },
+  "8_pv_capacity_factor": {
+   "solar_110": {
+    "data_mean_8760h_MW": 22.309169996907933,
+    "data_mean_model_stage_hours_MW": 22.646376445114996,
+    "scenario_mean_model_stage_hours_MW": 22.00923699589117,
+    "scenario_mean_split_hours_MW": 21.62773214965832,
+    "data_cf_8760h_pct": 20.281063633552666,
+    "data_cf_model_stage_hours_pct": 20.587614950104545,
+    "scenario_cf_model_stage_hours_pct": 20.008397268991974,
+    "scenario_cf_split_hours_pct": 19.661574681507567
+   },
+   "solar_150": {
+    "data_mean_8760h_MW": 30.421595450329,
+    "data_mean_model_stage_hours_MW": 30.881422425156817,
+    "scenario_mean_model_stage_hours_MW": 30.012685501370907,
+    "scenario_mean_split_hours_MW": 29.492459666211122,
+    "data_cf_8760h_pct": 20.281063633552666,
+    "data_cf_model_stage_hours_pct": 20.587614950104545,
+    "scenario_cf_model_stage_hours_pct": 20.00845700091394,
+    "scenario_cf_split_hours_pct": 19.66163977747408
+   },
+   "scenario_minus_data_points": -0.27266636456069193,
+   "tolerance_points": 1.0,
+   "pass": true
+  },
+  "structural_pass": true,
+  "all_pass": true
+ }
+}

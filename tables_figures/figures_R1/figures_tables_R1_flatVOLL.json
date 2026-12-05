@@ -1,0 +1,102 @@
+{
+ "note": "Shedding by zone and top buses, tiered vs flat VOLL (real stage hours); make_R1_flatVOLL_shedding_v01.py",
+ "font": "Palatino Linotype",
+ "flat_VOLL_USD_per_MWh": 31000.670083871446,
+ "in_sample_by_zone_MWh": {
+  "tiered": {
+   "1": 3982.488336960279,
+   "2": 10745.227102100695,
+   "3": 3927.8831009739906,
+   "9": 0
+  },
+  "flat": {
+   "1": 3491.7517527300497,
+   "2": 10394.428448014367,
+   "3": 2638.584713969047,
+   "9": 0
+  }
+ },
+ "in_sample_total_MWh": {
+  "tiered": 18655.598540034967,
+  "flat": 16524.764914713465
+ },
+ "in_sample_by_bus_MWh": [
+  {
+   "bus": 99,
+   "zone": "Z1",
+   "tiered": 667.9801200230718,
+   "flat": 0.0
+  },
+  {
+   "bus": 108,
+   "zone": "Z1",
+   "tiered": 896.7733108333695,
+   "flat": 0.0
+  },
+  {
+   "bus": 109,
+   "zone": "Z1",
+   "tiered": 580.5294889202637,
+   "flat": 3491.7517527300497
+  },
+  {
+   "bus": 120,
+   "zone": "Z2",
+   "tiered": 4220.053450503403,
+   "flat": 0.0
+  },
+  {
+   "bus": 121,
+   "zone": "Z2",
+   "tiered": 2905.699608776475,
+   "flat": 0.0
+  },
+  {
+   "bus": 122,
+   "zone": "Z2",
+   "tiered": 1244.2911782629724,
+   "flat": 0.0
+  },
+  {
+   "bus": 157,
+   "zone": "Z2",
+   "tiered": 670.7549564184947,
+   "flat": 10394.428448014367
+  },
+  {
+   "bus": 211,
+   "zone": "Z3",
+   "tiered": 767.9771439786216,
+   "flat": 2638.584713969047
+  }
+ ],
+ "buses_with_shedding": {
+  "tiered": 34,
+  "flat": 3
+ },
+ "out_of_sample": {
+  "base": {
+   "1": 8648.3070480001,
+   "2": 22910.578916613405,
+   "3": 5292.1297283796985,
+   "9": 0.0
+  },
+  "flat": {
+   "1": 7163.0866008067005,
+   "2": 22563.424857396167,
+   "3": 6486.680012282998,
+   "9": 0.0
+  },
+  "base_total": 36851.01569299321,
+  "flat_total": 36213.19147048586
+ },
+ "plan_identical": false,
+ "files": [
+  "manuscript_R1\\Picture\\Shedding_tiered_vs_flatVOLL_R1rh.pdf",
+  "manuscript_R1\\Picture\\Shedding_tiered_vs_flatVOLL_R1rh.png"
+ ],
+ "sources": [
+  "code\\model_B1\\_runs\\g_r1c_L5c_q90_realhours_reeval_breakdown",
+  "code\\model_B1\\_runs\\g_r1c_L5c_q90_realhours_flatVOLL_reeval_flatplan"
+ ]
+}

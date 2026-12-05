@@ -1,0 +1,789 @@
+{
+ "purpose": "R2-C9a: do the directional ATC limits and the zonal import caps change the extended Design C solution (L5c q90) relative to the DC network alone?",
+ "date": "2026-12-04",
+ "reviewer_comment_R2_C9a": "With line limits already imposed by DC power flow, an ATC equal to 90% of the summed tie-line ratings binds only when all tie-lines are simultaneously above 90% loading. An import cap equal to 100% of zonal peak demand is similarly unlikely to bind. Please show when, if ever, these constraints change the solution relative to the DC network alone.",
+ "constraint_families_tested": {
+  "ATC_DirectionalLimit": 3492,
+  "ATC_ImportDependencyLimit": 2328
+ },
+ "limits": {
+  "ATC": {
+   "1-2": {
+    "TTC": 17400.0,
+    "sum_tie_Fmax": 17400.0,
+    "ATC_fwd": 15660.0,
+    "ATC_rev": 15660.0,
+    "ATC_over_sum_tie_Fmax": 0.9,
+    "tie_lines": [
+     46,
+     50,
+     119
+    ],
+    "tie_Fmax": [
+     5800.0,
+     5800.0,
+     5800.0
+    ]
+   },
+   "1-3": {
+    "TTC": 18600.0,
+    "sum_tie_Fmax": 18600.0,
+    "ATC_fwd": 16740.0,
+    "ATC_rev": 16740.0,
+    "ATC_over_sum_tie_Fmax": 0.9,
+    "tie_lines": [
+     121,
+     140,
+     141,
+     142,
+     143,
+     288,
+     292,
+     418,
+     419
+    ],
+    "tie_Fmax": [
+     600.0,
+     600.0,
+     600.0,
+     4000.0,
+     4000.0,
+     400.0,
+     400.0,
+     4000.0,
+     4000.0
+    ]
+   },
+   "1-9": {
+    "TTC": 9900.0,
+    "sum_tie_Fmax": 9900.0,
+    "ATC_fwd": 8910.0,
+    "ATC_rev": 8910.0,
+    "ATC_over_sum_tie_Fmax": 0.9,
+    "tie_lines": [
+     3
+    ],
+    "tie_Fmax": [
+     9900.0
+    ]
+   }
+  },
+  "import_caps_MW": {
+   "Z1": 9123.225635926565,
+   "Z2": 13439.152419090971,
+   "Z3": 9995.497558877998,
+   "Z9": 185.13638610446563
+  },
+  "beta_imp": {
+   "Z1": 1.0,
+   "Z2": 1.0,
+   "Z3": 1.0,
+   "Z9": 1.0
+  }
+ },
+ "B_in_sample_utilisation": {
+  "stage_node_pairs": 582,
+  "corridors": {
+   "1-2": {
+    "stage_node_pairs": 582,
+    "max_ATC_utilisation_pct": 20.441926459035457,
+    "p95_ATC_utilisation_pct": 19.18791915864341,
+    "mean_ATC_utilisation_pct": 15.406259955363316,
+    "min_ATC_slack_MW": 12458.794316515046,
+    "worst": {
+     "stage": "winter_day",
+     "node": "1-1-1-1-1-2-1",
+     "flow_MW": 3201.2056834849527,
+     "direction": "1->2",
+     "limit_MW": 15660.0
+    },
+    "n_binding_ge_99_9pct": 0,
+    "n_above_ATC": 0,
+    "n_dual_active": 0,
+    "max_dual_abs_USD_per_MWh": 0.0,
+    "n_pairs_with_any_tie_line_at_DC_limit": 0,
+    "n_pairs_all_tie_lines_at_DC_limit": 0,
+    "max_tie_line_loading_pct": 28.30458908248426,
+    "max_sum_abs_tie_flow_pct_of_TTC": 18.397733813131914
+   },
+   "1-3": {
+    "stage_node_pairs": 582,
+    "max_ATC_utilisation_pct": 11.261380445403853,
+    "p95_ATC_utilisation_pct": 9.690197149737143,
+    "mean_ATC_utilisation_pct": 7.655969666896483,
+    "min_ATC_slack_MW": 14854.844913439394,
+    "worst": {
+     "stage": "winter_night",
+     "node": "0-1-0-2-1-2-0-0",
+     "flow_MW": -1885.1550865606052,
+     "direction": "3->1",
+     "limit_MW": 16740.0
+    },
+    "n_binding_ge_99_9pct": 0,
+    "n_above_ATC": 0,
+    "n_dual_active": 0,
+    "max_dual_abs_USD_per_MWh": 0.0,
+    "n_pairs_with_any_tie_line_at_DC_limit": 0,
+    "n_pairs_all_tie_lines_at_DC_limit": 0,
+    "max_tie_line_loading_pct": 22.075752631456886,
+    "max_sum_abs_tie_flow_pct_of_TTC": 10.291592466546183
+   },
+   "1-9": {
+    "stage_node_pairs": 582,
+    "max_ATC_utilisation_pct": 1.523509589375432,
+    "p95_ATC_utilisation_pct": 1.0765519119233495,
+    "mean_ATC_utilisation_pct": 0.4814680374547954,
+    "min_ATC_slack_MW": 8774.255295586649,
+    "worst": {
+     "stage": "winter_night",
+     "node": "1-1-1-2-1-2-2-0",
+     "flow_MW": 135.744704413351,
+     "direction": "1->9",
+     "limit_MW": 8910.0
+    },
+    "n_binding_ge_99_9pct": 0,
+    "n_above_ATC": 0,
+    "n_dual_active": 0,
+    "max_dual_abs_USD_per_MWh": 0.0,
+    "n_pairs_with_any_tie_line_at_DC_limit": 0,
+    "n_pairs_all_tie_lines_at_DC_limit": 0,
+    "max_tie_line_loading_pct": 1.3711586304378889,
+    "max_sum_abs_tie_flow_pct_of_TTC": 1.3711586304378889
+   }
+  },
+  "zones": {
+   "Z1": {
+    "stage_node_pairs": 582,
+    "import_cap_MW": 9123.225635926565,
+    "D_peak_MW": 9123.225635926565,
+    "beta_imp": 1.0,
+    "max_import_utilisation_pct": -0.6624897502033811,
+    "p95_import_utilisation_pct": -6.118142998138362,
+    "min_import_slack_MW": 9183.666070652505,
+    "worst": {
+     "stage": "winter_day",
+     "node": "0-1-1-2-0-2-0",
+     "import_MW": -60.44043472594072
+    },
+    "n_binding_ge_99_9pct": 0,
+    "n_above_cap": 0,
+    "n_dual_active": 0,
+    "max_dual_abs_USD_per_MWh": 0.0,
+    "max_import_pct_of_zonal_demand": -0.7880074532179953,
+    "max_import_minus_zonal_demand_MW": -6552.299078620964,
+    "n_net_importer": 0
+   },
+   "Z2": {
+    "stage_node_pairs": 582,
+    "import_cap_MW": 13439.152419090971,
+    "D_peak_MW": 13439.152419090971,
+    "beta_imp": 1.0,
+    "max_import_utilisation_pct": 23.819996854395995,
+    "p95_import_utilisation_pct": 22.358762268184808,
+    "min_import_slack_MW": 10237.94673560602,
+    "worst": {
+     "stage": "winter_day",
+     "node": "1-1-1-1-1-2-1",
+     "import_MW": 3201.2056834849527
+    },
+    "n_binding_ge_99_9pct": 0,
+    "n_above_cap": 0,
+    "n_dual_active": 0,
+    "max_dual_abs_USD_per_MWh": 0.0,
+    "max_import_pct_of_zonal_demand": 33.09809202440852,
+    "max_import_minus_zonal_demand_MW": -6073.725815668966,
+    "n_net_importer": 582
+   },
+   "Z3": {
+    "stage_node_pairs": 582,
+    "import_cap_MW": 9995.497558877998,
+    "D_peak_MW": 9995.497558877998,
+    "beta_imp": 1.0,
+    "max_import_utilisation_pct": -6.264935077839209,
+    "p95_import_utilisation_pct": -9.434785500810039,
+    "min_import_slack_MW": 10621.708991648708,
+    "worst": {
+     "stage": "fall_night",
+     "node": "1-1-1-2-2-0",
+     "import_MW": -626.2114327707095
+    },
+    "n_binding_ge_99_9pct": 0,
+    "n_above_cap": 0,
+    "n_dual_active": 0,
+    "max_dual_abs_USD_per_MWh": 0.0,
+    "max_import_pct_of_zonal_demand": -8.929855153292422,
+    "max_import_minus_zonal_demand_MW": -7561.292254570087,
+    "n_net_importer": 0
+   },
+   "Z9": {
+    "stage_node_pairs": 582,
+    "import_cap_MW": 185.13638610446563,
+    "D_peak_MW": 185.13638610446563,
+    "beta_imp": 1.0,
+    "max_import_utilisation_pct": 73.32146169081818,
+    "p95_import_utilisation_pct": 37.981090792749875,
+    "min_import_slack_MW": 49.39168169111463,
+    "worst": {
+     "stage": "winter_night",
+     "node": "1-1-1-2-1-2-2-0",
+     "import_MW": 135.744704413351
+    },
+    "n_binding_ge_99_9pct": 0,
+    "n_above_cap": 0,
+    "n_dual_active": 0,
+    "max_dual_abs_USD_per_MWh": 0.0,
+    "max_import_pct_of_zonal_demand": 100.00000000000003,
+    "max_import_minus_zonal_demand_MW": 2.842170943040401e-14,
+    "n_net_importer": 427
+   }
+  },
+  "totals": {
+   "corridor_rows": 1746,
+   "zone_rows": 2328,
+   "corridor_binding": 0,
+   "zone_binding": 0,
+   "corridor_dual_active": 0,
+   "zone_dual_active": 0,
+   "corridor_above_ATC": 0,
+   "zone_above_cap": 0
+  },
+  "internal_line_stage_node_pairs_at_DC_limit": 892,
+  "line_stage_node_pairs": 250842,
+  "objective_with_limits_USD": 21439405852.36636,
+  "objective_expected_USD": 21439405852.36554,
+  "objective_rel_diff_vs_stored": 3.825478736477587e-14
+ },
+ "C1_stored_plan_without_limits": {
+  "objective_USD": 21439405852.366013,
+  "difference_USD": -0.000347137451171875,
+  "difference": {
+   "objective_USD": -0.000347137451171875,
+   "objective_rel": -1.6191561163695212e-14,
+   "operating_and_penalty_USD": -0.000347137451171875,
+   "generation_TWh": -1.4210854715202004e-13,
+   "renewable_TWh": 1.4210854715202004e-14,
+   "renewable_share_pct": 1.7763568394002505e-14,
+   "CO2_Mt": -8.526512829121202e-14,
+   "EENS_MWh": -5.657057045027614e-09,
+   "LOLE_h": 0.0
+  },
+  "totals_with": {
+   "objective_USD": 21439405852.36636,
+   "objective_MUSD": 21439.40585236636,
+   "investment_USD": 4509631500.0,
+   "operating_and_penalty_USD": 16929774352.36636,
+   "generation_TWh": 215.5958903630518,
+   "renewable_TWh": 31.150987872434797,
+   "renewable_share_pct": 14.448785558935386,
+   "CO2_Mt": 75.50597652957957,
+   "EENS_MWh": 19395.401018145112,
+   "LOLE_h": 199.8239999994612,
+   "objective_by_variable_family_USD": {
+    "P_c": 770320614.987565,
+    "P_j": 63359210.64247854,
+    "V": 3602336.342999995,
+    "Y": 9574552160.14046,
+    "Z": 14224470.753418546,
+    "p_seg": 5905405339.258753,
+    "u_seg": 598310220.239961,
+    "x": 4509631500.0
+   },
+   "line_stage_node_pairs_at_DC_limit_ge_99_9pct": 892,
+   "line_stage_node_pairs": 250842
+  },
+  "totals_without": {
+   "objective_USD": 21439405852.366013,
+   "objective_MUSD": 21439.405852366013,
+   "investment_USD": 4509631500.0,
+   "operating_and_penalty_USD": 16929774352.366013,
+   "generation_TWh": 215.59589036305167,
+   "renewable_TWh": 31.15098787243481,
+   "renewable_share_pct": 14.448785558935404,
+   "CO2_Mt": 75.50597652957948,
+   "EENS_MWh": 19395.401018139455,
+   "LOLE_h": 199.8239999994612,
+   "objective_by_variable_family_USD": {
+    "P_c": 755142106.1948836,
+    "P_j": 78537719.4351633,
+    "V": 3602336.3429999957,
+    "Y": 9574552160.140417,
+    "Z": 14224470.753417563,
+    "p_seg": 5905405339.258739,
+    "u_seg": 598310220.2397257,
+    "x": 4509631500.0
+   },
+   "line_stage_node_pairs_at_DC_limit_ge_99_9pct": 893,
+   "line_stage_node_pairs": 250842
+  },
+  "utilisation_vs_removed_limits": {
+   "corridor_rows": 1746,
+   "zone_rows": 2328,
+   "corridor_binding": 0,
+   "zone_binding": 0,
+   "corridor_dual_active": null,
+   "zone_dual_active": null,
+   "corridor_above_ATC": 0,
+   "zone_above_cap": 0
+  },
+  "max_corridor_utilisation_pct": {
+   "1-2": 19.55028997052662,
+   "1-3": 11.261380445403862,
+   "1-9": 1.574824005575231
+  },
+  "max_import_utilisation_pct": {
+   "Z1": -0.4496862286629275,
+   "Z2": 22.781015602110084,
+   "Z3": -6.51066057502045,
+   "Z9": 75.79105428663681
+  }
+ },
+ "C2_resolve_without_limits": {
+  "stored": {
+   "objective": 21439405852.36554,
+   "bound": 21045318943.812244,
+   "gap": 0.01838142863039337,
+   "nodes": 1.0,
+   "solve_seconds": 148.0901048999949,
+   "build_seconds": 59.51943359999859,
+   "start": "_runs/g_r1c_L5b_zero_state_fixed_node_fast/gurobi_result.json",
+   "plan": {
+    "units": 65,
+    "MW": 18515.0,
+    "units_by_tech": {
+     "coal": 1,
+     "adv_ct": 3,
+     "ccgt": 12,
+     "wind": 25,
+     "solar": 24
+    },
+    "MW_by_tech": {
+     "coal": 780.0,
+     "adv_ct": 711.0,
+     "ccgt": 8424.0,
+     "wind": 5000.0,
+     "solar": 3600.0
+    },
+    "MW_by_zone": {
+     "Z2": 6236.0,
+     "Z3": 6084.0,
+     "Z1": 6045.0,
+     "Z9": 150.0
+    },
+    "MW_by_bus": {
+     "3": 2154.0,
+     "4": 1402.0,
+     "7": 850.0,
+     "12": 1339.0,
+     "37": 300.0,
+     "117": 600.0,
+     "121": 780.0,
+     "130": 400.0,
+     "133": 902.0,
+     "137": 1102.0,
+     "159": 750.0,
+     "178": 702.0,
+     "181": 400.0,
+     "187": 200.0,
+     "188": 400.0,
+     "190": 702.0,
+     "192": 200.0,
+     "194": 474.0,
+     "219": 702.0,
+     "220": 150.0,
+     "221": 300.0,
+     "223": 150.0,
+     "224": 200.0,
+     "225": 200.0,
+     "226": 200.0,
+     "231": 1404.0,
+     "235": 150.0,
+     "237": 702.0,
+     "238": 150.0,
+     "240": 200.0,
+     "281": 200.0,
+     "9049": 150.0
+    }
+   }
+  },
+  "noATC_start_stored": {
+   "objective": 21439405852.365486,
+   "bound": 21045318943.63993,
+   "gap": 0.01838142863842817,
+   "nodes": 1.0,
+   "solve_seconds": 153.52659770002356,
+   "build_seconds": 56.79761849998613,
+   "start": "_runs/g_r1c_L5c_strata_q90_node_fast/gurobi_result.json",
+   "gurobi_rows": 2902938,
+   "plan": {
+    "units": 65,
+    "MW": 18515.0,
+    "units_by_tech": {
+     "coal": 1,
+     "adv_ct": 3,
+     "ccgt": 12,
+     "wind": 25,
+     "solar": 24
+    },
+    "MW_by_tech": {
+     "coal": 780.0,
+     "adv_ct": 711.0,
+     "ccgt": 8424.0,
+     "wind": 5000.0,
+     "solar": 3600.0
+    },
+    "MW_by_zone": {
+     "Z2": 6236.0,
+     "Z3": 6084.0,
+     "Z1": 6045.0,
+     "Z9": 150.0
+    },
+    "MW_by_bus": {
+     "3": 2154.0,
+     "4": 1402.0,
+     "7": 850.0,
+     "12": 1339.0,
+     "37": 300.0,
+     "117": 600.0,
+     "121": 780.0,
+     "130": 400.0,
+     "133": 902.0,
+     "137": 1102.0,
+     "159": 750.0,
+     "178": 702.0,
+     "181": 400.0,
+     "187": 200.0,
+     "188": 400.0,
+     "190": 702.0,
+     "192": 200.0,
+     "194": 474.0,
+     "219": 702.0,
+     "220": 150.0,
+     "221": 300.0,
+     "223": 150.0,
+     "224": 200.0,
+     "225": 200.0,
+     "226": 200.0,
+     "231": 1404.0,
+     "235": 150.0,
+     "237": 702.0,
+     "238": 150.0,
+     "240": 200.0,
+     "281": 200.0,
+     "9049": 150.0
+    }
+   },
+   "plan_identical_to_stored": true,
+   "units_differing": []
+  },
+  "noATC_start_L5b_control": {
+   "objective": 21439405852.37097,
+   "bound": 21075249995.2755,
+   "gap": 0.016985352094316487,
+   "nodes": 1.0,
+   "solve_seconds": 268.29701920002117,
+   "build_seconds": 63.616936500009615,
+   "start": "_runs/g_r1c_L5b_zero_state_fixed_node_fast/gurobi_result.json",
+   "plan": {
+    "units": 65,
+    "MW": 18515.0,
+    "units_by_tech": {
+     "coal": 1,
+     "adv_ct": 3,
+     "ccgt": 12,
+     "wind": 25,
+     "solar": 24
+    },
+    "MW_by_tech": {
+     "coal": 780.0,
+     "adv_ct": 711.0,
+     "ccgt": 8424.0,
+     "wind": 5000.0,
+     "solar": 3600.0
+    },
+    "MW_by_zone": {
+     "Z2": 6236.0,
+     "Z3": 6084.0,
+     "Z1": 6045.0,
+     "Z9": 150.0
+    },
+    "MW_by_bus": {
+     "3": 2154.0,
+     "4": 1402.0,
+     "7": 850.0,
+     "12": 1339.0,
+     "37": 300.0,
+     "117": 600.0,
+     "121": 780.0,
+     "130": 400.0,
+     "133": 902.0,
+     "137": 400.0,
+     "159": 750.0,
+     "178": 702.0,
+     "181": 1102.0,
+     "187": 200.0,
+     "188": 400.0,
+     "190": 702.0,
+     "192": 200.0,
+     "194": 474.0,
+     "219": 702.0,
+     "220": 150.0,
+     "221": 300.0,
+     "223": 150.0,
+     "224": 200.0,
+     "225": 200.0,
+     "226": 200.0,
+     "231": 1404.0,
+     "235": 150.0,
+     "237": 702.0,
+     "238": 150.0,
+     "240": 200.0,
+     "281": 200.0,
+     "9049": 150.0
+    }
+   },
+   "plan_identical_to_stored": false,
+   "units_differing": [
+    "ccgt_6",
+    "ccgt_9"
+   ],
+   "units_differing_detail": {
+    "ccgt_6": {
+     "tech": "ccgt",
+     "bus": 137,
+     "zone": "Z2",
+     "MW": 702.0,
+     "stored": 1,
+     "control": 0
+    },
+    "ccgt_9": {
+     "tech": "ccgt",
+     "bus": 181,
+     "zone": "Z2",
+     "MW": 702.0,
+     "stored": 0,
+     "control": 1
+    }
+   },
+   "fixed_plan_evaluation": {
+    "with_limits": {
+     "objective_USD": 21439405852.366287,
+     "objective_MUSD": 21439.405852366286,
+     "investment_USD": 4509631500.0,
+     "operating_and_penalty_USD": 16929774352.366287,
+     "generation_TWh": 215.59589036305175,
+     "renewable_TWh": 31.1509878724348,
+     "renewable_share_pct": 14.448785558935393,
+     "CO2_Mt": 75.50597652957958,
+     "EENS_MWh": 19395.401018144723,
+     "LOLE_h": 199.8239999994612,
+     "line_stage_node_pairs_at_DC_limit_ge_99_9pct": 896,
+     "line_stage_node_pairs": 250842
+    },
+    "without_limits": {
+     "objective_USD": 21439405852.36621,
+     "objective_MUSD": 21439.40585236621,
+     "investment_USD": 4509631500.0,
+     "operating_and_penalty_USD": 16929774352.36621,
+     "generation_TWh": 215.59589036305184,
+     "renewable_TWh": 31.15098787243481,
+     "renewable_share_pct": 14.448785558935391,
+     "CO2_Mt": 75.50597652957958,
+     "EENS_MWh": 19395.40101814237,
+     "LOLE_h": 199.8239999994612,
+     "line_stage_node_pairs_at_DC_limit_ge_99_9pct": 890,
+     "line_stage_node_pairs": 250842
+    },
+    "utilisation_with": {
+     "corridor_rows": 1746,
+     "zone_rows": 2328,
+     "corridor_binding": 0,
+     "zone_binding": 0,
+     "corridor_dual_active": 0,
+     "zone_dual_active": 0,
+     "corridor_above_ATC": 0,
+     "zone_above_cap": 0
+    },
+    "max_corridor_utilisation_pct": {
+     "1-2": 19.926158990671876,
+     "1-3": 11.261380445403859,
+     "1-9": 1.574824005575231
+    },
+    "max_import_utilisation_pct": {
+     "Z1": 1.6800966492890936,
+     "Z2": 23.218997750977834,
+     "Z3": -6.382075371179341,
+     "Z9": 75.79105428663681
+    },
+    "objective_with_minus_stored_plan_with_USD": -7.2479248046875e-05,
+    "wall_seconds": {
+     "build": 58.70597789998283,
+     "lp_with_atc": 34.062487899995176,
+     "lp_without_atc": 30.71374169999035,
+     "total": 150.934972499992
+    }
+   },
+   "out_of_sample_test": {
+    "source": "_runs\\peak_oos_R1c_L5c_q90_noATC_ctrl\\RESULTS_R1c_L5c_q90_noATC_ctrl_peak_oos.json",
+    "unserved_MWh": 36851.015693008325,
+    "unserved_pct": 0.01715523853372031,
+    "hours_with_shedding": 386,
+    "max_shed_MW": 742.0061499617025,
+    "shed_MWh_by_zone": {
+     "Z2": 22910.578916613387,
+     "Z1": 8648.307048013648,
+     "Z3": 5292.129728381298
+    },
+    "hours_atc_binding": 0,
+    "hours_import_limit_binding": 0,
+    "max_lines_at_limit": 9,
+    "sensitivity_real_peak": {
+     "hours_import_limit_binding": 0,
+     "unserved_MWh": 36851.01569300826
+    },
+    "seconds": 353.63217249998706
+   }
+  },
+  "stored_plan_out_of_sample_test": {
+   "unserved_MWh": 36851.01569299318,
+   "unserved_pct": 0.01715523853371326,
+   "hours_with_shedding": 386,
+   "max_shed_MW": 742.0061499615401,
+   "shed_MWh_by_zone": {
+    "Z2": 22910.578916613398,
+    "Z1": 8648.307048000073,
+    "Z3": 5292.1297283796985
+   },
+   "hours_atc_binding": 0,
+   "hours_import_limit_binding": 0,
+   "max_lines_at_limit": 9
+  },
+  "parameters": {
+   "Threads": 6,
+   "Presolve": 2,
+   "MIPFocus": 1,
+   "MIPGap": 0.02,
+   "TimeLimit": 21600.0,
+   "NodefileStart": 2.0,
+   "Seed": 0,
+   "Method": 2,
+   "Cuts": 1
+  },
+  "objective_difference_noATC_minus_stored_USD": -5.340576171875e-05,
+  "bound_difference_noATC_minus_stored_USD": -0.17231369018554688,
+  "mipgap_2pct_of_objective_USD": 428788117.0473108,
+  "achieved_gap_USD": 394086908.55329514,
+  "verdict_noATC_start_stored": "unchanged: the same 65 units are built",
+  "verdict_control": "different units (ccgt_6, ccgt_9): same technology and MW, MW by zone equal; objective with the limits for this plan differs from the stored plan by -0.000072 $",
+  "out_of_sample_test": {
+   "noATC_start_stored": "not run: the plan is identical to the stored plan, whose test (Table S8) applies",
+   "control": "run: see noATC_start_L5b_control.out_of_sample_test"
+  }
+ },
+ "structural_reason": {
+  "import_cap": "Net import of zone z = its demand - local generation - its shedding (lossless DC balance, sum of nodal balances over the zone); with generation >= 0 and 0 <= U <= Pd it is at most the zonal demand of that stage-node, and D_peak is the maximum zonal demand over all stage-nodes, so with beta_imp = 1 the cap cannot bind in the tree for any plan.",
+  "check_max_import_minus_zonal_demand_MW": {
+   "Z1": -6552.299078620964,
+   "Z2": -6073.725815668966,
+   "Z3": -7561.292254570087,
+   "Z9": 2.842170943040401e-14
+  },
+  "atc": "Every corridor joins hub Z1 to one radial zone, so the corridor flow equals that zone's net import. Into the zone it is at most the zonal peak; out of the zone, without shedding, at most its existing plus all candidate capacity minus its lowest demand.",
+  "atc_bounds": {
+   "Z1-Z2": {
+    "ATC_MW": 15660.0,
+    "max_import_into_zone_MW": 13439.152419090971,
+    "max_export_no_shedding_MW": 11561.446040246106,
+    "zone_existing_MW": 9590.0,
+    "zone_candidate_MW": 11050.0,
+    "zone_min_demand_MW": 9078.553959753894,
+    "import_below_ATC": true,
+    "export_below_ATC": true
+   },
+   "Z1-Z3": {
+    "ATC_MW": 16740.0,
+    "max_import_into_zone_MW": 9995.497558877998,
+    "max_export_no_shedding_MW": 10528.739060243488,
+    "zone_existing_MW": 9100.0,
+    "zone_candidate_MW": 8181.0,
+    "zone_min_demand_MW": 6752.260939756512,
+    "import_below_ATC": true,
+    "export_below_ATC": true
+   },
+   "Z1-Z9": {
+    "ATC_MW": 8910.0,
+    "max_import_into_zone_MW": 185.13638610446563,
+    "max_export_no_shedding_MW": 534.9347712750392,
+    "zone_existing_MW": 410.0,
+    "zone_candidate_MW": 250.0,
+    "zone_min_demand_MW": 125.06522872496078,
+    "import_below_ATC": true,
+    "export_below_ATC": true
+   }
+  }
+ },
+ "out_of_sample_reference": {
+  "source": "figures_R1/figures_tables_R1_L5c.json S8 (Table S8, 8,760 h of 2018)",
+  "hours": 8760,
+  "hours_atc_binding": 0,
+  "hours_import_binding": 0,
+  "hours_internal_line_at_limit": 5823,
+  "max_internal_lines_at_limit": 9,
+  "hours_shedding": 386
+ },
+ "wall_seconds": {
+  "B_and_C1_fixed_plan_LPs": {
+   "build": 69.6251775000128,
+   "lp_with_atc": 31.134742199996253,
+   "lp_without_atc": 27.984089499979746,
+   "total": 160.80554810000467
+  },
+  "C2_noATC": {
+   "build": 56.79761849998613,
+   "solve": 153.52659770002356
+  },
+  "C2_control": {
+   "build": 63.616936500009615,
+   "solve": 268.29701920002117
+  },
+  "control_plan_fixed_LPs": {
+   "build": 58.70597789998283,
+   "lp_with_atc": 34.062487899995176,
+   "lp_without_atc": 30.71374169999035,
+   "total": 150.934972499992
+  },
+  "control_plan_out_of_sample": 353.63217249998706,
+  "stored_run": {
+   "build": 59.51943359999859,
+   "solve": 148.0901048999949
+  }
+ },
+ "files": {
+  "scripts": [
+   "model_B1/reeval_atc_check_r1c_L5c.py",
+   "model_B1/solve_gurobi_r1c_noatc.py",
+   "model_B1/run_gurobi_r1c_noatc.sh",
+   "model_B1/results_atc_check_r1c_L5c.py",
+   "scenarios_C2/13_PeakOOS_R1c_L5c_noATC.py"
+  ],
+  "runs": [
+   "_runs/g_r1c_L5c_q90_atc_check/",
+   "_runs/g_r1c_L5c_q90_noATC/",
+   "_runs/g_r1c_L5c_q90_noATC_startL5b/",
+   "_runs/g_r1c_L5c_q90_noATC_startL5b_planeval/",
+   "_runs/peak_oos_R1c_L5c_q90_noATC_ctrl/"
+  ]
+ },
+ "proposed_text": {
+  "status": "PROPOSED; not merged into reply_content_R1_L5c_v02.py, mark_revision_R1.py or mark_supplementary_R1.py",
+  "reply_R2_C9a": {
+   "Response": "We agree that neither limit changes the solution in this case, and we now show this directly with a run without both constraints.",
+   "What we did": "With the revised plan fixed, we solved the operating problem once. At each of the 582 stage-node pairs, we recorded every corridor flow against its ATC and every zonal net import against its cap, with the dual values. We then removed both constraint families, kept the DC line limits and all other constraints, and evaluated the same plan. Finally, we re-solved the extended model without both families, with the same Gurobi settings and 2% gap.",
+   "Result": "No ATC limit or import cap binds at any stage-node pair, and all their dual values are zero. Corridor flows reach at most 20.4% (Z1-Z2), 11.3% (Z1-Z3) and 1.5% (Z1-Z9) of the ATC, and no tie-line reaches its own DC limit. Net imports reach at most 23.8% of the cap in Z2 and 73.3% in Z9, while Z1 and Z3 export throughout. Without both constraints, the plan keeps its objective of 21,439.4 M$ (difference below 0.001 $), its EENS of 19,395 MWh and its LOLE of 200 h. The re-solve builds the same 65 units (18,515 MW), with the same objective and bound (21,045.3 M$, gap 1.84%). Started from the starting point of the original run, it places one 702 MW CCGT at bus 181 instead of bus 137, both in Z2. That plan has the same objective, to 0.01 $, also with both limits, and the same out-of-sample shortfall. It is therefore a tie of the original model, not an effect of the limits. The reason is structural. With phi_z = 1, a zone's net import equals its demand minus local generation and shedding, so it cannot exceed the zonal peak. Each corridor joins Z1 to one other zone, and both that zone's peak demand and its largest possible surplus (all existing and candidate capacity minus its lowest demand) stay below the ATC. Out of sample, neither limit binds in any of the 8,760 hours. The limits that bind are internal lines, at their limit in 892 of 250,842 line-stage-node pairs and in 5,823 of the 8,760 hours (Table S8). We keep both constraints as safeguards for other network designs and data, and Section 7.2 now states that they do not change the solution in this case.",
+   "Where": "Section 7.2, paragraph on the cause of the residual shedding (two added sentences); Table S8, note (added in-sample sentences). **Same point raised in** R1-C6c and R2-C7c."
+  },
+  "section_7_2_addition": "In the scenario tree, no ATC limit or import cap binds at any stage-node pair, and re-solving the extended model without both constraints builds the same 65 units at the same cost (Table S8). Because $\\phi_z=1$ and each ATC exceeds both the peak demand and the largest possible surplus of the zone its corridor serves, neither limit can change the solution in this case.",
+  "table_S8_note_addition": "In the scenario tree (582 stage-node pairs), the extended plan uses at most 20.4\\%, 11.3\\% and 1.5\\% of the Z1-Z2, Z1-Z3 and Z1-Z9 ATC. It uses at most 23.8\\% (Z2) and 73.3\\% (Z9) of the import limits, and Z1 and Z3 are net exporters throughout. All dual values of both constraints are zero. Without both constraints, the same plan has the same objective (21,439.4~M\\$), and the re-solved model builds the same 65 units.",
+  "merge_notes": "- `reply_content_R1_L5c_v02.py`, rep(\"R2-C9a\"): the `notdone` item (\"A comparison run with and without these constraints was not made ...\") is now false and must be dropped; replace the response with the proposed text above. - Same file, the general-comment reply (`notdone`, \"Some requested analyses were not run: ... a run without the ATC and import limits (R2-C9a) ...\"): remove R2-C9a from that list. - The revised Section 7.2 sentence \"the ATC limits bind only when all tie-lines of a corridor are heavily loaded\" stays correct; the new sentences add the in-sample and with/without evidence.",
+  "advisor_checks": "1. The re-solve started from the stored plan stops at the root because that start is already within the 2% gap, so on its own it would show little. The claim rests on the zero duals, the unchanged fixed-plan objective, the unchanged LP-relaxation bound, the structural bounds and the control run. 2. The control run found a tied alternative plan (one CCGT at bus 181 instead of 137). The reply mentions it; dropping that sentence would make the reply shorter but less complete. 3. The ATC bound in the export direction assumes that a zone does not shed its own load while exporting. 4. Renewable share 14.45% here is the expected leaf value of the fixed-plan LP; check it against the manuscript's revised value before quoting it anywhere (it is not used in the proposed text)."
+ }
+}

@@ -1,0 +1,955 @@
+{
+ "date": "2026-12-05 04:23",
+ "rows": [
+  {
+   "experiment": "F1 re-optimized",
+   "siting": "A",
+   "network": "A",
+   "status": "done",
+   "units": 49,
+   "MW": 8600.0,
+   "objective_exact_MUSD": 3098482.770185085,
+   "gap": 0.0,
+   "EENS_MWh": 103092440.38877243,
+   "EENS_pct": 47.94038806117733,
+   "EENS_by_zone_MWh": {
+    "1": 41483863.25549741,
+    "2": 44889158.36315192,
+    "3": 15503517.170477632,
+    "9": 1215901.599645464
+   },
+   "EENS_pct_by_zone": {
+    "1": 69.23475029219514,
+    "2": 50.85842837046352,
+    "3": 23.616697632331036,
+    "9": 99.99999999999996
+   },
+   "LOLE_h": 8759.999999999996,
+   "line_stage_node_pairs_at_limit": 3786,
+   "renewable_share_pct": 27.788246088990814,
+   "runtime_s": 62.64100003242493,
+   "by_technology": {
+    "wind": {
+     "units": 25,
+     "MW": 5000.0
+    },
+    "solar": {
+     "units": 24,
+     "MW": 3600.0
+    }
+   },
+   "by_zone": {
+    "2": {
+     "units": 49,
+     "MW": 8600.0
+    }
+   },
+   "run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_baseline_A"
+  },
+  {
+   "experiment": "F1 re-optimized",
+   "siting": "A",
+   "network": "B",
+   "status": "done",
+   "units": 54,
+   "MW": 12110.0,
+   "objective_exact_MUSD": 3065237.005179177,
+   "gap": 0.0,
+   "EENS_MWh": 101965454.68047331,
+   "EENS_pct": 47.41631343464298,
+   "EENS_by_zone_MWh": {
+    "1": 35351336.72656352,
+    "2": 51494077.40962326,
+    "3": 13904138.944639951,
+    "9": 1215901.59964661
+   },
+   "EENS_pct_by_zone": {
+    "1": 58.9998321921546,
+    "2": 58.3416562693169,
+    "3": 21.18034518765883,
+    "9": 99.99999999999999
+   },
+   "LOLE_h": 8759.999999999996,
+   "line_stage_node_pairs_at_limit": 3035,
+   "renewable_share_pct": 27.511294896665685,
+   "runtime_s": 114.62199997901917,
+   "by_technology": {
+    "ccgt": {
+     "units": 5,
+     "MW": 3510.0
+    },
+    "wind": {
+     "units": 25,
+     "MW": 5000.0
+    },
+    "solar": {
+     "units": 24,
+     "MW": 3600.0
+    }
+   },
+   "by_zone": {
+    "3": {
+     "units": 5,
+     "MW": 3510.0
+    },
+    "2": {
+     "units": 49,
+     "MW": 8600.0
+    }
+   },
+   "run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_sA_nB"
+  },
+  {
+   "experiment": "F1 re-optimized",
+   "siting": "A",
+   "network": "C",
+   "status": "done",
+   "units": 54,
+   "MW": 12110.0,
+   "objective_exact_MUSD": 2717053.8466341086,
+   "gap": 5.391294514883173e-15,
+   "EENS_MWh": 90344653.47809857,
+   "EENS_pct": 42.01236997261282,
+   "EENS_by_zone_MWh": {
+    "1": 41014123.85424546,
+    "2": 45393457.44353972,
+    "3": 2721170.5806668173,
+    "9": 1215901.59964661
+   },
+   "EENS_pct_by_zone": {
+    "1": 68.45077581155323,
+    "2": 51.429788128448656,
+    "3": 4.145192481354169,
+    "9": 99.99999999999999
+   },
+   "LOLE_h": 8759.999999999996,
+   "line_stage_node_pairs_at_limit": 2487,
+   "renewable_share_pct": 24.947481164001044,
+   "runtime_s": 73.08299994468689,
+   "by_technology": {
+    "ccgt": {
+     "units": 5,
+     "MW": 3510.0
+    },
+    "wind": {
+     "units": 25,
+     "MW": 5000.0
+    },
+    "solar": {
+     "units": 24,
+     "MW": 3600.0
+    }
+   },
+   "by_zone": {
+    "3": {
+     "units": 5,
+     "MW": 3510.0
+    },
+    "2": {
+     "units": 49,
+     "MW": 8600.0
+    }
+   },
+   "run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_sA_nC"
+  },
+  {
+   "experiment": "F1 re-optimized",
+   "siting": "B",
+   "network": "A",
+   "status": "NOT RUNNABLE",
+   "reason": "siting B uses buses [9049, 9050], which network A does not have (300-bus network); no data patched"
+  },
+  {
+   "experiment": "F1 re-optimized",
+   "siting": "B",
+   "network": "B",
+   "status": "done",
+   "units": 65,
+   "MW": 15236.0,
+   "objective_exact_MUSD": 742489.9703504056,
+   "gap": 2.9266971453786108e-05,
+   "EENS_MWh": 24235484.514761604,
+   "EENS_pct": 11.27006527449379,
+   "EENS_by_zone_MWh": {
+    "1": 1158172.433567792,
+    "2": 14016470.368674539,
+    "3": 9060841.712519271,
+    "9": 0.0
+   },
+   "EENS_pct_by_zone": {
+    "1": 1.9329390500454082,
+    "2": 15.880352411274673,
+    "3": 13.802491180935586,
+    "9": 0.0
+   },
+   "LOLE_h": 8759.999999999996,
+   "line_stage_node_pairs_at_limit": 4634,
+   "renewable_share_pct": 16.21430314868685,
+   "runtime_s": 194.59599995613098,
+   "by_technology": {
+    "conv_ct": {
+     "units": 3,
+     "MW": 300.0
+    },
+    "adv_ct": {
+     "units": 6,
+     "MW": 1422.0
+    },
+    "ccgt": {
+     "units": 7,
+     "MW": 4914.0
+    },
+    "wind": {
+     "units": 25,
+     "MW": 5000.0
+    },
+    "solar": {
+     "units": 24,
+     "MW": 3600.0
+    }
+   },
+   "by_zone": {
+    "9": {
+     "units": 2,
+     "MW": 250.0
+    },
+    "2": {
+     "units": 26,
+     "MW": 6130.0
+    },
+    "3": {
+     "units": 17,
+     "MW": 4680.0
+    },
+    "1": {
+     "units": 20,
+     "MW": 4176.0
+    }
+   },
+   "run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_baseline_B"
+  },
+  {
+   "experiment": "F1 re-optimized",
+   "siting": "B",
+   "network": "C",
+   "status": "done",
+   "units": 68,
+   "MW": 18409.0,
+   "objective_exact_MUSD": 30451.157662631784,
+   "gap": 9.652016888050769e-05,
+   "EENS_MWh": 332020.71236202354,
+   "EENS_pct": 0.1543973712811386,
+   "EENS_by_zone_MWh": {
+    "1": 5797.765255406437,
+    "2": 313258.80024521874,
+    "3": 12964.146861398302,
+    "9": 0.0
+   },
+   "EENS_pct_by_zone": {
+    "1": 0.009676216200940706,
+    "2": 0.3549153255405196,
+    "3": 0.019748443731840905,
+    "9": 0.0
+   },
+   "LOLE_h": 1196.4979999987154,
+   "line_stage_node_pairs_at_limit": 1631,
+   "renewable_share_pct": 14.461237756817539,
+   "runtime_s": 204.20700001716614,
+   "by_technology": {
+    "conv_ct": {
+     "units": 2,
+     "MW": 200.0
+    },
+    "adv_ct": {
+     "units": 5,
+     "MW": 1185.0
+    },
+    "ccgt": {
+     "units": 12,
+     "MW": 8424.0
+    },
+    "wind": {
+     "units": 25,
+     "MW": 5000.0
+    },
+    "solar": {
+     "units": 24,
+     "MW": 3600.0
+    }
+   },
+   "by_zone": {
+    "2": {
+     "units": 25,
+     "MW": 5893.0
+    },
+    "3": {
+     "units": 20,
+     "MW": 6321.0
+    },
+    "1": {
+     "units": 22,
+     "MW": 6045.0
+    },
+    "9": {
+     "units": 1,
+     "MW": 150.0
+    }
+   },
+   "run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_sB_nC"
+  },
+  {
+   "experiment": "F1 re-optimized",
+   "siting": "C",
+   "network": "A",
+   "status": "NOT RUNNABLE",
+   "reason": "siting C uses buses [9049, 9050], which network A does not have (300-bus network); no data patched"
+  },
+  {
+   "experiment": "F1 re-optimized",
+   "siting": "C",
+   "network": "B",
+   "status": "done",
+   "units": 71,
+   "MW": 20690.0,
+   "objective_exact_MUSD": 320440.70258155,
+   "gap": 9.175280812129461e-05,
+   "EENS_MWh": 9994149.448151877,
+   "EENS_pct": 4.647512475977652,
+   "EENS_by_zone_MWh": {
+    "1": 273018.60910094564,
+    "2": 670310.2111154452,
+    "3": 9050820.627935484,
+    "9": 0.0
+   },
+   "EENS_pct_by_zone": {
+    "1": 0.4556560971621595,
+    "2": 0.7594467150003196,
+    "3": 13.787225940025348,
+    "9": 0.0
+   },
+   "LOLE_h": 8759.999999999996,
+   "line_stage_node_pairs_at_limit": 3863,
+   "renewable_share_pct": 15.126263072492671,
+   "runtime_s": 1724.909999847412,
+   "by_technology": {
+    "coal": {
+     "units": 4,
+     "MW": 3120.0
+    },
+    "conv_ct": {
+     "units": 3,
+     "MW": 300.0
+    },
+    "adv_ct": {
+     "units": 4,
+     "MW": 948.0
+    },
+    "ccgt": {
+     "units": 11,
+     "MW": 7722.0
+    },
+    "wind": {
+     "units": 25,
+     "MW": 5000.0
+    },
+    "solar": {
+     "units": 24,
+     "MW": 3600.0
+    }
+   },
+   "by_zone": {
+    "3": {
+     "units": 18,
+     "MW": 6390.0
+    },
+    "2": {
+     "units": 30,
+     "MW": 9172.0
+    },
+    "9": {
+     "units": 2,
+     "MW": 250.0
+    },
+    "1": {
+     "units": 21,
+     "MW": 4878.0
+    }
+   },
+   "run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_sC_nB"
+  },
+  {
+   "experiment": "F1 re-optimized",
+   "siting": "C",
+   "network": "C",
+   "status": "done",
+   "units": 65,
+   "MW": 18241.0,
+   "objective_exact_MUSD": 21227.5456081021,
+   "gap": 5.760708739349488e-05,
+   "EENS_MWh": 13179.114718818979,
+   "EENS_pct": 0.006128595574421624,
+   "EENS_by_zone_MWh": {
+    "1": 5471.069940636371,
+    "2": 7009.73389941425,
+    "3": 698.3108787683587,
+    "9": 0.0
+   },
+   "EENS_pct_by_zone": {
+    "1": 0.009130976033688034,
+    "2": 0.00794187421683135,
+    "3": 0.0010637455163171356,
+    "9": 0.0
+   },
+   "LOLE_h": 200.56899999945378,
+   "line_stage_node_pairs_at_limit": 1072,
+   "renewable_share_pct": 14.443425221226954,
+   "runtime_s": 608.8840000629425,
+   "by_technology": {
+    "coal": {
+     "units": 1,
+     "MW": 780.0
+    },
+    "conv_ct": {
+     "units": 2,
+     "MW": 200.0
+    },
+    "adv_ct": {
+     "units": 1,
+     "MW": 237.0
+    },
+    "ccgt": {
+     "units": 12,
+     "MW": 8424.0
+    },
+    "wind": {
+     "units": 25,
+     "MW": 5000.0
+    },
+    "solar": {
+     "units": 24,
+     "MW": 3600.0
+    }
+   },
+   "by_zone": {
+    "2": {
+     "units": 26,
+     "MW": 6673.0
+    },
+    "3": {
+     "units": 17,
+     "MW": 5610.0
+    },
+    "1": {
+     "units": 21,
+     "MW": 5808.0
+    },
+    "9": {
+     "units": 1,
+     "MW": 150.0
+    }
+   },
+   "run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_baseline_C"
+  },
+  {
+   "experiment": "F2 Design C units fixed",
+   "siting": "A",
+   "network": "A",
+   "status": "done",
+   "units": 65,
+   "MW": 18241.0,
+   "objective_exact_MUSD": 3099836.9899543016,
+   "gap": 5.584025988655551e-13,
+   "EENS_MWh": 103080286.78897399,
+   "EENS_pct": 47.93473635394758,
+   "EENS_by_zone_MWh": {
+    "1": 41470061.93783607,
+    "2": 44890966.80245105,
+    "3": 15503356.449041404,
+    "9": 1215901.599645464
+   },
+   "EENS_pct_by_zone": {
+    "1": 69.21171649767844,
+    "2": 50.860477292383884,
+    "3": 23.616452803398303,
+    "9": 99.99999999999996
+   },
+   "LOLE_h": 8759.999999999996,
+   "line_stage_node_pairs_at_limit": 3786,
+   "renewable_share_pct": 27.78522966267653,
+   "runtime_s": 51.40900015830994,
+   "by_technology": {
+    "coal": {
+     "units": 1,
+     "MW": 780.0
+    },
+    "conv_ct": {
+     "units": 2,
+     "MW": 200.0
+    },
+    "adv_ct": {
+     "units": 1,
+     "MW": 237.0
+    },
+    "ccgt": {
+     "units": 12,
+     "MW": 8424.0
+    },
+    "wind": {
+     "units": 25,
+     "MW": 5000.0
+    },
+    "solar": {
+     "units": 24,
+     "MW": 3600.0
+    }
+   },
+   "by_zone": {
+    "3": {
+     "units": 16,
+     "MW": 9641.0
+    },
+    "2": {
+     "units": 49,
+     "MW": 8600.0
+    }
+   },
+   "run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_F2_Cplan_sA_nA"
+  },
+  {
+   "experiment": "F2 Design C units fixed",
+   "siting": "A",
+   "network": "B",
+   "status": "done",
+   "units": 65,
+   "MW": 18241.0,
+   "objective_exact_MUSD": 3066440.433879213,
+   "gap": 2.6114358562218324e-14,
+   "EENS_MWh": 101965454.6804741,
+   "EENS_pct": 47.41631343464335,
+   "EENS_by_zone_MWh": {
+    "1": 35351248.471376956,
+    "2": 51494165.664810605,
+    "3": 13904138.944639951,
+    "9": 1215901.59964661
+   },
+   "EENS_pct_by_zone": {
+    "1": 58.999684898114836,
+    "2": 58.341756260501576,
+    "3": 21.18034518765883,
+    "9": 99.99999999999999
+   },
+   "LOLE_h": 8759.999999999996,
+   "line_stage_node_pairs_at_limit": 3032,
+   "renewable_share_pct": 27.51129489666568,
+   "runtime_s": 77.09099984169006,
+   "by_technology": {
+    "coal": {
+     "units": 1,
+     "MW": 780.0
+    },
+    "conv_ct": {
+     "units": 2,
+     "MW": 200.0
+    },
+    "adv_ct": {
+     "units": 1,
+     "MW": 237.0
+    },
+    "ccgt": {
+     "units": 12,
+     "MW": 8424.0
+    },
+    "wind": {
+     "units": 25,
+     "MW": 5000.0
+    },
+    "solar": {
+     "units": 24,
+     "MW": 3600.0
+    }
+   },
+   "by_zone": {
+    "3": {
+     "units": 16,
+     "MW": 9641.0
+    },
+    "2": {
+     "units": 49,
+     "MW": 8600.0
+    }
+   },
+   "run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_F2_Cplan_sA_nB"
+  },
+  {
+   "experiment": "F2 Design C units fixed",
+   "siting": "A",
+   "network": "C",
+   "status": "done",
+   "units": 65,
+   "MW": 18241.0,
+   "objective_exact_MUSD": 2718257.1432485906,
+   "gap": 0.0,
+   "EENS_MWh": 90344655.63876489,
+   "EENS_pct": 42.01237097737303,
+   "EENS_by_zone_MWh": {
+    "1": 41014123.34153736,
+    "2": 45393460.11691416,
+    "3": 2721170.580666778,
+    "9": 1215901.59964661
+   },
+   "EENS_pct_by_zone": {
+    "1": 68.45077495586585,
+    "2": 51.42979115732306,
+    "3": 4.145192481354109,
+    "9": 99.99999999999999
+   },
+   "LOLE_h": 8759.999999999996,
+   "line_stage_node_pairs_at_limit": 2487,
+   "renewable_share_pct": 24.947481596272922,
+   "runtime_s": 68.43099999427795,
+   "by_technology": {
+    "coal": {
+     "units": 1,
+     "MW": 780.0
+    },
+    "conv_ct": {
+     "units": 2,
+     "MW": 200.0
+    },
+    "adv_ct": {
+     "units": 1,
+     "MW": 237.0
+    },
+    "ccgt": {
+     "units": 12,
+     "MW": 8424.0
+    },
+    "wind": {
+     "units": 25,
+     "MW": 5000.0
+    },
+    "solar": {
+     "units": 24,
+     "MW": 3600.0
+    }
+   },
+   "by_zone": {
+    "3": {
+     "units": 16,
+     "MW": 9641.0
+    },
+    "2": {
+     "units": 49,
+     "MW": 8600.0
+    }
+   },
+   "run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_F2_Cplan_sA_nC"
+  },
+  {
+   "experiment": "F2 Design C units fixed",
+   "siting": "B",
+   "network": "A",
+   "status": "NOT RUNNABLE",
+   "reason": "siting B uses buses [9049, 9050], which network A does not have (300-bus network); no data patched"
+  },
+  {
+   "experiment": "F2 Design C units fixed",
+   "siting": "B",
+   "network": "B",
+   "status": "done",
+   "units": 65,
+   "MW": 18241.0,
+   "objective_exact_MUSD": 743782.9923305727,
+   "gap": 3.446538289975675e-15,
+   "EENS_MWh": 24257041.74878213,
+   "EENS_pct": 11.280089890853365,
+   "EENS_by_zone_MWh": {
+    "1": 1087204.8909250912,
+    "2": 14109042.41036589,
+    "3": 9060794.447491148,
+    "9": 0.0
+   },
+   "EENS_pct_by_zone": {
+    "1": 1.8144973305880874,
+    "2": 15.985234496908399,
+    "3": 13.802419181539225,
+    "9": 0.0
+   },
+   "LOLE_h": 8759.999999999996,
+   "line_stage_node_pairs_at_limit": 4741,
+   "renewable_share_pct": 16.216135230892572,
+   "runtime_s": 64.23199987411499,
+   "by_technology": {
+    "coal": {
+     "units": 1,
+     "MW": 780.0
+    },
+    "conv_ct": {
+     "units": 2,
+     "MW": 200.0
+    },
+    "adv_ct": {
+     "units": 1,
+     "MW": 237.0
+    },
+    "ccgt": {
+     "units": 12,
+     "MW": 8424.0
+    },
+    "wind": {
+     "units": 25,
+     "MW": 5000.0
+    },
+    "solar": {
+     "units": 24,
+     "MW": 3600.0
+    }
+   },
+   "by_zone": {
+    "2": {
+     "units": 26,
+     "MW": 6673.0
+    },
+    "3": {
+     "units": 17,
+     "MW": 5610.0
+    },
+    "1": {
+     "units": 21,
+     "MW": 5808.0
+    },
+    "9": {
+     "units": 1,
+     "MW": 150.0
+    }
+   },
+   "run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_F2_Cplan_sB_nB"
+  },
+  {
+   "experiment": "F2 Design C units fixed",
+   "siting": "B",
+   "network": "C",
+   "status": "done",
+   "units": 65,
+   "MW": 18241.0,
+   "objective_exact_MUSD": 30945.39075965257,
+   "gap": 0.0,
+   "EENS_MWh": 337553.54660669866,
+   "EENS_pct": 0.15697026818577703,
+   "EENS_by_zone_MWh": {
+    "1": 8349.877635042189,
+    "2": 314015.1490597632,
+    "3": 15188.519911893318,
+    "9": 0.0
+   },
+   "EENS_pct_by_zone": {
+    "1": 0.013935579950003298,
+    "2": 0.3557722520994098,
+    "3": 0.023136858449443548,
+    "9": 0.0
+   },
+   "LOLE_h": 1196.4979999987154,
+   "line_stage_node_pairs_at_limit": 1629,
+   "renewable_share_pct": 14.463731387767398,
+   "runtime_s": 68.32099986076355,
+   "by_technology": {
+    "coal": {
+     "units": 1,
+     "MW": 780.0
+    },
+    "conv_ct": {
+     "units": 2,
+     "MW": 200.0
+    },
+    "adv_ct": {
+     "units": 1,
+     "MW": 237.0
+    },
+    "ccgt": {
+     "units": 12,
+     "MW": 8424.0
+    },
+    "wind": {
+     "units": 25,
+     "MW": 5000.0
+    },
+    "solar": {
+     "units": 24,
+     "MW": 3600.0
+    }
+   },
+   "by_zone": {
+    "2": {
+     "units": 26,
+     "MW": 6673.0
+    },
+    "3": {
+     "units": 17,
+     "MW": 5610.0
+    },
+    "1": {
+     "units": 21,
+     "MW": 5808.0
+    },
+    "9": {
+     "units": 1,
+     "MW": 150.0
+    }
+   },
+   "run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_F2_Cplan_sB_nC"
+  },
+  {
+   "experiment": "F2 Design C units fixed",
+   "siting": "C",
+   "network": "A",
+   "status": "NOT RUNNABLE",
+   "reason": "siting C uses buses [9049, 9050], which network A does not have (300-bus network); no data patched"
+  },
+  {
+   "experiment": "F2 Design C units fixed",
+   "siting": "C",
+   "network": "B",
+   "status": "done",
+   "units": 65,
+   "MW": 18241.0,
+   "objective_exact_MUSD": 482771.36992953,
+   "gap": 7.079891151165249e-15,
+   "EENS_MWh": 15495623.293469165,
+   "EENS_pct": 7.2058260638442935,
+   "EENS_by_zone_MWh": {
+    "1": 348903.4401793262,
+    "2": 6091378.198522587,
+    "3": 9055341.65476725,
+    "9": 0.0
+   },
+   "EENS_pct_by_zone": {
+    "1": 0.5823045555835414,
+    "2": 6.901397421642156,
+    "3": 13.794112875583226,
+    "9": 0.0
+   },
+   "LOLE_h": 8759.999999999996,
+   "line_stage_node_pairs_at_limit": 3659,
+   "renewable_share_pct": 15.504142113409028,
+   "runtime_s": 67.47900009155273,
+   "by_technology": {
+    "coal": {
+     "units": 1,
+     "MW": 780.0
+    },
+    "conv_ct": {
+     "units": 2,
+     "MW": 200.0
+    },
+    "adv_ct": {
+     "units": 1,
+     "MW": 237.0
+    },
+    "ccgt": {
+     "units": 12,
+     "MW": 8424.0
+    },
+    "wind": {
+     "units": 25,
+     "MW": 5000.0
+    },
+    "solar": {
+     "units": 24,
+     "MW": 3600.0
+    }
+   },
+   "by_zone": {
+    "2": {
+     "units": 26,
+     "MW": 6673.0
+    },
+    "3": {
+     "units": 17,
+     "MW": 5610.0
+    },
+    "1": {
+     "units": 21,
+     "MW": 5808.0
+    },
+    "9": {
+     "units": 1,
+     "MW": 150.0
+    }
+   },
+   "run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_F2_Cplan_sC_nB"
+  },
+  {
+   "experiment": "F2 Design C units fixed",
+   "siting": "C",
+   "network": "C",
+   "status": "done",
+   "units": 65,
+   "MW": 18241.0,
+   "objective_exact_MUSD": 21227.545608102082,
+   "gap": 2.0845786459815866e-14,
+   "EENS_MWh": 13179.1147188145,
+   "EENS_pct": 0.006128595574419542,
+   "EENS_by_zone_MWh": {
+    "1": 5471.069940635628,
+    "2": 7009.73389941031,
+    "3": 698.3108787685643,
+    "9": 0.0
+   },
+   "EENS_pct_by_zone": {
+    "1": 0.009130976033686795,
+    "2": 0.007941874216826884,
+    "3": 0.0010637455163174487,
+    "9": 0.0
+   },
+   "LOLE_h": 200.56899999945378,
+   "line_stage_node_pairs_at_limit": 1056,
+   "renewable_share_pct": 14.443425221226908,
+   "runtime_s": 55.45599985122681,
+   "by_technology": {
+    "coal": {
+     "units": 1,
+     "MW": 780.0
+    },
+    "conv_ct": {
+     "units": 2,
+     "MW": 200.0
+    },
+    "adv_ct": {
+     "units": 1,
+     "MW": 237.0
+    },
+    "ccgt": {
+     "units": 12,
+     "MW": 8424.0
+    },
+    "wind": {
+     "units": 25,
+     "MW": 5000.0
+    },
+    "solar": {
+     "units": 24,
+     "MW": 3600.0
+    }
+   },
+   "by_zone": {
+    "2": {
+     "units": 26,
+     "MW": 6673.0
+    },
+    "3": {
+     "units": 17,
+     "MW": 5610.0
+    },
+    "1": {
+     "units": 21,
+     "MW": 5808.0
+    },
+    "9": {
+     "units": 1,
+     "MW": 150.0
+    }
+   },
+   "run": "Revision_R1/code/model_B1/_runs/g_r1c_L5c_q90_realhours_fact_F2_Cplan_sC_nC"
+  }
+ ]
+}

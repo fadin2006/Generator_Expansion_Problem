@@ -1,0 +1,76 @@
+{
+ "date": "2026-12-05 02:27",
+ "purpose": "R5 / D12: does the reserve-shortfall penalty change the extended Design C plan? (R1-C5a, R2-C9d, R3-C5; U06)",
+ "runs": {
+  "base_mip": "g_r1c_L5c_q90_realhours_node_fast",
+  "base_lp": "g_r1c_L5c_q90_realhours_reeval_breakdown",
+  "base_lp_reserve": "g_r1c_L5c_q90_realhours_reeval_reserve_baseplan",
+  "noVpen_lp": "g_r1c_L5c_q90_realhours_noVpen_reeval_baseplan",
+  "noVpen_lp_reserve": "g_r1c_L5c_q90_realhours_noVpen_reeval_reserve_baseplan",
+  "noVpen_mip": "g_r1c_L5c_q90_realhours_noVpen_startbase"
+ },
+ "formulation": {
+  "reserve_requirement_share_RS": 0.15,
+  "shortfall_penalty_USD_per_MW": 1000.0,
+  "penalty_scope": "leaf stage only (t9, winter night), pi x betaR x V, not multiplied by stage hours (Eq. 1 terminal term)",
+  "procurement_price": "10% of the technology operating cost per MWh, multiplied by the stage hours in every stage",
+  "V_columns": 582,
+  "V_columns_with_cost": 220
+ },
+ "fixed_plan_LP": {
+  "with_penalty": {
+   "objective_MUSD": 21343.730619251026,
+   "V_penalty_MUSD": 3.602336342999993,
+   "EENS_MWh": 18655.598540034967,
+   "LOLE_h": 200.56899999945378,
+   "reserve_procured_MWh": 0.0,
+   "reserve_requirement_MWh": 32253649.060232084,
+   "reserve_shortfall_pct": 100.0,
+   "procurement_cost_MUSD": 0.0
+  },
+  "without_penalty": {
+   "objective_MUSD": 21340.12828290795,
+   "EENS_MWh": 18655.598540036866,
+   "LOLE_h": 200.56899999945378,
+   "reserve_procured_MWh": 0.0,
+   "reserve_requirement_MWh": 32253649.060232066,
+   "reserve_shortfall_pct": 100.0,
+   "procurement_cost_MUSD": 0.0
+  },
+  "objective_difference_MUSD": -3.6023363430747986,
+  "EENS_difference_MWh": 1.899024937301874e-09
+ },
+ "mip_without_penalty": {
+  "start": "real-hours base plan",
+  "parameters": {
+   "Threads": 4,
+   "Presolve": 2,
+   "MIPFocus": 1,
+   "MIPGap": 0.02,
+   "TimeLimit": 3600.0,
+   "NodefileStart": 2.0,
+   "Seed": 0,
+   "Method": 2,
+   "Cuts": 1
+  },
+  "status": "optimal (within MIPGap)",
+  "objective_MUSD": 21340.128282908274,
+  "bound_MUSD": 20973.680241759284,
+  "gap_pct": 1.717178248841578,
+  "runtime_s": 99.2759997844696,
+  "nodes": 1.0,
+  "units": 65,
+  "same_plan_as_base": true,
+  "same_by_tech_bus_MW": true,
+  "units_differing": [],
+  "objective_minus_base_MIP_MUSD": -3.6023363446388244,
+  "bound_minus_base_bound_MUSD": -3.6023363446846006
+ },
+ "leaf_stage_expected_shortfall_MW": 3602.3363429999913,
+ "penalty_share_of_objective_pct": 0.016877725863682226,
+ "verdict": "plan unchanged: the re-solve without the penalty, started from the base plan, keeps the same 65 units; the objective falls by the penalty itself",
+ "proposed_text": {
+  "reply_addition_R1_C5a_R2_C9d_R3_C5": "We tested the reserve term directly. Without the reserve-shortfall penalty, the extended model re-solved from the base plan builds the same 65 units, and the objective falls only by the penalty itself, 3.602 M USD (0.017% of the objective). With our cost data no reserve is procured in either case: holding reserve in every stage costs more than the once-per-horizon penalty of 1,000 USD/MW, so the requirement does not shape the plan. The formulation is that of the benchmark, which reports full procurement under its prices.",
+  "manuscript_sentence_6_2_3": "Removing the reserve-shortfall penalty leaves the plan unchanged (the same 65 units when re-solved from the base plan) and lowers the objective by its own 3.602 M USD; no reserve is procured with or without the term."
+ }
+}

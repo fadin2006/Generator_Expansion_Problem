@@ -1,0 +1,5 @@
+bus_i,zone,actual_existing_MW,legacy_existing_MW,legacy_minus_actual_MW
+137,,5790.0,3000.0,-2790.0
+219,,2000.0,2000.0,0.0
+231,,10520.0,13400.0,2880.0
+237,,9090.0,9000.0,-90.0

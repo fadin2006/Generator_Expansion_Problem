@@ -1,0 +1,517 @@
+{
+ "tag": "g_r1c_L5c_q90_atc_check",
+ "purpose": "R2-C9a (B): in-sample utilisation of the directional ATC limits and zonal import caps at the fixed plan; (C1) the same plan without both families",
+ "plan_from": "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round1\\Revision_R1\\code\\model_B1\\_runs\\g_r1c_L5c_strata_q90_node_fast\\gurobi_result.json",
+ "plan_is_stored_plan": true,
+ "units_built": 65,
+ "units_from": "r1c_L5c_strata_q90_full_node_jointPV",
+ "data": "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round1\\Revision_R1\\data_R1c\\L5c_strata_q90",
+ "solver": "Gurobi 12.0.3",
+ "lp_parameters": {
+  "Threads": 6,
+  "Method": 2,
+  "Presolve": 2,
+  "Seed": 0
+ },
+ "model": {
+  "notebook_rows": 2231310,
+  "columns": 1381640,
+  "nonzeros": 5036904,
+  "integer_columns": 3024,
+  "stage_node_pairs": 582,
+  "scenarios": 220
+ },
+ "investment_columns_fixed": 696,
+ "y_zone": "relaxed to [0,1] (loose reliability mode)",
+ "binding_rule": "utilisation >= 99.9 % of the limit",
+ "dual_active_rule": "|dual| > 1e-06 $ per MW",
+ "atc_data": {
+  "1-2": {
+   "TTC": 17400.0,
+   "sum_tie_Fmax": 17400.0,
+   "ATC_fwd": 15660.0,
+   "ATC_rev": 15660.0,
+   "ATC_over_sum_tie_Fmax": 0.9,
+   "tie_lines": [
+    46,
+    50,
+    119
+   ],
+   "tie_Fmax": [
+    5800.0,
+    5800.0,
+    5800.0
+   ]
+  },
+  "1-3": {
+   "TTC": 18600.0,
+   "sum_tie_Fmax": 18600.0,
+   "ATC_fwd": 16740.0,
+   "ATC_rev": 16740.0,
+   "ATC_over_sum_tie_Fmax": 0.9,
+   "tie_lines": [
+    121,
+    140,
+    141,
+    142,
+    143,
+    288,
+    292,
+    418,
+    419
+   ],
+   "tie_Fmax": [
+    600.0,
+    600.0,
+    600.0,
+    4000.0,
+    4000.0,
+    400.0,
+    400.0,
+    4000.0,
+    4000.0
+   ]
+  },
+  "1-9": {
+   "TTC": 9900.0,
+   "sum_tie_Fmax": 9900.0,
+   "ATC_fwd": 8910.0,
+   "ATC_rev": 8910.0,
+   "ATC_over_sum_tie_Fmax": 0.9,
+   "tie_lines": [
+    3
+   ],
+   "tie_Fmax": [
+    9900.0
+   ]
+  }
+ },
+ "import_caps_MW": {
+  "Z1": 9123.225635926565,
+  "Z2": 13439.152419090971,
+  "Z3": 9995.497558877998,
+  "Z9": 185.13638610446563
+ },
+ "D_peak_MW": {
+  "Z1": 9123.225635926565,
+  "Z2": 13439.152419090971,
+  "Z3": 9995.497558877998,
+  "Z9": 185.13638610446563
+ },
+ "beta_imp": {
+  "Z1": 1.0,
+  "Z2": 1.0,
+  "Z3": 1.0,
+  "Z9": 1.0
+ },
+ "rows_dropped_without_atc": {
+  "ATC_DirectionalLimit": 3492,
+  "ATC_ImportDependencyLimit": 2328
+ },
+ "wall_seconds": {
+  "build": 69.6251775000128,
+  "lp_with_atc": 31.134742199996253,
+  "lp_without_atc": 27.984089499979746,
+  "total": 160.80554810000467
+ },
+ "objective_expected_USD": 21439405852.36554,
+ "objective_rel_diff_vs_expected": 3.825478736477587e-14,
+ "with_atc": {
+  "gurobi_rows": 2912250,
+  "totals": {
+   "objective_USD": 21439405852.36636,
+   "objective_MUSD": 21439.40585236636,
+   "investment_USD": 4509631500.0,
+   "operating_and_penalty_USD": 16929774352.36636,
+   "generation_TWh": 215.5958903630518,
+   "renewable_TWh": 31.150987872434797,
+   "renewable_share_pct": 14.448785558935386,
+   "CO2_Mt": 75.50597652957957,
+   "EENS_MWh": 19395.401018145112,
+   "LOLE_h": 199.8239999994612,
+   "objective_by_variable_family_USD": {
+    "P_c": 770320614.987565,
+    "P_j": 63359210.64247854,
+    "V": 3602336.342999995,
+    "Y": 9574552160.14046,
+    "Z": 14224470.753418546,
+    "p_seg": 5905405339.258753,
+    "u_seg": 598310220.239961,
+    "x": 4509631500.0
+   },
+   "line_stage_node_pairs_at_DC_limit_ge_99_9pct": 892,
+   "line_stage_node_pairs": 250842
+  },
+  "utilisation": {
+   "corridors": {
+    "1-2": {
+     "stage_node_pairs": 582,
+     "max_ATC_utilisation_pct": 20.441926459035457,
+     "p95_ATC_utilisation_pct": 19.18791915864341,
+     "mean_ATC_utilisation_pct": 15.406259955363316,
+     "min_ATC_slack_MW": 12458.794316515046,
+     "worst": {
+      "stage": "winter_day",
+      "node": "1-1-1-1-1-2-1",
+      "flow_MW": 3201.2056834849527,
+      "direction": "1->2",
+      "limit_MW": 15660.0
+     },
+     "n_binding_ge_99_9pct": 0,
+     "n_above_ATC": 0,
+     "n_dual_active": 0,
+     "max_dual_abs_USD_per_MWh": 0.0,
+     "n_pairs_with_any_tie_line_at_DC_limit": 0,
+     "n_pairs_all_tie_lines_at_DC_limit": 0,
+     "max_tie_line_loading_pct": 28.30458908248426,
+     "max_sum_abs_tie_flow_pct_of_TTC": 18.397733813131914
+    },
+    "1-3": {
+     "stage_node_pairs": 582,
+     "max_ATC_utilisation_pct": 11.261380445403853,
+     "p95_ATC_utilisation_pct": 9.690197149737143,
+     "mean_ATC_utilisation_pct": 7.655969666896483,
+     "min_ATC_slack_MW": 14854.844913439394,
+     "worst": {
+      "stage": "winter_night",
+      "node": "0-1-0-2-1-2-0-0",
+      "flow_MW": -1885.1550865606052,
+      "direction": "3->1",
+      "limit_MW": 16740.0
+     },
+     "n_binding_ge_99_9pct": 0,
+     "n_above_ATC": 0,
+     "n_dual_active": 0,
+     "max_dual_abs_USD_per_MWh": 0.0,
+     "n_pairs_with_any_tie_line_at_DC_limit": 0,
+     "n_pairs_all_tie_lines_at_DC_limit": 0,
+     "max_tie_line_loading_pct": 22.075752631456886,
+     "max_sum_abs_tie_flow_pct_of_TTC": 10.291592466546183
+    },
+    "1-9": {
+     "stage_node_pairs": 582,
+     "max_ATC_utilisation_pct": 1.523509589375432,
+     "p95_ATC_utilisation_pct": 1.0765519119233495,
+     "mean_ATC_utilisation_pct": 0.4814680374547954,
+     "min_ATC_slack_MW": 8774.255295586649,
+     "worst": {
+      "stage": "winter_night",
+      "node": "1-1-1-2-1-2-2-0",
+      "flow_MW": 135.744704413351,
+      "direction": "1->9",
+      "limit_MW": 8910.0
+     },
+     "n_binding_ge_99_9pct": 0,
+     "n_above_ATC": 0,
+     "n_dual_active": 0,
+     "max_dual_abs_USD_per_MWh": 0.0,
+     "n_pairs_with_any_tie_line_at_DC_limit": 0,
+     "n_pairs_all_tie_lines_at_DC_limit": 0,
+     "max_tie_line_loading_pct": 1.3711586304378889,
+     "max_sum_abs_tie_flow_pct_of_TTC": 1.3711586304378889
+    }
+   },
+   "zones": {
+    "Z1": {
+     "stage_node_pairs": 582,
+     "import_cap_MW": 9123.225635926565,
+     "D_peak_MW": 9123.225635926565,
+     "beta_imp": 1.0,
+     "max_import_utilisation_pct": -0.6624897502033811,
+     "p95_import_utilisation_pct": -6.118142998138362,
+     "min_import_slack_MW": 9183.666070652505,
+     "worst": {
+      "stage": "winter_day",
+      "node": "0-1-1-2-0-2-0",
+      "import_MW": -60.44043472594072
+     },
+     "n_binding_ge_99_9pct": 0,
+     "n_above_cap": 0,
+     "n_dual_active": 0,
+     "max_dual_abs_USD_per_MWh": 0.0,
+     "max_import_pct_of_zonal_demand": -0.7880074532179953,
+     "max_import_minus_zonal_demand_MW": -6552.299078620964,
+     "n_net_importer": 0
+    },
+    "Z2": {
+     "stage_node_pairs": 582,
+     "import_cap_MW": 13439.152419090971,
+     "D_peak_MW": 13439.152419090971,
+     "beta_imp": 1.0,
+     "max_import_utilisation_pct": 23.819996854395995,
+     "p95_import_utilisation_pct": 22.358762268184808,
+     "min_import_slack_MW": 10237.94673560602,
+     "worst": {
+      "stage": "winter_day",
+      "node": "1-1-1-1-1-2-1",
+      "import_MW": 3201.2056834849527
+     },
+     "n_binding_ge_99_9pct": 0,
+     "n_above_cap": 0,
+     "n_dual_active": 0,
+     "max_dual_abs_USD_per_MWh": 0.0,
+     "max_import_pct_of_zonal_demand": 33.09809202440852,
+     "max_import_minus_zonal_demand_MW": -6073.725815668966,
+     "n_net_importer": 582
+    },
+    "Z3": {
+     "stage_node_pairs": 582,
+     "import_cap_MW": 9995.497558877998,
+     "D_peak_MW": 9995.497558877998,
+     "beta_imp": 1.0,
+     "max_import_utilisation_pct": -6.264935077839209,
+     "p95_import_utilisation_pct": -9.434785500810039,
+     "min_import_slack_MW": 10621.708991648708,
+     "worst": {
+      "stage": "fall_night",
+      "node": "1-1-1-2-2-0",
+      "import_MW": -626.2114327707095
+     },
+     "n_binding_ge_99_9pct": 0,
+     "n_above_cap": 0,
+     "n_dual_active": 0,
+     "max_dual_abs_USD_per_MWh": 0.0,
+     "max_import_pct_of_zonal_demand": -8.929855153292422,
+     "max_import_minus_zonal_demand_MW": -7561.292254570087,
+     "n_net_importer": 0
+    },
+    "Z9": {
+     "stage_node_pairs": 582,
+     "import_cap_MW": 185.13638610446563,
+     "D_peak_MW": 185.13638610446563,
+     "beta_imp": 1.0,
+     "max_import_utilisation_pct": 73.32146169081818,
+     "p95_import_utilisation_pct": 37.981090792749875,
+     "min_import_slack_MW": 49.39168169111463,
+     "worst": {
+      "stage": "winter_night",
+      "node": "1-1-1-2-1-2-2-0",
+      "import_MW": 135.744704413351
+     },
+     "n_binding_ge_99_9pct": 0,
+     "n_above_cap": 0,
+     "n_dual_active": 0,
+     "max_dual_abs_USD_per_MWh": 0.0,
+     "max_import_pct_of_zonal_demand": 100.00000000000003,
+     "max_import_minus_zonal_demand_MW": 2.842170943040401e-14,
+     "n_net_importer": 427
+    }
+   },
+   "totals": {
+    "corridor_rows": 1746,
+    "zone_rows": 2328,
+    "corridor_binding": 0,
+    "zone_binding": 0,
+    "corridor_dual_active": 0,
+    "zone_dual_active": 0,
+    "corridor_above_ATC": 0,
+    "zone_above_cap": 0
+   }
+  }
+ },
+ "without_atc": {
+  "gurobi_rows": 2902938,
+  "totals": {
+   "objective_USD": 21439405852.366013,
+   "objective_MUSD": 21439.405852366013,
+   "investment_USD": 4509631500.0,
+   "operating_and_penalty_USD": 16929774352.366013,
+   "generation_TWh": 215.59589036305167,
+   "renewable_TWh": 31.15098787243481,
+   "renewable_share_pct": 14.448785558935404,
+   "CO2_Mt": 75.50597652957948,
+   "EENS_MWh": 19395.401018139455,
+   "LOLE_h": 199.8239999994612,
+   "objective_by_variable_family_USD": {
+    "P_c": 755142106.1948836,
+    "P_j": 78537719.4351633,
+    "V": 3602336.3429999957,
+    "Y": 9574552160.140417,
+    "Z": 14224470.753417563,
+    "p_seg": 5905405339.258739,
+    "u_seg": 598310220.2397257,
+    "x": 4509631500.0
+   },
+   "line_stage_node_pairs_at_DC_limit_ge_99_9pct": 893,
+   "line_stage_node_pairs": 250842
+  },
+  "utilisation_vs_removed_limits": {
+   "corridors": {
+    "1-2": {
+     "stage_node_pairs": 582,
+     "max_ATC_utilisation_pct": 19.55028997052662,
+     "p95_ATC_utilisation_pct": 19.185860801383825,
+     "mean_ATC_utilisation_pct": 15.280750891856025,
+     "min_ATC_slack_MW": 12598.42459061553,
+     "worst": {
+      "stage": "fall_day",
+      "node": "1-1-1-0-2",
+      "flow_MW": 3061.575409384469,
+      "direction": "1->2",
+      "limit_MW": 15660.0
+     },
+     "n_binding_ge_99_9pct": 0,
+     "n_above_ATC": 0,
+     "n_dual_active": null,
+     "max_dual_abs_USD_per_MWh": null,
+     "n_pairs_with_any_tie_line_at_DC_limit": 0,
+     "n_pairs_all_tie_lines_at_DC_limit": 0,
+     "max_tie_line_loading_pct": 27.092544471649738,
+     "max_sum_abs_tie_flow_pct_of_TTC": 17.59526097347396
+    },
+    "1-3": {
+     "stage_node_pairs": 582,
+     "max_ATC_utilisation_pct": 11.261380445403862,
+     "p95_ATC_utilisation_pct": 9.778599921713347,
+     "mean_ATC_utilisation_pct": 7.618439537947351,
+     "min_ATC_slack_MW": 14854.844913439394,
+     "worst": {
+      "stage": "winter_night",
+      "node": "0-0-1-2-1-2-0-0",
+      "flow_MW": -1885.1550865606066,
+      "direction": "3->1",
+      "limit_MW": 16740.0
+     },
+     "n_binding_ge_99_9pct": 0,
+     "n_above_ATC": 0,
+     "n_dual_active": null,
+     "max_dual_abs_USD_per_MWh": null,
+     "n_pairs_with_any_tie_line_at_DC_limit": 0,
+     "n_pairs_all_tie_lines_at_DC_limit": 0,
+     "max_tie_line_loading_pct": 22.075752631456933,
+     "max_sum_abs_tie_flow_pct_of_TTC": 10.291592466546186
+    },
+    "1-9": {
+     "stage_node_pairs": 582,
+     "max_ATC_utilisation_pct": 1.574824005575231,
+     "p95_ATC_utilisation_pct": 1.0847978050835836,
+     "mean_ATC_utilisation_pct": 0.48035685121202765,
+     "min_ATC_slack_MW": 8769.683181103246,
+     "worst": {
+      "stage": "summer_night",
+      "node": "0-1-0-0",
+      "flow_MW": 140.31681889675306,
+      "direction": "1->9",
+      "limit_MW": 8910.0
+     },
+     "n_binding_ge_99_9pct": 0,
+     "n_above_ATC": 0,
+     "n_dual_active": null,
+     "max_dual_abs_USD_per_MWh": null,
+     "n_pairs_with_any_tie_line_at_DC_limit": 0,
+     "n_pairs_all_tie_lines_at_DC_limit": 0,
+     "max_tie_line_loading_pct": 1.4173416050177077,
+     "max_sum_abs_tie_flow_pct_of_TTC": 1.4173416050177077
+    }
+   },
+   "zones": {
+    "Z1": {
+     "stage_node_pairs": 582,
+     "import_cap_MW": 9123.225635926565,
+     "D_peak_MW": 9123.225635926565,
+     "beta_imp": 1.0,
+     "max_import_utilisation_pct": -0.4496862286629275,
+     "p95_import_utilisation_pct": -5.239574429295231,
+     "min_import_slack_MW": 9164.251525221172,
+     "worst": {
+      "stage": "winter_night",
+      "node": "0-1-1-2-1-0-2-1",
+      "import_MW": -41.02588929460755
+     },
+     "n_binding_ge_99_9pct": 0,
+     "n_above_cap": 0,
+     "n_dual_active": null,
+     "max_dual_abs_USD_per_MWh": null,
+     "max_import_pct_of_zonal_demand": -0.6268948394563735,
+     "max_import_minus_zonal_demand_MW": -6585.327534875884,
+     "n_net_importer": 0
+    },
+    "Z2": {
+     "stage_node_pairs": 582,
+     "import_cap_MW": 13439.152419090971,
+     "D_peak_MW": 13439.152419090971,
+     "beta_imp": 1.0,
+     "max_import_utilisation_pct": 22.781015602110084,
+     "p95_import_utilisation_pct": 22.356363763154143,
+     "min_import_slack_MW": 10377.577009706503,
+     "worst": {
+      "stage": "fall_day",
+      "node": "1-1-1-0-2",
+      "import_MW": 3061.575409384469
+     },
+     "n_binding_ge_99_9pct": 0,
+     "n_above_cap": 0,
+     "n_dual_active": null,
+     "max_dual_abs_USD_per_MWh": null,
+     "max_import_pct_of_zonal_demand": 33.098124731256654,
+     "max_import_minus_zonal_demand_MW": -6073.7228463601095,
+     "n_net_importer": 582
+    },
+    "Z3": {
+     "stage_node_pairs": 582,
+     "import_cap_MW": 9995.497558877998,
+     "D_peak_MW": 9995.497558877998,
+     "beta_imp": 1.0,
+     "max_import_utilisation_pct": -6.51066057502045,
+     "p95_import_utilisation_pct": -9.309418768901029,
+     "min_import_slack_MW": 10646.270477720998,
+     "worst": {
+      "stage": "fall_day",
+      "node": "1-1-1-2-0",
+      "import_MW": -650.7729188430012
+     },
+     "n_binding_ge_99_9pct": 0,
+     "n_above_cap": 0,
+     "n_dual_active": null,
+     "max_dual_abs_USD_per_MWh": null,
+     "max_import_pct_of_zonal_demand": -8.779727001207021,
+     "max_import_minus_zonal_demand_MW": -7605.14655116525,
+     "n_net_importer": 0
+    },
+    "Z9": {
+     "stage_node_pairs": 582,
+     "import_cap_MW": 185.13638610446563,
+     "D_peak_MW": 185.13638610446563,
+     "beta_imp": 1.0,
+     "max_import_utilisation_pct": 75.79105428663681,
+     "p95_import_utilisation_pct": 39.89361103665073,
+     "min_import_slack_MW": 44.819567207712566,
+     "worst": {
+      "stage": "summer_night",
+      "node": "0-1-0-0",
+      "import_MW": 140.31681889675306
+     },
+     "n_binding_ge_99_9pct": 0,
+     "n_above_cap": 0,
+     "n_dual_active": null,
+     "max_dual_abs_USD_per_MWh": null,
+     "max_import_pct_of_zonal_demand": 100.00000000000003,
+     "max_import_minus_zonal_demand_MW": 2.842170943040401e-14,
+     "n_net_importer": 423
+    }
+   },
+   "totals": {
+    "corridor_rows": 1746,
+    "zone_rows": 2328,
+    "corridor_binding": 0,
+    "zone_binding": 0,
+    "corridor_dual_active": null,
+    "zone_dual_active": null,
+    "corridor_above_ATC": 0,
+    "zone_above_cap": 0
+   }
+  },
+  "result_file": "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round1\\Revision_R1\\code\\model_B1\\_runs\\g_r1c_L5c_q90_noATC\\stored_plan_fixed_lp_noATC.json"
+ },
+ "difference_without_minus_with": {
+  "objective_USD": -0.000347137451171875,
+  "objective_rel": -1.6191561163695212e-14,
+  "operating_and_penalty_USD": -0.000347137451171875,
+  "generation_TWh": -1.4210854715202004e-13,
+  "renewable_TWh": 1.4210854715202004e-14,
+  "renewable_share_pct": 1.7763568394002505e-14,
+  "CO2_Mt": -8.526512829121202e-14,
+  "EENS_MWh": -5.657057045027614e-09,
+  "LOLE_h": 0.0
+ }
+}

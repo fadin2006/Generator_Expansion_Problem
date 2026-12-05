@@ -1,0 +1,63 @@
+{
+ "EENS_MWh": {
+  "real": 18653.381236300378,
+  "model": 19395.40101814511,
+  "rel": -0.038257511724070214
+ },
+ "generation_TWh": {
+  "real": 215.02432928551792,
+  "model": 215.59589036305198
+ },
+ "renewable_share_pct": {
+  "real": 14.459013958431989,
+  "model": 14.448785558935375
+ },
+ "CO2_Mt": {
+  "real": 75.32592770986437,
+  "model": 75.50597652957943,
+  "rel": -0.0023845638185279183
+ },
+ "gen_cost_MUSD": {
+  "real": 6713.682606825047,
+  "model": 6739.085164888794,
+  "rel": -0.0037694371627913226
+ },
+ "shedding_penalty_MUSD": {
+  "real": 578.2695364446242,
+  "model": 598.3102202399612
+ },
+ "EENS_by_zone_real_MWh": {
+  "1": 3980.271033225674,
+  "2": 10745.227102100715,
+  "3": 3927.883100973991,
+  "9": 0.0
+ },
+ "EENS_by_stage_real_MWh": {
+  "spring_day": 0.0,
+  "spring_night": 0.0,
+  "summer_day": 7886.56962911389,
+  "summer_night": 10766.811607186486,
+  "fall_day": 0.0,
+  "fall_night": 0.0,
+  "winter_day": 0.0,
+  "winter_night": 0.0
+ },
+ "note": "plan and node dispatch held fixed; stage totals scaled by real/model hours (no solve)",
+ "stored_dispatch_objective": {
+  "leaf_totals_rebuild_max_rel_err": 2.3160169095059915e-15,
+  "penalties": {
+   "model": {
+    "Y_USD": 9574552160.140383,
+    "Z_USD": 14224470.753418278
+   },
+   "real": {
+    "Y_USD": 9531574457.348524,
+    "Z_USD": 80582910.243341
+   }
+  },
+  "objective_model_hours_rebuilt_USD": 21439405852.365555,
+  "objective_model_hours_stored_USD": 21439405852.36636,
+  "objective_real_hours_stored_dispatch_USD": 21417343347.204536,
+  "note": "objective of the stored node dispatch with real hours; the real-hours fixed-plan LP optimum must not exceed it"
+ }
+}

@@ -1,0 +1,24 @@
+new_name,old_name,action,md5_10,date
+DesignA_generator_bus_mapping.csv,generator_bus_mapping_A.csv,renamed in Code/Design Electricity Transmission,ceb4f85c6f,2026-10-23
+DesignB_generator_bus_mapping.csv,generator_bus_mapping_optimal_rev_B.csv,renamed in Code/Design Electricity Transmission,a6bdcc2a3e,2026-10-23
+DesignC_generator_bus_mapping.csv,generator_bus_mapping_optimal_rev1_C.csv,renamed in Code/Design Electricity Transmission,aad9b1dd69,2026-10-23
+DesignA_network_ieee300.xls,pglib_opf_case300_ieee _ori_A.xls,renamed in Code/Design Electricity Transmission,d3382d8d4b,2026-10-23
+DesignB_network_ieee300.xls,pglib_opf_case300_ieee_rev1_B.xls,renamed in Code/Design Electricity Transmission,ae5fcdadb2,2026-10-23
+DesignC_network_ieee300.xls,pglib_opf_case300_ieee_rev2_C.xls,renamed in Code/Design Electricity Transmission,314db8711e,2026-10-23
+DesignA_load_bus_mapping.csv,load_bus_mapping 1.csv,renamed in Code/Design Electricity Transmission,8ec9474d87,2026-10-23
+DesignsBC_load_bus_mapping.csv,load_bus_mapping_rev.csv,renamed in Code/Design Electricity Transmission,facf606da8,2026-10-23
+DesignsBC_atc_precalculated,atc_precalculated,renamed in Code/Design Electricity Transmission,folder,2026-10-23
+BusEvaluation_ZoneRanking/BusEval_2026-06-05_zone_summary.csv,zone_summary.csv,copied from RL,38b6374f76,2026-10-23
+BusEvaluation_ZoneRanking/BusEval_2026-06-05_zone_bus_detail.csv,zone_bus_detail.csv,copied from RL,431884fb6a,2026-10-23
+BusEvaluation_ZoneRanking/BusEval_2026-06-05_bus_ranking_all_zones_v2.csv,bus_ranking_all_zones_v2.csv,copied from RL,b79b0bb776,2026-10-23
+BusEvaluation_ZoneRanking/BusEval_2026-06-05_bus_ranking_all_zones_by_zone.csv,bus_ranking_all_zones_by_zone.csv,copied from RL,03b39d6946,2026-10-23
+BusEvaluation_ZoneRanking/BusEval_2026-06-05_zone_1_bus_ranking_v2.csv,zone_1_bus_ranking_v2.csv,copied from RL,0fd20d1ecd,2026-10-23
+BusEvaluation_ZoneRanking/BusEval_2026-06-05_zone_2_bus_ranking_v2.csv,zone_2_bus_ranking_v2.csv,copied from RL,f25f191216,2026-10-23
+BusEvaluation_ZoneRanking/BusEval_2026-06-05_zone_3_bus_ranking_v2.csv,zone_3_bus_ranking_v2.csv,copied from RL,67cb0ae6ac,2026-10-23
+BusEvaluation_ZoneRanking/BusEval_2026-06-05_zone_9_bus_ranking_v2.csv,zone_9_bus_ranking_v2.csv,copied from RL,a6ec761041,2026-10-23
+BusEvaluation_ZoneRanking/BusEval_2026-06-05_zone9_bus_ranking_v2.csv,zone9_bus_ranking_v2.csv,copied from RL,74733a6037,2026-10-23
+BusEvaluation_ZoneRanking/BusEval_2026-06-05_zone9_assignment_v2.csv,zone9_assignment_v2.csv,copied from RL,c0d2977d6e,2026-10-23
+BusEvaluation_ZoneRanking/BusEval_input_network_302bus.xls,pglib_opf_case300_ieee.xls,copied from RL,d6f8c2823a,2026-10-23
+Code/Step5a_BusEvaluation_ZoneRanking.ipynb,Bus_Mapping_Restructured_2.ipynb (RL),copied + path cell,70ccbdfb3a,2026-10-23
+Code/Step7_Model_Baseline_Table14_DesignC_run2026-08-14.ipynb,Code not fixed/GEP_Model_v5_rev_PdModel_bus_revision_FIXED_C.ipynb,copied + path cell,c0ac94515d,2026-10-23
+Code/Step9b_Model_Extended_benchmark_run2026-08-17_NO_SOLUTION.ipynb,Code not fixed/GEP_Model_FIXED_C_EXTENSION_COMPUTE_BENCHMARK.ipynb,copied + path cell,4331a1d675,2026-10-23

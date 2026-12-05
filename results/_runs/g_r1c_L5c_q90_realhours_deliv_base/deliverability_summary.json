@@ -1,0 +1,44 @@
+{
+ "tag": "g_r1c_L5c_q90_realhours_deliv_base",
+ "plan": "_runs/g_r1c_L5c_q90_realhours_node_fast/gurobi_result.json",
+ "prices": {
+  "mode": "real",
+  "hours": {
+   "2": 1162.0,
+   "3": 1046.0,
+   "4": 1253.0,
+   "5": 955.0,
+   "6": 989.0,
+   "7": 1195.0,
+   "8": 845.0,
+   "9": 1315.0
+  },
+  "flat_voll": null,
+  "voll_scale": null,
+  "tier_prices_USD_per_MWh": {
+   "1": 30000.0,
+   "2": 90000.0,
+   "3": 300000.0
+  }
+ },
+ "objective_USD": 21343730619.251026,
+ "objective_check_rel": 0.0,
+ "expected_reeval": "_runs/g_r1c_L5c_q90_realhours_reeval_breakdown/reeval_summary.json",
+ "build_seconds": 71.8535383999988,
+ "lp_seconds": 31.358903600019403,
+ "events": 230,
+ "EENS_MWh": 18655.59854003497,
+ "EENS_in_network_limited_events_MWh": 5700.955149033262,
+ "share_network_limited_pct": 30.558950637788413,
+ "events_with_incident_line_at_limit": 30,
+ "events_with_line_within_2_hops_at_limit": 84,
+ "min_idle_firm_capacity_in_shedding_events_MW": 4958.4287269700435,
+ "max_shed_in_one_event_MW": 50.21481973481565,
+ "stage_nodes": 582,
+ "stage_nodes_with_lines_at_limit": 478,
+ "rule": {
+  "at_limit": "|f| >= 99.9 % of Fmax",
+  "network_limited": "idle firm capacity of the system at that stage-node > shed MW at the bus AND at least one line within two hops of the bus at its limit",
+  "idle_firm": "slack of Eq. 12 and Eq. 13 rows (P + R <= available capacity)"
+ }
+}

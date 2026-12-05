@@ -1,0 +1,294 @@
+{
+ "tag": "g_r1c_L5c_q90_realhours_fact_sA_nC",
+ "design": "A",
+ "model": "baseline (notebook 09 R1, node-based)",
+ "plan_from": "own MIP",
+ "objective_USD": 2717053846634.1084,
+ "constraint_families": {
+  "eq3": {
+   "rows": 609,
+   "equality_rows": 609,
+   "max_violation": 0.0,
+   "rows_violating_gt_1em6": 0,
+   "rows_violating_gt_1em4": 0,
+   "max_abs_equality_residual": 0.0
+  },
+  "eq4": {
+   "rows": 175764,
+   "equality_rows": 175764,
+   "max_violation": 7.433868915995845e-07,
+   "rows_violating_gt_1em6": 0,
+   "rows_violating_gt_1em4": 0,
+   "max_abs_equality_residual": 7.433868915995845e-07
+  },
+  "eq5": {
+   "rows": 582,
+   "equality_rows": 582,
+   "max_violation": 5.648814749292796e-13,
+   "rows_violating_gt_1em6": 0,
+   "rows_violating_gt_1em4": 0,
+   "max_abs_equality_residual": 5.648814749292796e-13
+  },
+  "eq6": {
+   "rows": 582,
+   "equality_rows": 582,
+   "max_violation": 4.959292709827423e-08,
+   "rows_violating_gt_1em6": 0,
+   "rows_violating_gt_1em4": 0,
+   "max_abs_equality_residual": 4.959292709827423e-08
+  },
+  "eq7": {
+   "rows": 582,
+   "equality_rows": 582,
+   "max_violation": 3.725290298461914e-09,
+   "rows_violating_gt_1em6": 0,
+   "rows_violating_gt_1em4": 0,
+   "max_abs_equality_residual": 3.725290298461914e-09
+  },
+  "eq8": {
+   "rows": 582,
+   "equality_rows": 582,
+   "max_violation": 1.1175870895385742e-08,
+   "rows_violating_gt_1em6": 0,
+   "rows_violating_gt_1em4": 0,
+   "max_abs_equality_residual": 1.1175870895385742e-08
+  },
+  "eq_ref": {
+   "rows": 582,
+   "equality_rows": 582,
+   "max_violation": 0.0,
+   "rows_violating_gt_1em6": 0,
+   "rows_violating_gt_1em4": 0,
+   "max_abs_equality_residual": 0.0
+  },
+  "eq10": {
+   "rows": 220,
+   "equality_rows": 0,
+   "max_violation": 0.0,
+   "rows_violating_gt_1em6": 0,
+   "rows_violating_gt_1em4": 0
+  },
+  "eq11": {
+   "rows": 220,
+   "equality_rows": 0,
+   "max_violation": 0.0,
+   "rows_violating_gt_1em6": 0,
+   "rows_violating_gt_1em4": 0
+  },
+  "eq12": {
+   "rows": 4074,
+   "equality_rows": 0,
+   "max_violation": 0.0,
+   "rows_violating_gt_1em6": 0,
+   "rows_violating_gt_1em4": 0
+  },
+  "eq13": {
+   "rows": 22116,
+   "equality_rows": 0,
+   "max_violation": 0.0,
+   "rows_violating_gt_1em6": 0,
+   "rows_violating_gt_1em4": 0
+  },
+  "eq14": {
+   "rows": 582,
+   "equality_rows": 0,
+   "max_violation": 0.0,
+   "rows_violating_gt_1em6": 0,
+   "rows_violating_gt_1em4": 0
+  },
+  "eq15": {
+   "rows": 1164,
+   "equality_rows": 0,
+   "max_violation": 0.0,
+   "rows_violating_gt_1em6": 0,
+   "rows_violating_gt_1em4": 0
+  },
+  "eq16": {
+   "rows": 14550,
+   "equality_rows": 0,
+   "max_violation": 0.0,
+   "rows_violating_gt_1em6": 0,
+   "rows_violating_gt_1em4": 0
+  },
+  "eq17": {
+   "rows": 13968,
+   "equality_rows": 0,
+   "max_violation": 0.0,
+   "rows_violating_gt_1em6": 0,
+   "rows_violating_gt_1em4": 0
+  },
+  "eq18": {
+   "rows": 250842,
+   "equality_rows": 0,
+   "max_violation": 0.0,
+   "rows_violating_gt_1em6": 0,
+   "rows_violating_gt_1em4": 0,
+   "max_utilisation_of_range": 1.0,
+   "rows_at_limit_within_1em6": 2487
+  },
+  "eq19": {
+   "rows": 250842,
+   "equality_rows": 250842,
+   "max_violation": 6.030575150361983e-08,
+   "rows_violating_gt_1em6": 0,
+   "rows_violating_gt_1em4": 0,
+   "max_abs_equality_residual": 6.030575150361983e-08
+  },
+  "eq20": {
+   "rows": 250842,
+   "equality_rows": 0,
+   "max_violation": 0.0,
+   "rows_violating_gt_1em6": 0,
+   "rows_violating_gt_1em4": 0,
+   "max_utilisation_of_range": 0.24721870789742467,
+   "rows_at_limit_within_1em6": 0
+  },
+  "eq21": {
+   "rows": 175764,
+   "equality_rows": 0,
+   "max_violation": 0.0,
+   "rows_violating_gt_1em6": 0,
+   "rows_violating_gt_1em4": 0,
+   "max_utilisation_of_range": 0.3043300636451468,
+   "rows_at_limit_within_1em6": 0
+  },
+  "eq22": {
+   "rows": 175764,
+   "equality_rows": 0,
+   "max_violation": 0.0,
+   "rows_violating_gt_1em6": 0,
+   "rows_violating_gt_1em4": 0
+  },
+  "eq32": {
+   "rows": 2328,
+   "equality_rows": 0,
+   "max_violation": 0.0,
+   "rows_violating_gt_1em6": 0,
+   "rows_violating_gt_1em4": 0
+  },
+  "eq34": {
+   "rows": 1,
+   "equality_rows": 0,
+   "max_violation": 0.0,
+   "rows_violating_gt_1em6": 0,
+   "rows_violating_gt_1em4": 0
+  },
+  "eq35": {
+   "rows": 32,
+   "equality_rows": 0,
+   "max_violation": 0.0,
+   "rows_violating_gt_1em6": 0,
+   "rows_violating_gt_1em4": 0
+  },
+  "eq36": {
+   "rows": 4,
+   "equality_rows": 0,
+   "max_violation": 0.0,
+   "rows_violating_gt_1em6": 0,
+   "rows_violating_gt_1em4": 0
+  }
+ },
+ "variable_bounds": {
+  "P_c": {
+   "columns": 4074,
+   "max_lower_bound_violation": 0.0,
+   "max_upper_bound_violation": 0.0
+  },
+  "P_j": {
+   "columns": 22116,
+   "max_lower_bound_violation": 0.0,
+   "max_upper_bound_violation": 0.0
+  },
+  "P_k": {
+   "columns": 14550,
+   "max_lower_bound_violation": 0.0,
+   "max_upper_bound_violation": 0.0
+  },
+  "P_m": {
+   "columns": 13968,
+   "max_lower_bound_violation": 0.0,
+   "max_upper_bound_violation": 0.0
+  },
+  "P_s": {
+   "columns": 1164,
+   "max_lower_bound_violation": 0.0,
+   "max_upper_bound_violation": 0.0
+  },
+  "P_w": {
+   "columns": 582,
+   "max_lower_bound_violation": 0.0,
+   "max_upper_bound_violation": 0.0
+  },
+  "RP": {
+   "columns": 582,
+   "max_lower_bound_violation": 0.0,
+   "max_upper_bound_violation": 0.0
+  },
+  "R_c": {
+   "columns": 4074,
+   "max_lower_bound_violation": 0.0,
+   "max_upper_bound_violation": 0.0
+  },
+  "R_j": {
+   "columns": 22116,
+   "max_lower_bound_violation": 0.0,
+   "max_upper_bound_violation": 0.0
+  },
+  "TE": {
+   "columns": 582,
+   "max_lower_bound_violation": 0.0,
+   "max_upper_bound_violation": 0.0
+  },
+  "TP": {
+   "columns": 582,
+   "max_lower_bound_violation": 0.0,
+   "max_upper_bound_violation": 0.0
+  },
+  "U": {
+   "columns": 175764,
+   "max_lower_bound_violation": 0.0,
+   "max_upper_bound_violation": 0.0
+  },
+  "V": {
+   "columns": 582,
+   "max_lower_bound_violation": 0.0,
+   "max_upper_bound_violation": 0.0
+  },
+  "Y": {
+   "columns": 220,
+   "max_lower_bound_violation": 0.0,
+   "max_upper_bound_violation": 0.0
+  },
+  "Z": {
+   "columns": 220,
+   "max_lower_bound_violation": 0.0,
+   "max_upper_bound_violation": 0.0
+  },
+  "f": {
+   "columns": 250842,
+   "max_lower_bound_violation": 0.0,
+   "max_upper_bound_violation": 0.0
+  },
+  "theta": {
+   "columns": 175764,
+   "max_lower_bound_violation": 0.0,
+   "max_upper_bound_violation": 0.0
+  },
+  "x": {
+   "columns": 696,
+   "max_lower_bound_violation": 0.0,
+   "max_upper_bound_violation": 0.0
+  },
+  "y_zone": {
+   "columns": 2328,
+   "max_lower_bound_violation": 0.0,
+   "max_upper_bound_violation": 0.0
+  }
+ },
+ "integrality": {
+  "x_columns": 696,
+  "x_max_distance_from_0_1": 0.0,
+  "x_constant_over_stages_in_mip": true
+ },
+ "note": "activity = A z of the exact re-evaluation LP (x fixed, y_zone relaxed); violation = max(lo - activity, activity - hi, 0)"
+}

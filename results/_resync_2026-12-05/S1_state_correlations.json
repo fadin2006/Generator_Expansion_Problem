@@ -1,0 +1,182 @@
+{
+ "date": "2026-12-05 02:36",
+ "purpose": "R9 / U23: state correlations per split (16 pairs) against the data; Table S1 states column",
+ "computed_by": "Revision_R1/code/scenarios_C2/10_Results_R1c_L5c.py scenario_part() (imported unchanged)",
+ "data_folder": "Revision_R1/data_R1c/L5c_strata_q90",
+ "pairs": [
+  {
+   "split": "spring_day",
+   "pair": "SW",
+   "data_spearman": -0.13565687808132756,
+   "sigma_used": -0.1471,
+   "samples_spearman": -0.06654413635348151,
+   "states_weighted_pearson": -0.5611220129142992,
+   "reduced_scenarios": -0.561122012915342,
+   "abs_err_reduced": 0.4254651348340145
+  },
+  {
+   "split": "spring_day",
+   "pair": "SD",
+   "data_spearman": 0.13808195358751207,
+   "sigma_used": 0.155,
+   "samples_spearman": 0.11758870419792589,
+   "states_weighted_pearson": 0.8392894342345953,
+   "reduced_scenarios": 0.8392894342344289,
+   "abs_err_reduced": 0.7012074806469168
+  },
+  {
+   "split": "spring_day",
+   "pair": "WD",
+   "data_spearman": 0.0671575256775327,
+   "sigma_used": 0.0423,
+   "samples_spearman": 0.00032381322291657756,
+   "states_weighted_pearson": -0.020917807427163274,
+   "reduced_scenarios": -0.02091780742811687,
+   "abs_err_reduced": 0.08807533310564958
+  },
+  {
+   "split": "spring_night",
+   "pair": "WD",
+   "data_spearman": 0.038033386391653,
+   "sigma_used": 0.0242,
+   "samples_spearman": 0.03861971707069327,
+   "states_weighted_pearson": 0.05566826427536233,
+   "reduced_scenarios": 0.05566826427475575,
+   "abs_err_reduced": 0.01763487788310275
+  },
+  {
+   "split": "summer_day",
+   "pair": "SW",
+   "data_spearman": -0.013795109307098244,
+   "sigma_used": -0.004,
+   "samples_spearman": 0.029330842838502923,
+   "states_weighted_pearson": 0.16309842212452866,
+   "reduced_scenarios": 0.163098422124131,
+   "abs_err_reduced": 0.17689353143122924
+  },
+  {
+   "split": "summer_day",
+   "pair": "SD",
+   "data_spearman": 0.23911354749585145,
+   "sigma_used": 0.2279,
+   "samples_spearman": 0.229793805172568,
+   "states_weighted_pearson": 0.992646684431177,
+   "reduced_scenarios": 0.9926466844311717,
+   "abs_err_reduced": 0.7535331369353202
+  },
+  {
+   "split": "summer_day",
+   "pair": "WD",
+   "data_spearman": 0.06744965212824196,
+   "sigma_used": 0.0675,
+   "samples_spearman": 0.09442928469101108,
+   "states_weighted_pearson": 0.281326013409843,
+   "reduced_scenarios": 0.28132601340949637,
+   "abs_err_reduced": 0.21387636128125442
+  },
+  {
+   "split": "summer_night",
+   "pair": "WD",
+   "data_spearman": -0.017203972772001665,
+   "sigma_used": -0.0216,
+   "samples_spearman": -0.032662901120997054,
+   "states_weighted_pearson": -0.2191191800696122,
+   "reduced_scenarios": -0.21911918006991082,
+   "abs_err_reduced": 0.20191520729790916
+  },
+  {
+   "split": "fall_day",
+   "pair": "SW",
+   "data_spearman": -0.1325547378458323,
+   "sigma_used": -0.1425,
+   "samples_spearman": -0.11508418455217845,
+   "states_weighted_pearson": -0.9924383094998803,
+   "reduced_scenarios": -0.9924383094998811,
+   "abs_err_reduced": 0.8598835716540488
+  },
+  {
+   "split": "fall_day",
+   "pair": "SD",
+   "data_spearman": -0.06574903573340937,
+   "sigma_used": -0.0342,
+   "samples_spearman": -0.03156566594445394,
+   "states_weighted_pearson": -0.0300622603281561,
+   "reduced_scenarios": -0.03006226032797809,
+   "abs_err_reduced": 0.03568677540543128
+  },
+  {
+   "split": "fall_day",
+   "pair": "WD",
+   "data_spearman": 0.0954023186131126,
+   "sigma_used": 0.0752,
+   "samples_spearman": 0.0916531485292698,
+   "states_weighted_pearson": 0.15252391923519656,
+   "reduced_scenarios": 0.15252391923501982,
+   "abs_err_reduced": 0.057121600621907215
+  },
+  {
+   "split": "fall_night",
+   "pair": "WD",
+   "data_spearman": -0.01024745927052034,
+   "sigma_used": -0.0231,
+   "samples_spearman": -0.021097882920154236,
+   "states_weighted_pearson": -0.001126878601394116,
+   "reduced_scenarios": -0.0011268786014838421,
+   "abs_err_reduced": 0.009120580669036498
+  },
+  {
+   "split": "winter_day",
+   "pair": "SW",
+   "data_spearman": 0.10790099510793298,
+   "sigma_used": 0.0791,
+   "samples_spearman": 0.06478701381157285,
+   "states_weighted_pearson": 0.9424225984081087,
+   "reduced_scenarios": 0.9424225984081331,
+   "abs_err_reduced": 0.8345216033002002
+  },
+  {
+   "split": "winter_day",
+   "pair": "SD",
+   "data_spearman": -0.09967344156205184,
+   "sigma_used": -0.0611,
+   "samples_spearman": -0.05711563134314101,
+   "states_weighted_pearson": -0.5561309696743227,
+   "reduced_scenarios": -0.5561309696743422,
+   "abs_err_reduced": 0.45645752811229034
+  },
+  {
+   "split": "winter_day",
+   "pair": "WD",
+   "data_spearman": -0.1349621217402608,
+   "sigma_used": -0.121,
+   "samples_spearman": -0.10140861128072304,
+   "states_weighted_pearson": -0.24617209971626747,
+   "reduced_scenarios": -0.24617209971636292,
+   "abs_err_reduced": 0.11120997797610213
+  },
+  {
+   "split": "winter_night",
+   "pair": "WD",
+   "data_spearman": 0.03602219038261711,
+   "sigma_used": 0.0284,
+   "samples_spearman": 0.03632415470181526,
+   "states_weighted_pearson": 0.09230748295753262,
+   "reduced_scenarios": 0.09230748295753163,
+   "abs_err_reduced": 0.056285292574914526
+  }
+ ],
+ "mean_abs_err_reduced": 0.312430499608083,
+ "max_abs_err_reduced": 0.8598835716540488,
+ "mean_abs_err_reduced_L5b_before_stratification": 0.7375487216704831,
+ "pairs_with_abs_reduced_ge_0_9": [
+  "summer_day SD (+0.99)",
+  "fall_day SW (-0.99)",
+  "winter_day SW (+0.94)"
+ ],
+ "winter_day_wind_demand": {
+  "data": -0.1349621217402608,
+  "states": -0.24617209971626747,
+  "reduced": -0.24617209971636292
+ },
+ "proposed_sentence": "Across the 16 correlation pairs, the reduced scenarios differ from the data by 0.31 on average (0.74 before stratification) and by 0.86 at most; the winter-day wind-demand correlation is -0.13 in the data and -0.25 across the scenarios."
+}

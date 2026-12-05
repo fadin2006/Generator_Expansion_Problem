@@ -1,0 +1,116 @@
+{
+ "tag": "d_full_node_jointPV",
+ "status": "running",
+ "history": [
+  {
+   "iteration": 1,
+   "lower_bound": 32248128903.4681,
+   "upper_bound": 32289578823.805565,
+   "gap": 0.0012836934344558353,
+   "plan_cost": 32289578823.805565,
+   "units_built": 80,
+   "seconds": 60.08280459995149,
+   "slowest_operating_problem_s": 53.29543019999983
+  },
+  {
+   "iteration": 2,
+   "lower_bound": 32248206013.814632,
+   "upper_bound": 32289578823.803055,
+   "gap": 0.0012813053466626022,
+   "plan_cost": 32289578823.803055,
+   "units_built": 80,
+   "seconds": 122.33166309999069,
+   "slowest_operating_problem_s": 54.05760309996549
+  },
+  {
+   "iteration": 3,
+   "lower_bound": 32255947496.921597,
+   "upper_bound": 32289578823.803055,
+   "gap": 0.0010415535942719118,
+   "plan_cost": 32289578823.80429,
+   "units_built": 80,
+   "seconds": 192.95911769999657,
+   "slowest_operating_problem_s": 61.58640800003195
+  },
+  {
+   "iteration": 4,
+   "lower_bound": 32255947496.921894,
+   "upper_bound": 32289578823.803055,
+   "gap": 0.001041553594262697,
+   "plan_cost": 32307654777.39496,
+   "units_built": 81,
+   "seconds": 262.4595861999551,
+   "slowest_operating_problem_s": 63.5082680999767
+  },
+  {
+   "iteration": 5,
+   "lower_bound": 32259216534.695538,
+   "upper_bound": 32289578823.803055,
+   "gap": 0.0009403123302783664,
+   "plan_cost": 32307654777.396664,
+   "units_built": 81,
+   "seconds": 341.615714799962,
+   "slowest_operating_problem_s": 71.79188670002623
+  },
+  {
+   "iteration": 6,
+   "lower_bound": 32272128884.24412,
+   "upper_bound": 32289578823.803055,
+   "gap": 0.0005404201663376794,
+   "plan_cost": 32307654777.396393,
+   "units_built": 81,
+   "seconds": 421.14854969998123,
+   "slowest_operating_problem_s": 71.83416399999987
+  },
+  {
+   "iteration": 7,
+   "lower_bound": 32282649293.15521,
+   "upper_bound": 32289578823.803055,
+   "gap": 0.00021460579234121037,
+   "plan_cost": 32307654777.398685,
+   "units_built": 81,
+   "seconds": 494.35933760000626,
+   "slowest_operating_problem_s": 64.99988169997232
+  },
+  {
+   "iteration": 8,
+   "lower_bound": 32282649293.15641,
+   "upper_bound": 32289578823.803055,
+   "gap": 0.0002146057923039962,
+   "plan_cost": 32289578823.80638,
+   "units_built": 80,
+   "seconds": 568.2530236999737,
+   "slowest_operating_problem_s": 66.39331620000303
+  },
+  {
+   "iteration": 9,
+   "lower_bound": 32282649293.15752,
+   "upper_bound": 32289578823.803055,
+   "gap": 0.0002146057922696174,
+   "plan_cost": 32289578823.808,
+   "units_built": 80,
+   "seconds": 640.9641809999594,
+   "slowest_operating_problem_s": 64.92513980000513
+  },
+  {
+   "iteration": 10,
+   "lower_bound": 32288889442.485275,
+   "upper_bound": 32289578823.803055,
+   "gap": 2.134996314263928e-05,
+   "plan_cost": 32289578823.805542,
+   "units_built": 80,
+   "seconds": 715.0189290999551,
+   "slowest_operating_problem_s": 64.86197329999413
+  },
+  {
+   "iteration": 11,
+   "lower_bound": 32289578823.802925,
+   "upper_bound": 32289578823.803055,
+   "gap": 4.0167667636357855e-15,
+   "plan_cost": 32423016786.365677,
+   "units_built": 81,
+   "seconds": 793.2770173999597,
+   "slowest_operating_problem_s": 70.49885259999428
+  }
+ ]
+}

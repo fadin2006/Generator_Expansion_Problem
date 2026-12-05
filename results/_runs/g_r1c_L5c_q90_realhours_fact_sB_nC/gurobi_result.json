@@ -1,0 +1,422 @@
+{
+ "tag": "g_r1c_L5c_q90_realhours_fact_sB_nC",
+ "design": "B",
+ "notebook": "09_Model_BaselineReliability_DesignABC_R1_nodebased.ipynb",
+ "data": "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round1\\Revision_R1\\data_R1c\\L5c_strata_q90",
+ "solver": "Gurobi 12.0.3",
+ "parameters": {
+  "Threads": 6,
+  "Presolve": 2,
+  "MIPFocus": 1,
+  "MIPGap": 0.0001,
+  "TimeLimit": 5400.0,
+  "NodefileStart": 2.0,
+  "Seed": 0,
+  "Method": 2,
+  "Cuts": 1
+ },
+ "mip_start_from": "_runs/g_r1c_L5c_q90_realhours_baseline_B/gurobi_result.json",
+ "mip_start_values": 696,
+ "status": 2,
+ "status_name": "optimal (within MIPGap)",
+ "model": {
+  "notebook_rows": 1370532,
+  "columns": 735620,
+  "nonzeros": 3445134,
+  "integer_columns": 3024,
+  "x_columns": 696,
+  "y_zone_columns": 2328,
+  "gurobi_rows": 2047980,
+  "ranged_rows_split": 677448,
+  "stage_node_pairs": 582,
+  "scenarios": 220,
+  "nodes_per_stage": {
+   "2": 3,
+   "3": 9,
+   "4": 21,
+   "5": 40,
+   "6": 60,
+   "7": 84,
+   "8": 145,
+   "9": 220
+  },
+  "rows_by_family": {
+   "eq3": 609,
+   "eq4": 175764,
+   "eq5": 582,
+   "eq6": 582,
+   "eq7": 582,
+   "eq8": 582,
+   "eq_ref": 582,
+   "eq10": 220,
+   "eq11": 220,
+   "eq12": 20952,
+   "eq13": 22116,
+   "eq14": 8730,
+   "eq15": 4074,
+   "eq16": 14550,
+   "eq17": 13968,
+   "eq18": 250842,
+   "eq19": 250842,
+   "eq20": 250842,
+   "eq21": 175764,
+   "eq22": 175764,
+   "eq32": 2328,
+   "eq34": 1,
+   "eq35": 32,
+   "eq36": 4
+  }
+ },
+ "model_binaries": 3024,
+ "build_seconds": 51.414978099999644,
+ "solve_seconds": 204.20815559999937,
+ "runtime_gurobi": 204.20700001716614,
+ "nodes": 1.0,
+ "fixed_plan_from": null,
+ "fixed_x_columns": 0,
+ "objective": 30451157662.622063,
+ "lower_bound": 30448218511.74186,
+ "gap": 9.652016888050769e-05,
+ "x_constant_over_stages": true,
+ "plan_by_unit": {
+  "coal_1": 0,
+  "coal_2": 0,
+  "coal_3": 0,
+  "coal_4": 0,
+  "coal_5": 0,
+  "conv_ct_1": 0,
+  "conv_ct_2": 0,
+  "conv_ct_3": 0,
+  "conv_ct_4": 0,
+  "conv_ct_5": 1,
+  "conv_ct_6": 1,
+  "conv_ct_7": 0,
+  "conv_ct_8": 0,
+  "adv_ct_1": 1,
+  "adv_ct_2": 1,
+  "adv_ct_3": 1,
+  "adv_ct_4": 0,
+  "adv_ct_5": 0,
+  "adv_ct_6": 1,
+  "adv_ct_7": 0,
+  "adv_ct_8": 0,
+  "adv_ct_9": 0,
+  "adv_ct_10": 1,
+  "ccgt_1": 1,
+  "ccgt_2": 1,
+  "ccgt_3": 1,
+  "ccgt_4": 1,
+  "ccgt_5": 1,
+  "ccgt_6": 0,
+  "ccgt_7": 1,
+  "ccgt_8": 0,
+  "ccgt_9": 0,
+  "ccgt_10": 1,
+  "ccgt_11": 1,
+  "ccgt_12": 1,
+  "ccgt_13": 1,
+  "ccgt_14": 1,
+  "ccgt_15": 1,
+  "wind_1": 1,
+  "wind_2": 1,
+  "wind_3": 1,
+  "wind_4": 1,
+  "wind_5": 1,
+  "wind_6": 1,
+  "wind_7": 1,
+  "wind_8": 1,
+  "wind_9": 1,
+  "wind_10": 1,
+  "wind_11": 1,
+  "wind_12": 1,
+  "wind_13": 1,
+  "wind_14": 1,
+  "wind_15": 1,
+  "wind_16": 1,
+  "wind_17": 1,
+  "wind_18": 1,
+  "wind_19": 1,
+  "wind_20": 1,
+  "wind_21": 1,
+  "wind_22": 1,
+  "wind_23": 1,
+  "wind_24": 1,
+  "wind_25": 1,
+  "solar_1": 1,
+  "solar_2": 1,
+  "solar_3": 1,
+  "solar_4": 1,
+  "solar_5": 1,
+  "solar_6": 1,
+  "solar_7": 1,
+  "solar_8": 1,
+  "solar_9": 1,
+  "solar_10": 1,
+  "solar_11": 1,
+  "solar_12": 1,
+  "solar_13": 1,
+  "solar_14": 1,
+  "solar_15": 1,
+  "solar_16": 1,
+  "solar_17": 1,
+  "solar_18": 1,
+  "solar_19": 1,
+  "solar_20": 1,
+  "solar_21": 1,
+  "solar_22": 1,
+  "solar_23": 1,
+  "solar_24": 1
+ },
+ "units_built": 68,
+ "reevaluation": {
+  "objective_exact": 30451157662.631783,
+  "objective_mip": 30451157662.622063,
+  "objective_breakdown_by_variable_family": {
+   "P_c": 3974781314.8229947,
+   "P_j": 2815507351.052737,
+   "U": 9960621370.860703,
+   "V": 3594451.3047945024,
+   "Y": 9513863754.163189,
+   "Z": 17334120.427334882,
+   "x": 4165455300.0,
+   "constant_c0": 0.0
+  },
+  "investment": 4165455300.0,
+  "units_built": 68,
+  "MW_built": 18409.0,
+  "built_by_technology": {
+   "conv_ct": {
+    "units": 2,
+    "MW": 200.0
+   },
+   "adv_ct": {
+    "units": 5,
+    "MW": 1185.0
+   },
+   "ccgt": {
+    "units": 12,
+    "MW": 8424.0
+   },
+   "wind": {
+    "units": 25,
+    "MW": 5000.0
+   },
+   "solar": {
+    "units": 24,
+    "MW": 3600.0
+   }
+  },
+  "built_by_zone": {
+   "2": {
+    "units": 25,
+    "MW": 5893.0
+   },
+   "3": {
+    "units": 20,
+    "MW": 6321.0
+   },
+   "1": {
+    "units": 22,
+    "MW": 6045.0
+   },
+   "9": {
+    "units": 1,
+    "MW": 150.0
+   }
+  },
+  "candidate_pool": {
+   "units": 87,
+   "MW": 26200.0
+  },
+  "expected_demand_MWh": 215042982.66675454,
+  "EENS_MWh": 332020.71236202354,
+  "EENS_pct_of_demand": 0.1543973712811386,
+  "mean_unserved_MW": 37.901907803883965,
+  "EENS_by_stage_MWh": {
+   "spring_day": 0.0,
+   "spring_night": 36624.261918838776,
+   "summer_day": 40015.43467552291,
+   "summer_night": 102993.331251945,
+   "fall_day": 0.0,
+   "fall_night": 60909.09283650968,
+   "winter_day": 22353.09007768581,
+   "winter_night": 69125.50160152132
+  },
+  "EENS_by_zone_MWh": {
+   "1": 5797.765255406437,
+   "2": 313258.80024521874,
+   "3": 12964.146861398302,
+   "9": 0.0
+  },
+  "EENS_pct_by_zone": {
+   "1": 0.009676216200940706,
+   "2": 0.3549153255405196,
+   "3": 0.019748443731840905,
+   "9": 0.0
+  },
+  "EENS_by_zone_stage_MWh": {
+   "1": {
+    "spring_day": 0.0,
+    "spring_night": 0.0,
+    "summer_day": 5129.974570319724,
+    "summer_night": 667.7906850867131,
+    "fall_day": 0.0,
+    "fall_night": 0.0,
+    "winter_day": 0.0,
+    "winter_night": 0.0
+   },
+   "2": {
+    "spring_day": 0.0,
+    "spring_night": 36624.261918838776,
+    "summer_day": 31902.550718935952,
+    "summer_night": 92344.3030917272,
+    "fall_day": 0.0,
+    "fall_night": 60909.09283650968,
+    "winter_day": 22353.09007768581,
+    "winter_night": 69125.50160152132
+   },
+   "3": {
+    "spring_day": 0.0,
+    "spring_night": 0.0,
+    "summer_day": 2982.909386267236,
+    "summer_night": 9981.237475131065,
+    "fall_day": 0.0,
+    "fall_night": 0.0,
+    "winter_day": 0.0,
+    "winter_night": 0.0
+   },
+   "9": {
+    "spring_day": 0.0,
+    "spring_night": 0.0,
+    "summer_day": 0.0,
+    "summer_night": 0.0,
+    "fall_day": 0.0,
+    "fall_night": 0.0,
+    "winter_day": 0.0,
+    "winter_night": 0.0
+   }
+  },
+  "LOLP_system_by_stage": {
+   "spring_day": 0.0,
+   "spring_night": 0.08399999999965091,
+   "summer_day": 0.09299999999973102,
+   "summer_night": 0.21899999999954547,
+   "fall_day": 0.0,
+   "fall_night": 0.08999999999992148,
+   "winter_day": 0.3479999999999365,
+   "winter_night": 0.2899999999999995
+  },
+  "LOLP_system_max": 0.3479999999999365,
+  "LOLE_system_h": 1196.4979999987154,
+  "LOLE_zonal_h": {
+   "1": 200.56899999945378,
+   "2": 1196.4979999987154,
+   "3": 200.56899999945378,
+   "9": 0.0
+  },
+  "LOLP_zonal_max": 0.3479999999999365,
+  "expected_cumulative_at_leaves": {
+   "TP_MWh": 214710961.95439625,
+   "RP_MWh": 31049862.698175292,
+   "TE_t": 75206617.08546323,
+   "renewable_share_pct": 14.461237756817539,
+   "emission_intensity_t_per_MWh": 0.35026910783175014
+  },
+  "tol_shed_MW": 0.001,
+  "stage_hours": {
+   "spring_day": 1162.0,
+   "spring_night": 1046.0,
+   "summer_day": 1253.0,
+   "summer_night": 955.0,
+   "fall_day": 989.0,
+   "fall_night": 1195.0,
+   "winter_day": 845.0,
+   "winter_night": 1315.0
+  },
+  "reeval_seconds": 40.37282680000135,
+  "LOLP_mean_paper_1MW": {
+   "by_zone": {
+    "1": 0.022624999999938996,
+    "2": 0.1404999999998481,
+    "3": 0.022624999999938996,
+    "9": 0.0
+   },
+   "by_stage_zone_mean": {
+    "spring_day": 0.0,
+    "spring_night": 0.020999999999912727,
+    "summer_day": 0.06974999999979827,
+    "summer_night": 0.09874999999977685,
+    "fall_day": 0.0,
+    "fall_night": 0.02249999999998037,
+    "winter_day": 0.08699999999998413,
+    "winter_night": 0.07249999999999987
+   },
+   "system": 0.04643749999993152
+  },
+  "LOLP_mean_tol_1e-3MW": {
+   "by_zone": {
+    "1": 0.022624999999938996,
+    "2": 0.1404999999998481,
+    "3": 0.022624999999938996,
+    "9": 0.0
+   },
+   "by_stage_zone_mean": {
+    "spring_day": 0.0,
+    "spring_night": 0.020999999999912727,
+    "summer_day": 0.06974999999979827,
+    "summer_night": 0.09874999999977685,
+    "fall_day": 0.0,
+    "fall_night": 0.02249999999998037,
+    "winter_day": 0.08699999999998413,
+    "winter_night": 0.07249999999999987
+   },
+   "system": 0.04643749999993152
+  },
+  "EPNS_by_zone_MW": {
+   "1": 0.6618453487906891,
+   "2": 35.76013701429438,
+   "3": 1.4799254407988929,
+   "9": 0.0
+  },
+  "shed_by_stage_MW": {
+   "spring_day": 0.0,
+   "spring_night": 35.01363472164319,
+   "summer_day": 31.935702055485166,
+   "summer_night": 107.84642015910471,
+   "fall_day": 0.0,
+   "fall_night": 50.96995216444324,
+   "winter_day": 26.453361038681432,
+   "winter_night": 52.56692136997819
+  }
+ },
+ "stage_hours_rh": {
+  "mode": "real",
+  "hours": {
+   "2": 1162.0,
+   "3": 1046.0,
+   "4": 1253.0,
+   "5": 955.0,
+   "6": 989.0,
+   "7": 1195.0,
+   "8": 845.0,
+   "9": 1315.0
+  },
+  "flat_voll": null
+ },
+ "factorial": {
+  "siting": "B",
+  "network": "C",
+  "files": {
+   "gen_map": "DesignB_generator_bus_mapping.csv",
+   "network": "DesignC_network_ieee300.xls",
+   "load_map": "DesignsBC_load_bus_mapping.csv"
+  },
+  "check_design_expected": {
+   "buses": 302,
+   "branches": 431,
+   "gen_buses": 34
+  },
+  "note": "DESIGN in the notebook namespace = siting letter; network, load map and ATC folder of network C"
+ },
+ "wrapper": "solve_gurobi_r1c_factorial_rh_v01.py"
+}
