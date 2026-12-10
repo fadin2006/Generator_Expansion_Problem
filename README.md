@@ -6,7 +6,7 @@ This repository holds the data and solved results of the manuscript
 > Stochastic Generation Expansion Approach", submitted to *Smart Cities* (MDPI), manuscript smartcities-4709386.
 
 This is the **data release of the revised version (Round 1)**, tag `smartcities-R1-data`. It adds the revised input data, the scenario
-sets, the network and design input files and the solved results with the key file of every reported number, and the two scripts that assemble Tables S6 and S8 from the stored outputs.
+sets, the network and design input files and the solved results with the key file of every reported number, and the two scripts that assemble Supplementary Tables S5 and S7 from the stored outputs.
 The code (scenario chain, model notebooks, solve and re-evaluation scripts, run drivers and the scripts of the tables and
 figures) follows in the code release, tag `smartcities-R1` (Section 6). Scripts and notebooks named in Sections 3 to 5
 describe how the stored files were made; they are part of the code release.
@@ -36,7 +36,7 @@ files and no code. This release adds:
 - **network and design inputs** of Designs A, B and C (`model/design_inputs/`);
 - **solved results**: the solver outputs of every reported run (`results/_runs/`), the value files of the tables and the key
   file of every reported number (`results/_resync_2026-12-05/`), and the images of the manuscript (`tables_figures/manuscript_figures/`);
-- **the two assembly scripts of Tables S6 and S8** (`model/model_B1/`, Section 7).
+- **the two assembly scripts of Supplementary Tables S5 and S7** (`model/model_B1/`, Section 7).
 
 | Folder | Content | Files | Size (MB) |
 |---|---|---:|---:|
@@ -45,12 +45,12 @@ files and no code. This release adds:
 | `data/load/` | Turkish hourly load 2018 (model input) and realized consumption 2018 (check only) (Section 3.1) | 3 | 1.3 |
 | `data/solar/` | PVGIS hourly irradiance and temperature 2018, the same file as in the submitted version (Section 3.2) | 1 | 0.4 |
 | `model/design_inputs/` | network and siting input files of Designs A, B and C: IEEE 300-bus network files (PGLib-OPF case300 and the 302-bus variants), generator and load bus mappings, zone ranking and the ATC (tie-line) input files | 28 | 0.7 |
-| `model/model_B1/` | the two scripts that assemble Tables S6 and S8 from the stored outputs (Section 7) | 14 | 0.6 |
-| `results/_resync_2026-12-05/` | value files of Supplementary Tables S1, S3, S6, S9, S10 to S12, Tables 18 and 27, and the key file `numbers_R1_realhours.json` of every reported number | 8 | 0.4 |
+| `model/model_B1/` | the two scripts that assemble Supplementary Tables S5 and S7 from the stored outputs (Section 7) | 14 | 0.6 |
+| `results/_resync_2026-12-05/` | value files of Supplementary Tables S1, S2, S5 and S8 to S10, Tables 18 and 27 of the article, and the key file `numbers_R1_realhours.json` of every reported number | 8 | 0.4 |
 | `results/_runs/` | solver outputs (json and csv) of every reported run: plans, costs, reliability, re-evaluations, physical checks, ATC checks, out-of-sample tests with their hour-by-hour tables | 1167 | 72.8 |
 | `scenarios/data_R1c/` | derived hourly wind series (step 00), merged hourly files and split statistics (step 01), marginal fits, copula correlations and samples, scenario states and the reduced scenario sets of the final case `L5c_strata_q90` and of the independent-sampling case (Sections 3.3 and 4) | 139 | 17.8 |
 | `scenarios/scenarios_C2/` |  | 1 | 0.0 |
-| `tables_figures/figures_R1/` | `figures_tables_R1_L5c_realhours.json`, the value file the Table S8 script reads | 7 | 0.1 |
+| `tables_figures/figures_R1/` | `figures_tables_R1_L5c_realhours.json`, the value file the Table S7 script reads | 7 | 0.1 |
 | `tables_figures/manuscript_figures/` | the image files of the revised manuscript and Supplementary Material | 22 | 2.1 |
 | | total (with this README) | 1392 | 96.3 |
 
@@ -213,12 +213,12 @@ solves; free academic licences are available from Gurobi.
 | `results/_runs` | 282 | console logs and run figures (png, pdf) next to the solver outputs |
 | `scenarios/data_R1c` | 17 | change logs (md) and console logs of the scenario chain |
 | `scenarios/scenarios_C2` | 65 | scenario chain, steps 00 to 04, checks, out-of-sample test scripts and their result summaries |
-| `tables_figures/README.md` | 1 | index of the scripts of Tables S6 and S8 |
+| `tables_figures/README.md` | 1 | index of the scripts of Supplementary Tables S5 and S7 |
 | `tables_figures/checks` | 2 | recomputation of the data statistics quoted in the manuscript |
 | `tables_figures/figures_R1` | 18 | scripts that draw the figures and write the table values, with their value files |
 
-The scripts that compute the inputs of Tables S6 and S8 by solving or re-evaluating the model follow with the code
-release: `reeval_breakdown_r1c_L5c_rh_v02.py`, `solve_gurobi_r1c_baseline_rh_v03.py`, `reeval_atc_check_r1c_L5c_rh.py`, `solve_gurobi_r1c_noatc_rh.py`, `11_PeakOOS_R1c_L5c_rh.py`. The two scripts that assemble Tables S6 and S8 from their stored outputs are in this release (Section 7).
+The scripts that compute the inputs of Supplementary Tables S5 and S7 by solving or re-evaluating the model follow with the code
+release: `reeval_breakdown_r1c_L5c_rh_v02.py`, `solve_gurobi_r1c_baseline_rh_v03.py`, `reeval_atc_check_r1c_L5c_rh.py`, `solve_gurobi_r1c_noatc_rh.py`, `11_PeakOOS_R1c_L5c_rh.py`. The two scripts that assemble Supplementary Tables S5 and S7 from their stored outputs are in this release (Section 7).
 The run order with commands and the script of every table and figure are given in the README of the code release.
 Two files are subject to the authors' decision for the code release: the path resolver `ws_paths.py` and the LaTeX table
 writers.
@@ -240,14 +240,19 @@ path. The source paths are those of the authors' workspace; they map to this rep
 In this release the source file of 806 of the 806 numbers is present; the others cite result summaries (`RESULTS_*.json` of
 `model/model_B1/` and `scenarios/scenarios_C2/`, and value files of `tables_figures/figures_R1/`) that follow with the code release.
 
-- **Table S6** (checks of the reported solutions): `results/_resync_2026-12-05/physical_checks_R1_realhours.json`, assembled
+- **Table S5** (checks of the reported solutions): `results/_resync_2026-12-05/physical_checks_R1_realhours.json`, assembled
   from `results/_runs/g_r1c_L5c_q90_realhours_{reeval,baseline_A,baseline_B,baseline_C}_physchecks/physical_checks.json`
   and the stored runs named in its field `plans`.
-- **Table S8** (corridor (ATC) and zonal import limits): the runs `results/_runs/g_r1c_L5c_q90_realhours_atc_check/`,
+- **Table S7** (corridor (ATC) and zonal import limits): the runs `results/_runs/g_r1c_L5c_q90_realhours_atc_check/`,
   `..._noATC_startbase/`, `..._noATC_startL5b/`, `..._noATC_startL5b_planeval/` and the out-of-sample folders
   `results/_runs/peak_oos_R1c_L5c_q90_realhours/` and `..._noATC_ctrl/`.
 
-**Assembling Tables S6 and S8 from the stored outputs (no solver needed).** The two scripts read the stored
+Table numbers follow the revised Supplementary Material. The file names `S1_state_correlations.json` and
+`S3_sd_stats_realhours.json`, the key `S8` of `figures_tables_R1_L5c_realhours.json` and the comments and printed
+headings of the two scripts keep the internal names of an earlier numbering: `S3` is now Table S2, `S6` is now Table S5
+and `S8` is now Table S7. The files themselves are unchanged.
+
+**Assembling Supplementary Tables S5 and S7 from the stored outputs (no solver needed).** The two scripts read the stored
 outputs through paths relative to their own folder, as in the authors' workspace, so restore that layout first
 (Python 3.10 with NumPy and pandas; bash):
 
@@ -311,7 +316,7 @@ it outside the repository folder. The README of the code release gives the full 
   CC BY 4.0 (Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/; pointer and
   legal code in `LICENSE-DATA`); please cite the article and this release (Section 11). The licence covers our own files
   and changes; the primary sources above keep their own terms.
-- The two scripts that assemble Tables S6 and S8 (`num_physical_checks_R1_v01.py`, `results_atc_check_r1c_L5c_realhours.py`),
+- The two scripts that assemble Supplementary Tables S5 and S7 (`num_physical_checks_R1_v01.py`, `results_atc_check_r1c_L5c_realhours.py`),
   published first with the data release: CC BY 4.0 as well (`LICENSE-DATA`).
 - Other code of the authors follows with the code release under its own licence (Section 6).
 
