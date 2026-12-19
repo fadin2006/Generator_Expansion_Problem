@@ -1,0 +1,56 @@
+{
+ "solar_check_2018": {
+  "url": "https://re.jrc.ec.europa.eu/api/v5_3/seriescalc?lat=39.63&lon=32.62&angle=35&aspect=0&startyear=2018&endyear=2018&components=1&raddatabase=PVGIS-SARAH3&outputformat=json",
+  "rows": 8760,
+  "same_times": true,
+  "max_abs_diff": {
+   "Gb(i)": 57.82,
+   "Gd(i)": 5.670000000000002,
+   "Gr(i)": 0.33999999999999997,
+   "H_sun": 0.010000000000005116,
+   "T2m": 0.0,
+   "WS10m": 0.0,
+   "G(i)_POA": 62.55
+  }
+ },
+ "solar_2019": {
+  "url": "https://re.jrc.ec.europa.eu/api/v5_3/seriescalc?lat=39.63&lon=32.62&angle=35&aspect=0&startyear=2019&endyear=2019&components=1&raddatabase=PVGIS-SARAH3&outputformat=json",
+  "rows": 8760,
+  "first": "20190101:0010",
+  "last": "20191231:2310",
+  "POA_kWh_m2": 1917.0971800000002,
+  "POA_kWh_m2_2018": 1901.33915,
+  "T2m_mean": 11.714844748858448,
+  "T2m_mean_2018": 12.464600456621005
+ },
+ "load_check_2018": {
+  "rows": 8760,
+  "max_abs_diff_MW": 0.05000000000291038
+ },
+ "load_2019": {
+  "url": "https://api.iea.org/rte/demand/timeseries?from=2018-12-31&to=2020-1-1&ISO3=TUR&precision=hour",
+  "rows": 8760,
+  "gaps_filled": 0,
+  "mean_MW": 33156.04154223744,
+  "peak_MW": 45346.05,
+  "peak_time": "2019-08-01 16:00:00",
+  "mean_2018_MW": 33352.89424657534,
+  "peak_2018_MW": 45996.3
+ },
+ "wind_national": {
+  "2018": {
+   "rows": 8760,
+   "nan": 0,
+   "mean_MW": 4378.891378995434,
+   "max_MW": 11177.98,
+   "hours_below_5pct_of_max": 60
+  },
+  "2019": {
+   "rows": 8760,
+   "nan": 0,
+   "mean_MW": 4697.252163242009,
+   "max_MW": 11681.79,
+   "hours_below_5pct_of_max": 85
+  }
+ }
+}

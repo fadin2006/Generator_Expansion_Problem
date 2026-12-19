@@ -1,0 +1,537 @@
+{
+ "date": "2026-12-18 22:34",
+ "name": "R2base_2018_natwind",
+ "plan": "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\_runs\\R2_base_D1D3_realhours_cold_gap0p1\\gurobi_result.json",
+ "plan_objective": 22344032794.234554,
+ "param_data": "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\data_R2\\D1D3_solar_load",
+ "hours_data": "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\data_R2\\Y2018_natwind",
+ "stage_hours_rh": {
+  "mode": "real",
+  "hours": {
+   "2": 1162,
+   "3": 1046,
+   "4": 1253,
+   "5": 955,
+   "6": 989,
+   "7": 1195,
+   "8": 845,
+   "9": 1315
+  },
+  "flat_voll": null
+ },
+ "procedure": "09_PeakOOS_R1c.py functions (Round 1, unchanged)",
+ "columns_of_hour_rows": [
+  "hour",
+  "DateTime",
+  "stage",
+  "demand_MW",
+  "wind_avail_MW",
+  "solar_avail_MW",
+  "gen_MW",
+  "conv_gen_MW",
+  "shed_MW",
+  "shed_by_zone",
+  "shed_buses",
+  "reserve_req_MW",
+  "firm_headroom_MW",
+  "reserve_shortfall_MW",
+  "import_limit_binding",
+  "atc_binding",
+  "lines_at_limit",
+  "cost",
+  "wind_used_MW",
+  "solar_used_MW"
+ ],
+ "hour_sets": {
+  "a_top50_demand": 50,
+  "b2_top50_netload_own_RE": 50,
+  "c_zero_wind_top10pct_demand": 0,
+  "d_all_8760": 8760
+ },
+ "demand_q90_MW": 29286.984485579153,
+ "real_peak_MW": 33817.22497206052,
+ "real_peak_time": "2018-08-03 16:00:00",
+ "result": {
+  "plan_by_technology_MW": {
+   "coal": 780.0,
+   "conv_ct": 200.0,
+   "adv_ct": 711.0,
+   "ccgt": 8424.0,
+   "wind": 5000.0,
+   "solar": 3600.0
+  },
+  "units_built": 67,
+  "firm_conventional_MW": 33415.0,
+  "existing_conventional_MW": 23300.0,
+  "installed_wind_MW": 8000.0,
+  "installed_solar_MW": 4700.0,
+  "sets": {
+   "a_top50_demand": {
+    "hours": 50,
+    "demand_MWh": 1655524.1846990893,
+    "unserved_MWh": 6779.424978754016,
+    "unserved_pct": 0.409503228126278,
+    "hours_with_shedding": 50,
+    "max_shed_MW": 469.57415478803244,
+    "max_shed_hour": "2018-08-03 15:00:00",
+    "shed_MWh_by_zone": {
+     "Z1": 3158.525759375546,
+     "Z2": 1469.729475435758,
+     "Z3": 2151.1697439427107
+    },
+    "buses_most_often_shed": {
+     "48": 50,
+     "99": 50,
+     "102": 50,
+     "103": 50,
+     "104": 50,
+     "105": 50,
+     "107": 50,
+     "108": 50,
+     "109": 50,
+     "110": 50,
+     "112": 50,
+     "114": 50
+    },
+    "n_buses_ever_shed": 63,
+    "shed_hours_with_system_capacity_short": 0,
+    "shed_hours_network_limited": 50,
+    "hours_capacity_short": 0,
+    "min_margin_firm_plus_re_MW": 2915.716303351859,
+    "hours_with_reserve_shortfall": 10,
+    "max_reserve_shortfall_MW": 1546.706945155227,
+    "max_reserve_shortfall_pct_of_req": 31.381958233307454,
+    "hours_import_limit_binding": 0,
+    "import_limit_binding_zones": [],
+    "hours_atc_binding": 0,
+    "max_lines_at_limit": 9,
+    "max_demand_MW": 33817.22497206052
+   },
+   "b2_top50_netload_own_RE": {
+    "hours": 50,
+    "demand_MWh": 1572310.0623140775,
+    "unserved_MWh": 5502.896058462382,
+    "unserved_pct": 0.34998796931715803,
+    "hours_with_shedding": 45,
+    "max_shed_MW": 466.22694488210504,
+    "max_shed_hour": "2018-07-30 15:00:00",
+    "shed_MWh_by_zone": {
+     "Z1": 1025.838504930958,
+     "Z2": 4026.3326560564847,
+     "Z3": 450.72489747493853
+    },
+    "buses_most_often_shed": {
+     "109": 40,
+     "110": 40,
+     "157": 34,
+     "122": 33,
+     "112": 32,
+     "121": 31,
+     "114": 30,
+     "118": 28,
+     "120": 28,
+     "159": 28,
+     "1190": 28,
+     "99": 26
+    },
+    "n_buses_ever_shed": 62,
+    "shed_hours_with_system_capacity_short": 0,
+    "shed_hours_network_limited": 45,
+    "hours_capacity_short": 0,
+    "min_margin_firm_plus_re_MW": 2915.716303351859,
+    "hours_with_reserve_shortfall": 47,
+    "max_reserve_shortfall_MW": 1546.706945155227,
+    "max_reserve_shortfall_pct_of_req": 31.381958233307454,
+    "hours_import_limit_binding": 0,
+    "import_limit_binding_zones": [],
+    "hours_atc_binding": 0,
+    "max_lines_at_limit": 8,
+    "max_demand_MW": 33370.287043128934
+   },
+   "c_zero_wind_top10pct_demand": {
+    "hours": 0,
+    "note": "empty set"
+   },
+   "d_all_8760": {
+    "hours": 8760,
+    "demand_MWh": 214809112.80000007,
+    "unserved_MWh": 25910.05356883043,
+    "unserved_pct": 0.012061896830677855,
+    "hours_with_shedding": 361,
+    "max_shed_MW": 469.57415478803244,
+    "max_shed_hour": "2018-08-03 15:00:00",
+    "shed_MWh_by_zone": {
+     "Z2": 16711.654043325005,
+     "Z1": 6576.483422218572,
+     "Z3": 2621.9161032868433
+    },
+    "buses_most_often_shed": {
+     "109": 284,
+     "110": 248,
+     "112": 203,
+     "114": 193,
+     "99": 177,
+     "157": 165,
+     "122": 157,
+     "108": 145,
+     "121": 141,
+     "48": 141,
+     "324": 123,
+     "206": 110
+    },
+    "n_buses_ever_shed": 63,
+    "shed_hours_with_system_capacity_short": 0,
+    "shed_hours_network_limited": 361,
+    "hours_capacity_short": 0,
+    "min_margin_firm_plus_re_MW": 2915.716303351859,
+    "hours_with_reserve_shortfall": 53,
+    "max_reserve_shortfall_MW": 1546.706945155227,
+    "max_reserve_shortfall_pct_of_req": 31.381958233307454,
+    "hours_import_limit_binding": 0,
+    "import_limit_binding_zones": [],
+    "hours_atc_binding": 0,
+    "max_lines_at_limit": 9,
+    "max_demand_MW": 33817.22497206052
+   }
+  },
+  "annual": {
+   "demand_MWh": 214809112.80000007,
+   "wind_available_MWh": 24570725.07884251,
+   "solar_available_MWh": 7183634.352788974,
+   "unserved_MWh": 25910.05356883043,
+   "renewable_available_share_pct": 14.78259419152141,
+   "wind_used_MWh": 24570450.248148423,
+   "solar_used_MWh": 7127545.8325941935
+  },
+  "shed_by_demand_level": [
+   {
+    "lo": 0,
+    "hi": 29000,
+    "hours": 7761,
+    "hours_shed": 0,
+    "unserved_MWh": 0.0
+   },
+   {
+    "lo": 29000,
+    "hi": 30000,
+    "hours": 373,
+    "hours_shed": 0,
+    "unserved_MWh": 0.0
+   },
+   {
+    "lo": 30000,
+    "hi": 31000,
+    "hours": 293,
+    "hours_shed": 76,
+    "unserved_MWh": 3649.8756461955
+   },
+   {
+    "lo": 31000,
+    "hi": 32000,
+    "hours": 210,
+    "hours_shed": 162,
+    "unserved_MWh": 10684.740376752074
+   },
+   {
+    "lo": 32000,
+    "hi": 33000,
+    "hours": 94,
+    "hours_shed": 94,
+    "unserved_MWh": 6472.506924487107
+   },
+   {
+    "lo": 33000,
+    "hi": 1000000000.0,
+    "hours": 29,
+    "hours_shed": 29,
+    "unserved_MWh": 5102.930621395749
+   }
+  ],
+  "shed_by_stage_MWh": {
+   "fall_day": 132.47302800083546,
+   "fall_night": 582.4066919393781,
+   "spring_day": 0.0,
+   "spring_night": 0.0,
+   "summer_day": 11536.377593119612,
+   "summer_night": 13244.946064843787,
+   "winter_day": 306.9684982447708,
+   "winter_night": 106.88169268204541
+  },
+  "extra_firm_capacity": {
+   "units_added": [
+    "coal_3",
+    "coal_2",
+    "conv_ct_1",
+    "adv_ct_9",
+    "adv_ct_8",
+    "coal_5",
+    "conv_ct_7",
+    "conv_ct_8",
+    "adv_ct_7",
+    "coal_1",
+    "ccgt_7",
+    "conv_ct_2",
+    "conv_ct_3",
+    "conv_ct_4",
+    "adv_ct_2",
+    "adv_ct_3",
+    "adv_ct_4",
+    "adv_ct_5",
+    "ccgt_6",
+    "ccgt_9"
+   ],
+   "MW_added": 7485.0,
+   "steps": [
+    {
+     "added_MW": 0.0,
+     "unserved_MWh": 25910.053568814517,
+     "worst_shed_MW": 469.5741547880239,
+     "hours_with_shed": 361
+    },
+    {
+     "unit": "coal_3",
+     "tech": "coal",
+     "bus": 125,
+     "MW": 780.0,
+     "added_MW": 780.0,
+     "unserved_MWh": 8686.63751605047,
+     "worst_shed_MW": 198.9607230149993,
+     "hours_with_shed": 278
+    },
+    {
+     "unit": "coal_2",
+     "tech": "coal",
+     "bus": 211,
+     "MW": 780.0,
+     "added_MW": 1560.0,
+     "unserved_MWh": 41.028883022309145,
+     "worst_shed_MW": 12.231833339808883,
+     "hours_with_shed": 8
+    },
+    {
+     "unit": "conv_ct_1",
+     "tech": "conv_ct",
+     "bus": 9050,
+     "MW": 100.0,
+     "added_MW": 1660.0,
+     "unserved_MWh": 19.89767060427474,
+     "worst_shed_MW": 6.748485819578285,
+     "hours_with_shed": 8
+    },
+    {
+     "unit": "adv_ct_9",
+     "tech": "adv_ct",
+     "bus": 4,
+     "MW": 237.0,
+     "added_MW": 1897.0,
+     "unserved_MWh": 13.632352669936807,
+     "worst_shed_MW": 5.76350969635962,
+     "hours_with_shed": 6
+    },
+    {
+     "unit": "adv_ct_8",
+     "tech": "adv_ct",
+     "bus": 7,
+     "MW": 237.0,
+     "added_MW": 2134.0,
+     "unserved_MWh": 9.743051104757097,
+     "worst_shed_MW": 4.702473660218956,
+     "hours_with_shed": 4
+    },
+    {
+     "unit": "coal_5",
+     "tech": "coal",
+     "bus": 167,
+     "MW": 780.0,
+     "added_MW": 2914.0,
+     "unserved_MWh": 8.505518395275764,
+     "worst_shed_MW": 4.153982421131047,
+     "hours_with_shed": 4
+    },
+    {
+     "unit": "conv_ct_7",
+     "tech": "conv_ct",
+     "bus": 7,
+     "MW": 100.0,
+     "added_MW": 3014.0,
+     "unserved_MWh": 7.341632467074909,
+     "worst_shed_MW": 3.6913946937016813,
+     "hours_with_shed": 4
+    },
+    {
+     "unit": "conv_ct_8",
+     "tech": "conv_ct",
+     "bus": 4,
+     "MW": 100.0,
+     "added_MW": 3114.0,
+     "unserved_MWh": 6.224149756075427,
+     "worst_shed_MW": 3.239926004099629,
+     "hours_with_shed": 4
+    },
+    {
+     "unit": "adv_ct_7",
+     "tech": "adv_ct",
+     "bus": 130,
+     "MW": 237.0,
+     "added_MW": 3351.0,
+     "unserved_MWh": 6.061792039280764,
+     "worst_shed_MW": 3.0775682872984294,
+     "hours_with_shed": 4
+    },
+    {
+     "unit": "coal_1",
+     "tech": "coal",
+     "bus": 237,
+     "MW": 780.0,
+     "added_MW": 4131.0,
+     "unserved_MWh": 5.980495626325087,
+     "worst_shed_MW": 3.0123992286558656,
+     "hours_with_shed": 4
+    },
+    {
+     "unit": "ccgt_7",
+     "tech": "ccgt",
+     "bus": 137,
+     "MW": 702.0,
+     "added_MW": 4833.0,
+     "unserved_MWh": 5.969421339768765,
+     "worst_shed_MW": 3.012399228895901,
+     "hours_with_shed": 4
+    },
+    {
+     "unit": "conv_ct_2",
+     "tech": "conv_ct",
+     "bus": 190,
+     "MW": 100.0,
+     "added_MW": 4933.0,
+     "unserved_MWh": 5.961008722685623,
+     "worst_shed_MW": 3.003986611784778,
+     "hours_with_shed": 4
+    },
+    {
+     "unit": "conv_ct_3",
+     "tech": "conv_ct",
+     "bus": 190,
+     "MW": 100.0,
+     "added_MW": 5033.0,
+     "unserved_MWh": 5.95259610561185,
+     "worst_shed_MW": 2.995573994711005,
+     "hours_with_shed": 4
+    },
+    {
+     "unit": "conv_ct_4",
+     "tech": "conv_ct",
+     "bus": 240,
+     "MW": 100.0,
+     "added_MW": 5133.0,
+     "unserved_MWh": 5.944183488527802,
+     "worst_shed_MW": 2.987161377626957,
+     "hours_with_shed": 4
+    },
+    {
+     "unit": "adv_ct_2",
+     "tech": "adv_ct",
+     "bus": 194,
+     "MW": 237.0,
+     "added_MW": 5370.0,
+     "unserved_MWh": 5.944183488527802,
+     "worst_shed_MW": 2.987161377626957,
+     "hours_with_shed": 4
+    },
+    {
+     "unit": "adv_ct_3",
+     "tech": "adv_ct",
+     "bus": 240,
+     "MW": 237.0,
+     "added_MW": 5607.0,
+     "unserved_MWh": 5.944183488527802,
+     "worst_shed_MW": 2.987161377626957,
+     "hours_with_shed": 4
+    },
+    {
+     "unit": "adv_ct_4",
+     "tech": "adv_ct",
+     "bus": 137,
+     "MW": 237.0,
+     "added_MW": 5844.0,
+     "unserved_MWh": 5.944183488527802,
+     "worst_shed_MW": 2.987161377626957,
+     "hours_with_shed": 4
+    },
+    {
+     "unit": "adv_ct_5",
+     "tech": "adv_ct",
+     "bus": 137,
+     "MW": 237.0,
+     "added_MW": 6081.0,
+     "unserved_MWh": 5.944183488527802,
+     "worst_shed_MW": 2.987161377626957,
+     "hours_with_shed": 4
+    },
+    {
+     "unit": "ccgt_6",
+     "tech": "ccgt",
+     "bus": 137,
+     "MW": 702.0,
+     "added_MW": 6783.0,
+     "unserved_MWh": 5.944183488506734,
+     "worst_shed_MW": 2.9871613776358106,
+     "hours_with_shed": 4
+    },
+    {
+     "unit": "ccgt_9",
+     "tech": "ccgt",
+     "bus": 181,
+     "MW": 702.0,
+     "added_MW": 7485.0,
+     "unserved_MWh": 5.9443519040188235,
+     "worst_shed_MW": 2.9871613776307977,
+     "hours_with_shed": 4
+    }
+   ],
+   "removed": false
+  },
+  "sensitivity_import_limit_at_real_zonal_peak": {
+   "hours": 8760,
+   "demand_MWh": 214809112.80000007,
+   "unserved_MWh": 25910.05356883043,
+   "unserved_pct": 0.012061896830677855,
+   "hours_with_shedding": 361,
+   "max_shed_MW": 469.57415478803244,
+   "max_shed_hour": "2018-08-03 15:00:00",
+   "shed_MWh_by_zone": {
+    "Z2": 16711.654043325005,
+    "Z1": 6576.483422218572,
+    "Z3": 2621.9161032868433
+   },
+   "buses_most_often_shed": {
+    "109": 284,
+    "110": 248,
+    "112": 203,
+    "114": 193,
+    "99": 177,
+    "157": 165,
+    "122": 157,
+    "108": 145,
+    "121": 141,
+    "48": 141,
+    "324": 123,
+    "206": 110
+   },
+   "n_buses_ever_shed": 63,
+   "shed_hours_with_system_capacity_short": 0,
+   "shed_hours_network_limited": 361,
+   "hours_capacity_short": 0,
+   "min_margin_firm_plus_re_MW": 2915.716303351859,
+   "hours_with_reserve_shortfall": 53,
+   "max_reserve_shortfall_MW": 1546.706945155227,
+   "max_reserve_shortfall_pct_of_req": 31.381958233307454,
+   "hours_import_limit_binding": 0,
+   "import_limit_binding_zones": [],
+   "hours_atc_binding": 0,
+   "max_lines_at_limit": 9,
+   "max_demand_MW": 33817.22497206052
+  }
+ },
+ "seconds": 318.5920763999893
+}

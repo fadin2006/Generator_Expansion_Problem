@@ -1,0 +1,16 @@
+{
+ "USE_HOURLY_MEAN":true,
+ "hours":8760,
+ "hours_with_own_value":8439,
+ "filled_day_later":94,
+ "filled_week_later":227,
+ "hours_with_fewer_than_6_records":47,
+ "negative_hours":6,
+ "lowest_kW":-0.1795218388,
+ "zero_hours_after_clip":1456,
+ "zero_share_pct":16.6210045662,
+ "mean_kW":1310.7536269612,
+ "max_kW":3604.4100341797,
+ "std_kW":1297.1155054703,
+ "turbine_capacity_factor_pct_3600kW":36.4098229711
+}

@@ -1,0 +1,19 @@
+{
+ "source": "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\data_R2\\D1D3_solar_load",
+ "factor": 0.9641177685096457,
+ "yield_model": 1528.4328410189,
+ "yield_pvgis": 1473.58926,
+ "files": {
+  "reduced_solar_8stage_110MW.csv": {
+   "mean_before": 18.946284192825114,
+   "mean_after": 18.26644923753612
+  },
+  "reduced_solar_8stage_150MW.csv": {
+   "mean_before": 25.83580773542601,
+   "mean_after": 24.908761301523164
+  }
+ },
+ "hourly_files_scaled": 13,
+ "yield_after_kWh_kWp": 1473.5892600000295,
+ "load_and_wind_identical": true
+}

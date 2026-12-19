@@ -1,0 +1,67 @@
+{
+ "load_factor_2018": 0.7352162016,
+ "Y2018_natwind": {
+  "wind": {
+   "factor": 0.01601362679124493,
+   "mean_MW": 70.12193230263273,
+   "max_MW": 179.0,
+   "cf_pct": 35.060966151316364,
+   "zero_hours": 0,
+   "hours_below_5pct": 88
+  },
+  "wind_turbine_2018_mean_MW": 65.09384254321067,
+  "corr_turbine_vs_national_hourly": 0.5900571108519415,
+  "load_equal_D1D3": true,
+  "pv110_max_abs_diff_vs_D1D3": 1.4210854715202004e-14,
+  "pv_yield_kWh_kWp": 1528.4328410189307,
+  "split_hours": {
+   "spring_day": 1162,
+   "spring_night": 1046,
+   "summer_day": 1253,
+   "summer_night": 955,
+   "fall_day": 989,
+   "fall_night": 1195,
+   "winter_day": 845,
+   "winter_night": 1315
+  }
+ },
+ "Y2019_oos": {
+  "wind": {
+   "factor": 0.015322994164421719,
+   "mean_MW": 71.97596748617461,
+   "max_MW": 179.0,
+   "cf_pct": 35.987983743087305,
+   "zero_hours": 0,
+   "hours_below_5pct": 124
+  },
+  "pv_yield_kWh_kWp": 1546.266979876612,
+  "pv_cf_pct": 17.651449541970457,
+  "pv_yield_2018_kWh_kWp": 1528.4328410189307,
+  "load_mean_MW": 24376.85892277562,
+  "load_peak_MW": 33339.15063856368,
+  "load_peak_time": "2019-08-01 16:00:00",
+  "load_mean_2018_MW": 24521.58821917809,
+  "load_peak_2018_MW": 33817.22497206052,
+  "load_hours_above_2018_peak": 0,
+  "split_hours": {
+   "spring_day": 1167,
+   "spring_night": 1041,
+   "summer_day": 1259,
+   "summer_night": 949,
+   "fall_day": 987,
+   "fall_night": 1197,
+   "winter_day": 842,
+   "winter_night": 1318
+  },
+  "split_hours_2018": {
+   "spring_day": 1162,
+   "spring_night": 1046,
+   "summer_day": 1253,
+   "summer_night": 955,
+   "fall_day": 989,
+   "fall_night": 1195,
+   "winter_day": 845,
+   "winter_night": 1315
+  }
+ }
+}

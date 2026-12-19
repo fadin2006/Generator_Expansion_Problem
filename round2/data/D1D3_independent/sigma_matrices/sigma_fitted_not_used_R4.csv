@@ -1,0 +1,9 @@
+group,rho_SW,rho_SD,rho_WD,used
+spring_day,-0.146,0.0701,0.0634,identity
+spring_night,0.0,0.0,0.0521,identity
+summer_day,-0.002,0.2007,0.0924,identity
+summer_night,0.0,0.0,0.019,identity
+fall_day,-0.1429,-0.0987,0.131,identity
+fall_night,0.0,0.0,0.0155,identity
+winter_day,0.0794,-0.1804,-0.1382,identity
+winter_night,0.0,0.0,-0.0072,identity

@@ -1,0 +1,16 @@
+﻿document,figure,file_pdf,file_png,content,name_in_LaTeX
+manuscript,Figure 5(a),fig4_design_A_R2.pdf,fig4_design_A_R2.png,"Installed capacity by technology after expansion, baseline formulation, Design A",Picture/fig4_design_A_R2.pdf
+manuscript,Figure 5(b),fig4_design_B_R2.pdf,fig4_design_B_R2.png,"Installed capacity by technology after expansion, baseline formulation, Design B",Picture/fig4_design_B_R2.pdf
+manuscript,Figure 5(c),fig4_design_C_R2.pdf,fig4_design_C_R2.png,"Installed capacity by technology after expansion, baseline formulation, Design C",Picture/fig4_design_C_R2.pdf
+manuscript,Figure 6(a),fig5_design_A_R2.pdf,fig5_design_A_R2.png,"Zonal capacity and EPNS, baseline formulation, Design A",Picture/fig5_design_A_R2.pdf
+manuscript,Figure 6(b),fig5_design_B_R2.pdf,fig5_design_B_R2.png,"Zonal capacity and EPNS, baseline formulation, Design B",Picture/fig5_design_B_R2.pdf
+manuscript,Figure 6(c),fig5_design_C_R2.pdf,fig5_design_C_R2.png,"Zonal capacity and EPNS, baseline formulation, Design C",Picture/fig5_design_C_R2.pdf
+manuscript,Figure 7,Optimal_Gen_Builts_R2.pdf,Optimal_Gen_Builts_R2.png,"New capacity by zone and technology, extended formulation",Picture/Optimal_Gen_Builts_R2.pdf
+manuscript,Figure 8,Opt_Cap_Mix_Ext_R2.pdf,Opt_Cap_Mix_Ext_R2.png,"New capacity by technology (a), expected annual energy balance (b) and principal outcomes (c), extended formulation",Picture/Opt_Cap_Mix_Ext_R2.pdf
+manuscript,Figure 9,Expected_CO2_R2.pdf,Expected_CO2_R2.png,"Expected CO2 emissions by technology, extended formulation",Picture/Expected_CO2_R2.pdf
+manuscript,Figure 10,ShedPrice_shedding_insample_R2.pdf,ShedPrice_shedding_insample_R2.png,"In-sample expected unserved energy of the extended plan in the four shedding-price cases, by zone and by depth",Picture/ShedPrice_shedding_insample_R2.pdf
+manuscript,Figure 11,ShedPrice_shedding_oos_buses_R2.pdf,ShedPrice_shedding_oos_buses_R2.png,"Unserved energy of the four shedding-price plans on the 8,760 hours of 2018, by bus",Picture/ShedPrice_shedding_oos_buses_R2.pdf
+supplement,Figure S4,F07_eens_heatmap_R2.pdf,F07_eens_heatmap_R2.png,Expected unserved energy of the extended plan by zone and stage,Picture/F07_eens_heatmap_R2.pdf
+supplement,Figure S5,F06_ls_severity_zone_R2.pdf,F06_ls_severity_zone_R2.png,"Load-shedding severity by zone and penalty tier, full-year hourly re-evaluation on the 8,760 hours of 2018",Picture/F06_ls_severity_zone_R2.pdf
+supplement,Figure S6,ShedPrice_plan_4cases_R2.pdf,ShedPrice_plan_4cases_R2.png,Candidate capacity built by technology and zone in the four shedding-price cases,Picture/ShedPrice_plan_4cases_R2.pdf
+supplement,Figure S7,Factorial_siting_network_R2.pdf,Factorial_siting_network_R2.png,"Siting x network experiment: expected unserved energy and candidate capacity of each cell (F1 re-optimized, F2 Design C units fixed)",Picture/Factorial_siting_network_R2.pdf

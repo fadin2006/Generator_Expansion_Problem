@@ -1,0 +1,67 @@
+{
+ "reeval": {
+  "objective_USD": 22246236723.067596,
+  "investment_USD": 4494455700.0,
+  "operating_and_penalty_USD": 17751781023.067596,
+  "totals": {
+   "generation_TWh": 215.02088417165018,
+   "renewable_TWh": 29.941665696880197,
+   "renewable_share_pct": 13.925003523368412,
+   "CO2_Mt": 75.32981961822549,
+   "intensity_t_per_MWh": 0.3503372237930621,
+   "EENS_MWh": 15086.208111064956,
+   "LOLE_h": 201.82199999958283,
+   "expected_demand_MWh": 215035970.37976128
+  },
+  "avg_shedding_price_USD_per_MWh": 30938.01409612941,
+  "shedding_cost_USD": 466737319.19726944,
+  "exact_minus_incumbent_USD": 0.00046539306640625,
+  "exact_le_incumbent": true,
+  "nodes_with_shed": 15,
+  "stage_node_pairs": 590,
+  "EENS_by_zone_MWh": {
+   "1": 5765.86861734645,
+   "2": 8447.452455742667,
+   "3": 872.8870379758448,
+   "9": 0
+  },
+  "EENS_by_stage_MWh": {
+   "spring_day": 0,
+   "spring_night": 0,
+   "summer_day": 6299.491101256665,
+   "summer_night": 8786.717009808292,
+   "fall_day": 0,
+   "fall_night": 0,
+   "winter_day": 0,
+   "winter_night": 0
+  }
+ },
+ "nodeval": {
+  "pairs": 590,
+  "pairs_with_shed_full_model": 15,
+  "pairs_with_shed_period_LP": 15,
+  "max_abs_diff_shed_MW": 0.10310991103790457,
+  "EENS_full_model_MWh": 15086.208111064958,
+  "EENS_period_LP_MWh": 15091.68755746242,
+  "max_shed_full_MW": 104.7048803347403,
+  "max_shed_period_LP_MW": 104.61918677100799,
+  "rel_diff_EENS_pct": 0.03632089891059103,
+  "note": "hourly LP of 09_PeakOOS_R1c (base formulation of the hourly test: ATC/import caps at the tree values, reserve price betaR/h_t9); for case flatVOLL the full model differs from it where the case changes those rows/costs"
+ },
+ "hourly": {
+  "exit_code": 0,
+  "folder": "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\_runs\\hourly_R2_flatVOLL_realhours_startbaselineC_gap0p1_2018",
+  "prices": "prices and stage weights of the run's own case (hourly_eval_r2_v02 switches); D5a/D6a/noATC/noVpen row/cost changes are NOT in the hourly LP of 09_PeakOOS_R1c (base hourly LP for those plans)"
+ },
+ "case_settings": {
+  "case": "flatVOLL",
+  "reserve_penalty": 1000.0,
+  "phi": 0.15,
+  "hours": "real",
+  "flat_voll": 30938.014096129406,
+  "voll_scale": null,
+  "data": "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\data_R2\\D1D3_solar_load"
+ },
+ "plan": "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\_runs\\R2_flatVOLL_realhours_startbaselineC_gap0p1\\gurobi_result.json",
+ "seconds": 538.2616573999985
+}

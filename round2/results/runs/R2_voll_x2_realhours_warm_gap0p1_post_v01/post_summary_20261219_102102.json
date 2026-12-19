@@ -1,0 +1,67 @@
+{
+ "reeval": {
+  "objective_USD": 22544885971.877563,
+  "investment_USD": 5288146800.0,
+  "operating_and_penalty_USD": 17256739171.877563,
+  "totals": {
+   "generation_TWh": 215.0359703797611,
+   "renewable_TWh": 29.9769564559095,
+   "renewable_share_pct": 13.940438152263148,
+   "CO2_Mt": 75.34245568859814,
+   "intensity_t_per_MWh": 0.3503714078883673,
+   "EENS_MWh": 0,
+   "LOLE_h": 0.0,
+   "expected_demand_MWh": 215035970.37976128
+  },
+  "avg_shedding_price_USD_per_MWh": null,
+  "shedding_cost_USD": 0.0,
+  "exact_minus_incumbent_USD": 0.000217437744140625,
+  "exact_le_incumbent": true,
+  "nodes_with_shed": 0,
+  "stage_node_pairs": 590,
+  "EENS_by_zone_MWh": {
+   "1": 0,
+   "2": 0,
+   "3": 0,
+   "9": 0
+  },
+  "EENS_by_stage_MWh": {
+   "spring_day": 0,
+   "spring_night": 0,
+   "summer_day": 0,
+   "summer_night": 0,
+   "fall_day": 0,
+   "fall_night": 0,
+   "winter_day": 0,
+   "winter_night": 0
+  }
+ },
+ "nodeval": {
+  "pairs": 590,
+  "pairs_with_shed_full_model": 0,
+  "pairs_with_shed_period_LP": 0,
+  "max_abs_diff_shed_MW": 0.0,
+  "EENS_full_model_MWh": 0.0,
+  "EENS_period_LP_MWh": 0.0,
+  "max_shed_full_MW": 0.0,
+  "max_shed_period_LP_MW": 0.0,
+  "rel_diff_EENS_pct": null,
+  "note": "hourly LP of 09_PeakOOS_R1c (base formulation of the hourly test: ATC/import caps at the tree values, reserve price betaR/h_t9); for case voll_scale the full model differs from it where the case changes those rows/costs"
+ },
+ "hourly": {
+  "exit_code": 0,
+  "folder": "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\_runs\\hourly_R2_voll_x2_realhours_warm_gap0p1_2018",
+  "prices": "prices and stage weights of the run's own case (hourly_eval_r2_v02 switches); D5a/D6a/noATC/noVpen row/cost changes are NOT in the hourly LP of 09_PeakOOS_R1c (base hourly LP for those plans)"
+ },
+ "case_settings": {
+  "case": "voll_scale",
+  "reserve_penalty": 1000.0,
+  "phi": 0.15,
+  "hours": "real",
+  "flat_voll": null,
+  "voll_scale": 2.0,
+  "data": "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\data_R2\\D1D3_solar_load"
+ },
+ "plan": "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\_runs\\R2_voll_x2_realhours_warm_gap0p1\\gurobi_result.json",
+ "seconds": 370.7250820000045
+}

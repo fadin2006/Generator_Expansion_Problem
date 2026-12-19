@@ -1,0 +1,45 @@
+﻿Symbol,Definition
+A. Sets and indices,
+"t∈T={t_1,...,t_9}",Stages; t_1 is the investment (root) stage
+"T_op={t_2,...,t_9}","Operational stages, one per seasonal-diurnal split"
+ω∈Ω; Λ_S=T_op×Ω,Scenarios of the reduced tree; operational stage-scenario pairs
+"a(t,ω)",Tree node visited by scenario ω at stage t
+i∈B; i_ref,Buses; reference bus
+d∈D; l∈L; z∈Z,Demand nodes; transmission lines; zones
+Λ_G; Λ_G_n; Λ_D,"Pairs (g,i), (n,i) and (d,i) mapping existing units, candidate units and demand nodes to buses"
+g∈G; G^c; G^w; G^s,Existing units: all; conventional; wind; solar PV
+n∈G_n; G_n^c; G_n^w; G_n^s,Candidate units: all; conventional; wind; solar PV
+G^PWL; G^LIN,"Existing and candidate conventional units with piecewise-linear cost (Conv. CT, Adv. CT, CCGT); with constant marginal cost (coal, nuclear)"
+D_z,Demand nodes in zone z
+L_zz'; Z_z,Tie-lines between zones z and z'; zones directly connected to z
+r∈R_g; r∈R^LS,Cost segments of unit g∈G^PWL; load-shedding severity tiers
+B. Parameters,
+h_t; π_ω,"Duration of stage t (h); probability of scenario ω, reassigned by Eq. 10, Σ_ωπ_ω=1"
+C^inv_n,Annualized investment cost of candidate unit n ($/yr)
+o_g; o^R_g,Operating cost of unit g∈G^LIN; reserve cost of conventional unit g ($/MWh)
+"p_g,r; c_g,r",Width (MW) and marginal cost ($/MWh) of cost segment r of unit g
+P_g^max,Nameplate capacity of conventional unit g (P^E or P^N in Table 10) (MW)
+"P^ω_t,g",Available output of wind or PV unit g at stage t under ω (MW)
+"P^D,ω_t,d; D^max_d",Demand at node d at stage t under ω; its maximum over all stages and scenarios (MW)
+λ_d,"Share of node d in system demand, Σ_dλ_d=1"
+"η^LS_r; u_d,r; β^LS_r",Upper breakpoint of load-shedding tier r (fraction of D^max_d); its width at node d (MW); its penalty ($/MWh)
+β^R; γ; δ,"Penalties for reserve shortfall ($/MW), RPS shortfall ($/MWh) and excess emissions ($/tCO_2)"
+RS; RPS; ET,Reserve requirement (fraction of generation); RPS target (fraction of generation); carbon-intensity target (tCO_2/MWh)
+E_g,Emission factor of unit g (tCO_2/MWh)
+X_l; f_l^max; S_base,Reactance of line l (p.u.); thermal limit of line l (MW); power base (MVA)
+S_li,"Bus-line incidence: +1 if line l leaves bus i, -1 if it enters i, 0 otherwise"
+"σ_l,zz'","Orientation of tie-line l: +1 if its positive flow runs from z to z', -1 otherwise"
+ATC_zz'; ρ^TRM; ETC_zz',Available transfer capability from z to z' (MW); transmission reliability margin (fraction); existing transfer commitments (MW)
+φ_z; D_z^peak,Import cap of zone z (fraction of its peak demand); zonal coincident peak demand (MW)
+U_z^max,"Upper bound on load shedding in zone z, U_z^max=Σ_d∈D_zD^max_d (MW)"
+EENS^max; LOLP_z^max; LOLE^max,Optional reliability limits (MWh/yr; probability; h/yr)
+C. Decision variables,
+"x_n∈{0,1}",1 if candidate unit n is built
+"P^ω_t,g; p^ω_t,g,r",Output of existing or candidate unit g; output in cost segment r (MW)
+"R^ω_t,g",Reserve held by conventional unit g (MW)
+"U^ω_t,d; u^ω_t,d,r",Load shed at node d; load shed in tier r (MW)
+"f^ω_t,l; θ^ω_t,i",Flow on line l (MW); voltage angle at bus i (rad)
+TP^ω_t; RP^ω_t; TE^ω_t,"Cumulative total generation (MWh), renewable generation (MWh) and emissions (tCO_2) up to stage t"
+V^ω_t; Y^ω_t_9; Z^ω_t_9,"Reserve shortfall at stage t (MW); annual RPS shortfall (MWh); annual excess emissions (tCO_2), both evaluated at the final stage"
+"y^ω_t,z∈{0,1}",1 if load is shed in zone z at stage t under ω
+"Flow^ω_t,zz'; Import^ω_t,z",Net transfer from z to z'; net imports into z (MW); auxiliary linear expressions

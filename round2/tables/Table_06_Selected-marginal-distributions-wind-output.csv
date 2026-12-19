@@ -1,0 +1,17 @@
+﻿Variable,Season,Period,Distribution,Parameters,AIC
+Wind,Spring,Day,Zero mass + empirical,"p_0=21.3%; positive hours: mean 68.7, quartiles 14.6 / 48.0 / 122.6",--
+,,Night,Zero mass + empirical,"p_0=17.6%; positive hours: mean 80.6, quartiles 14.6 / 63.9 / 159.4",--
+,Summer,Day,Zero mass + empirical,"p_0=13.9%; positive hours: mean 61.5, quartiles 13.8 / 45.1 / 101.0",--
+,,Night,Zero mass + empirical,"p_0=13.9%; positive hours: mean 72.3, quartiles 19.5 / 56.9 / 121.4",--
+,Fall,Day,Zero mass + empirical,"p_0=7.3%; positive hours: mean 73.5, quartiles 25.3 / 59.2 / 118.9",--
+,,Night,Zero mass + empirical,"p_0=9.0%; positive hours: mean 90.1, quartiles 28.2 / 85.0 / 154.5",--
+,Winter,Day,Zero mass + empirical,"p_0=27.1%; positive hours: mean 87.8, quartiles 18.7 / 79.7 / 167.7",--
+,,Night,Zero mass + empirical,"p_0=23.5%; positive hours: mean 92.1, quartiles 27.3 / 86.6 / 171.0",--
+Demand,Spring,Day,Johnson SU,"a=1.1027, b=1.0343, loc=26279.86, scale=1135.68",21182.90
+,,Night,Johnson SB,"a=0.2313, b=0.9976, loc=17024.54, scale=12241.15",19269.34
+,Summer,Day,Johnson SB,"a=-0.7465, b=0.8941, loc=12368.34, scale=21647.12",24348.23
+,,Night,Johnson SB,"a=-0.4743, b=1.3204, loc=11708.97, scale=22930.18",18405.98
+,Fall,Day,Johnson SU,"a=1.0123, b=2.3409, loc=27516.47, scale=5574.90",18518.15
+,,Night,Johnson SB,"a=0.5680, b=1.1645, loc=16166.77, scale=16435.04",22391.50
+,Winter,Day,Johnson SB,"a=-2.7675, b=1.5001, loc=1505.14, scale=30453.86",15462.66
+,,Night,Johnson SB,"a=0.0425, b=1.0003, loc=16738.26, scale=14488.67",24691.28

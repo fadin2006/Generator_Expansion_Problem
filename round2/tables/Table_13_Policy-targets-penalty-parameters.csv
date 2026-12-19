@@ -1,0 +1,13 @@
+﻿Parameter,Symbol,Value,Unit
+Renewable portfolio standard,RPS,0.20,share of generation
+Carbon-intensity target,ET,0.35,tCO_2/MWh
+Operating reserve requirement,RS,0.15,share of generation
+Reserve cost factor,κ^R,0.10,share of o_g
+"Load shedding, tier 1 (0 to 5%)",β^LS_1,"30,000",$/MWh
+"Load shedding, tier 2 (5 to 20%)",β^LS_2,"90,000",$/MWh
+"Load shedding, tier 3 (20 to 100%)",β^LS_3,"300,000",$/MWh
+Reserve-shortfall penalty,β^R,"1,000",$/MW
+RPS-shortfall penalty,γ,800,$/MWh
+Carbon-excess penalty,δ,300,$/tCO_2
+Transmission reliability margin,ρ^TRM,0.10,share of tie-line rating
+Import cap,φ_z,1.0,share of zonal peak

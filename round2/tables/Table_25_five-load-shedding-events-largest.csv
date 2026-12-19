@@ -1,0 +1,6 @@
+﻿Rank,Bus,Zone,Stage,Node,π_n,U (MW),Expected ENS (MWh),Expected penalty (M$)
+1,120,Z2,Summer night,N-N-N-H,0.043388,36.194,"1,499.714",44.991
+2,121,Z2,Summer night,N-N-N-H,0.043388,34.738,"1,439.386",43.182
+3,109,Z1,Summer day,N-N-H,0.061880,4.415,342.354,20.998
+4,122,Z2,Summer night,N-N-N-H,0.043388,14.876,616.380,18.491
+5,108,Z1,Summer day,N-N-H,0.061880,7.703,597.227,17.917

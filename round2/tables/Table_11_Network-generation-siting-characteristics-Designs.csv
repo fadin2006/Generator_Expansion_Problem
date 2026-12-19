@@ -1,0 +1,17 @@
+﻿Indicator,Design A,Design B,Design C
+Network,,,
+Buses,300,302,302
+Branches,411,419,431
+Internal lines,400,406,418
+Interzonal tie-lines,11,13,13
+Z1-Z2,3,3,3
+Z1-Z3,7,9,9
+Z1-Z9,1,1,1
+Generation siting,,,
+Zones with renewable generation,2/4,4/4,4/4
+Zones with conventional generation,2/4,4/4,4/4
+Renewable generator buses,2,26,26
+Conventional generator buses,4,19,25
+Buses with both types,2,11,11
+Generator buses (total),4,34,40
+Spatial characterization,HC,D,MD

@@ -1,0 +1,65 @@
+{
+ "tag": "R2_noVpen_realhours_warm_gap0p1_post_v01",
+ "no_reserve_penalty": true,
+ "objective_USD": 22340446907.487225,
+ "V_cost_USD": 0.0,
+ "expected_reserve_requirement_MWh": 32252789.61209874,
+ "expected_procured_MWh": 0.0,
+ "expected_shortfall_MWh": 32252789.61209874,
+ "shortfall_share_of_requirement_pct": 100.0,
+ "stage_node_pairs": 590,
+ "pairs_with_shortfall": 590,
+ "max_shortfall_MW": 4904.967694586948,
+ "by_stage": {
+  "spring_day": {
+   "procured_MWh": 0.0,
+   "shortfall_MWh": 4188312.293600172,
+   "max_shortfall_MW": 4076.0192999999936,
+   "pairs_with_shortfall": 3
+  },
+  "spring_night": {
+   "procured_MWh": 0.0,
+   "shortfall_MWh": 3544029.7236717707,
+   "max_shortfall_MW": 4061.8933500000076,
+   "pairs_with_shortfall": 9
+  },
+  "summer_day": {
+   "procured_MWh": 0.0,
+   "shortfall_MWh": 5055293.926072883,
+   "max_shortfall_MW": 4904.967694586948,
+   "pairs_with_shortfall": 21
+  },
+  "summer_night": {
+   "procured_MWh": 0.0,
+   "shortfall_MWh": 3565987.3455603537,
+   "max_shortfall_MW": 4629.58069269822,
+   "pairs_with_shortfall": 41
+  },
+  "fall_day": {
+   "procured_MWh": 0.0,
+   "shortfall_MWh": 3670679.2451009084,
+   "max_shortfall_MW": 4375.041299999989,
+   "pairs_with_shortfall": 61
+  },
+  "fall_night": {
+   "procured_MWh": 0.0,
+   "shortfall_MWh": 4072277.057997673,
+   "max_shortfall_MW": 4271.288850000015,
+   "pairs_with_shortfall": 85
+  },
+  "winter_day": {
+   "procured_MWh": 0.0,
+   "shortfall_MWh": 3440768.9479214866,
+   "max_shortfall_MW": 4559.790449999993,
+   "pairs_with_shortfall": 147
+  },
+  "winter_night": {
+   "procured_MWh": 0.0,
+   "shortfall_MWh": 4715441.072173501,
+   "max_shortfall_MW": 4344.617400000017,
+   "pairs_with_shortfall": 223
+  }
+ },
+ "reserve_procurement_cost_USD": 0.0,
+ "note": "expected = sum over stage-node pairs of pi x h_t x MW; reserve requirement = RS x TG (Eq. 5)"
+}

@@ -1,0 +1,104 @@
+{
+ "files": [
+  "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\code_R2\\results\\figures_R2\\Optimal_Gen_Builts_R2.pdf",
+  "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\code_R2\\results\\figures_R2\\Optimal_Gen_Builts_R2.png",
+  "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\code_R2\\results\\figures_R2\\Opt_Cap_Mix_Ext_R2.pdf",
+  "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\code_R2\\results\\figures_R2\\Opt_Cap_Mix_Ext_R2.png",
+  "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\code_R2\\results\\figures_R2\\Expected_CO2_R2.pdf",
+  "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\code_R2\\results\\figures_R2\\Expected_CO2_R2.png",
+  "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\code_R2\\results\\figures_R2\\F07_eens_heatmap_R2.pdf",
+  "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\code_R2\\results\\figures_R2\\F07_eens_heatmap_R2.png",
+  "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\code_R2\\results\\figures_R2\\F06_ls_severity_zone_R2.pdf",
+  "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\code_R2\\results\\figures_R2\\F06_ls_severity_zone_R2.png"
+ ],
+ "fig7_zone_totals": {
+  "1": 6045.0,
+  "2": 6673.0,
+  "3": 5847.0,
+  "9": 150.0
+ },
+ "fig8_box": [
+  [
+   "Built candidate units",
+   "67 / 87"
+  ],
+  [
+   "New capacity",
+   "18,715 MW"
+  ],
+  [
+   "Annualized investment",
+   "4,542.7 M$/yr"
+  ],
+  [
+   "Total objective",
+   "22,344.0 M$ (MIP gap 0.018%)"
+  ],
+  [
+   "Expected demand",
+   "215.0 TWh"
+  ],
+  [
+   "Expected unserved energy",
+   "17,373 MWh (0.008%)"
+  ],
+  [
+   "Renewable share",
+   "13.93% (target 20%)"
+  ],
+  [
+   "CO2 intensity",
+   "0.3503 t/MWh (75.3 Mt)"
+  ],
+  [
+   "Unserved on the 8,760 h of 2018",
+   "32,005 MWh (0.015%), 402 h"
+  ]
+ ],
+ "fig9_bars": [
+  [
+   "CCGT",
+   59.17827861010986
+  ],
+  [
+   "Coal",
+   12.287638980122182
+  ],
+  [
+   "Conventional CT",
+   2.234547345878673
+  ],
+  [
+   "Advanced CT",
+   1.6143516375900833
+  ],
+  [
+   "Nuclear",
+   0.0
+  ]
+ ],
+ "s4_total": 17372.96576919392,
+ "s5_tiers_MWh": {
+  "Z1": [
+   9114.117100312693,
+   813.2106365264053,
+   0.010263160903760338
+  ],
+  "Z2": [
+   17058.981173520715,
+   1204.4756975146981,
+   0.005128964610631392
+  ],
+  "Z3": [
+   3655.496013610944,
+   158.30574635499082,
+   0.0022400340671091534
+  ],
+  "Z9": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "s5_tier1_pct": 93.20094786188989
+}

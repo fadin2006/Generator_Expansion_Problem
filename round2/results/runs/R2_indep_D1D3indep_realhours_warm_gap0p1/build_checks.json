@@ -1,0 +1,44 @@
+{
+ "data_dir_of_build": "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\data_R2\\D1D3_independent",
+ "load_equals_file": true,
+ "stage_hours": {
+  "mode": "real",
+  "hours": {
+   "2": 1162.0,
+   "3": 1046.0,
+   "4": 1253.0,
+   "5": 955.0,
+   "6": 989.0,
+   "7": 1195.0,
+   "8": 845.0,
+   "9": 1315.0
+  },
+  "flat_voll": null
+ },
+ "zonal_peak_demand_MW": {
+  "1": 9114.902085258034,
+  "2": 13426.891244089253,
+  "3": 9986.3781932382,
+  "9": 184.9674774145107
+ },
+ "load_file_mean_by_stage_MW": {
+  "spring_day": 24031.3,
+  "spring_night": 22587.0,
+  "summer_day": 26888.9,
+  "summer_night": 24901.7,
+  "fall_day": 24760.6,
+  "fall_night": 22716.7,
+  "winter_day": 27147.1,
+  "winter_night": 23906.3
+ },
+ "beta_imp": {
+  "1": 1.0,
+  "2": 1.0,
+  "3": 1.0,
+  "9": 1.0
+ },
+ "case": {
+  "case": "base",
+  "note": "no matrix change; set in build(): real hours, tiered prices"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "tag": "R2_flatVOLL_realhours_deliv2_flatVOLL",
+ "plan": "../../_runs/R2_flatVOLL_realhours_warm_gap0p1/gurobi_result.json",
+ "prices": {
+  "mode": "real",
+  "hours": {
+   "2": 1162.0,
+   "3": 1046.0,
+   "4": 1253.0,
+   "5": 955.0,
+   "6": 989.0,
+   "7": 1195.0,
+   "8": 845.0,
+   "9": 1315.0
+  },
+  "flat_voll": 30938.014096129406
+ },
+ "objective_USD": 22246236723.067596,
+ "objective_check_rel": 0.0,
+ "expected_reeval": "../../_runs/R2_flatVOLL_realhours_warm_gap0p1_post_v01/reeval_summary.json",
+ "build_seconds": 73.54015449999133,
+ "lp_seconds": 38.81891580000229,
+ "events": 36,
+ "EENS_MWh": 15086.208111064961,
+ "EENS_in_network_limited_events_MWh": 15086.208111064961,
+ "share_network_limited_pct": 100.00000000000001,
+ "events_with_incident_line_at_limit": 30,
+ "events_with_line_within_2_hops_at_limit": 36,
+ "min_idle_firm_capacity_in_shedding_events_MW": 4648.286076859967,
+ "max_shed_in_one_event_MW": 100.51704492813212,
+ "stage_nodes": 590,
+ "stage_nodes_with_lines_at_limit": 525,
+ "stage_nodes_with_binding_network_constraint": 236,
+ "events_with_idle_firm_at_cheaper_buses": 36,
+ "events_with_binding_network_constraint": 36,
+ "binding_kinds_in_shedding_events": {
+  "thermal": 270,
+  "angle_difference": 0,
+  "bus_angle_bound": 0
+ },
+ "rule": {
+  "at_limit": "|f| >= 99.9 % of Fmax",
+  "network_limited": "idle firm capacity at buses with a lower nodal price than the shedding bus > shed MW, AND at least one network constraint (Eq. 18, 20 or 21) with a non-zero dual at that stage-node",
+  "idle_firm": "slack of Eq. 12 and Eq. 13 rows (P + R <= available capacity)",
+  "nodal_price": "dual of Eq. 4 / (pi_node * h_t)"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "data_dir_of_build": "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\data_R2\\D1D3_solar_load",
+ "load_equals_file": true,
+ "stage_hours": {
+  "mode": "real",
+  "hours": {
+   "2": 1162.0,
+   "3": 1046.0,
+   "4": 1253.0,
+   "5": 955.0,
+   "6": 989.0,
+   "7": 1195.0,
+   "8": 845.0,
+   "9": 1315.0
+  },
+  "flat_voll": null,
+  "voll_scale": 2.0,
+  "tier_prices_USD_per_MWh": {
+   "1": 60000.0,
+   "2": 180000.0,
+   "3": 600000.0
+  }
+ },
+ "zonal_peak_demand_MW": {
+  "1": 9131.357209679118,
+  "2": 13451.130798605927,
+  "3": 10004.406592682164,
+  "9": 185.3013990327837
+ },
+ "load_file_mean_by_stage_MW": {
+  "spring_day": 24029.3,
+  "spring_night": 22587.8,
+  "summer_day": 26903.8,
+  "summer_night": 24902.7,
+  "fall_day": 24743.4,
+  "fall_night": 22718.4,
+  "winter_day": 27146.1,
+  "winter_night": 23905.9
+ },
+ "beta_imp": {
+  "1": 1.0,
+  "2": 1.0,
+  "3": 1.0,
+  "9": 1.0
+ },
+ "case": {
+  "case": "voll_scale",
+  "note": "no matrix change; set in build(): tier prices scaled"
+ }
+}

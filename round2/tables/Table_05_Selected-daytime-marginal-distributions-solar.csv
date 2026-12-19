@@ -1,0 +1,6 @@
+﻿Plant,Season,Johnson SB parameters,AIC
+110 MW,Spring,"a=0.3505, b=0.5388, loc=-0.0709, scale=98.0755",10510.13
+,Summer,"a=0.1077, b=0.5162, loc=-0.1115, scale=88.9611",11182.02
+,Fall,"a=0.1344, b=0.5389, loc=-0.2578, scale=94.0669",8949.77
+,Winter,"a=0.7874, b=0.5757, loc=-0.0729, scale=97.0191",7224.00
+150 MW,All,110 MW distribution with loc and scale multiplied by 150/110 (both joint sets),

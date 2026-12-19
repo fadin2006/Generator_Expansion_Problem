@@ -1,0 +1,67 @@
+{
+ "reeval": {
+  "objective_USD": 22304386208.52055,
+  "investment_USD": 4542661500.0,
+  "operating_and_penalty_USD": 17761724708.52055,
+  "totals": {
+   "generation_TWh": 215.0171807789084,
+   "renewable_TWh": 29.979989635834986,
+   "renewable_share_pct": 13.943067027123723,
+   "CO2_Mt": 75.31001783244236,
+   "intensity_t_per_MWh": 0.35025116392852323,
+   "EENS_MWh": 16771.658449811333,
+   "LOLE_h": 199.31599999968586,
+   "expected_demand_MWh": 215033952.43735862
+  },
+  "avg_shedding_price_USD_per_MWh": 30783.148820325765,
+  "shedding_cost_USD": 516284458.0242164,
+  "exact_minus_incumbent_USD": -0.000621795654296875,
+  "exact_le_incumbent": true,
+  "nodes_with_shed": 14,
+  "stage_node_pairs": 563,
+  "EENS_by_zone_MWh": {
+   "1": 5831.087611604366,
+   "2": 8642.661301319102,
+   "3": 2297.9095368878634,
+   "9": 0
+  },
+  "EENS_by_stage_MWh": {
+   "spring_day": 0,
+   "spring_night": 0,
+   "summer_day": 7973.903376832514,
+   "summer_night": 8797.75507297882,
+   "fall_day": 0,
+   "fall_night": 0,
+   "winter_day": 0,
+   "winter_night": 0
+  }
+ },
+ "nodeval": {
+  "pairs": 563,
+  "pairs_with_shed_full_model": 14,
+  "pairs_with_shed_period_LP": 14,
+  "max_abs_diff_shed_MW": 2.525757429401736,
+  "EENS_full_model_MWh": 16771.658449811333,
+  "EENS_period_LP_MWh": 16472.837626398803,
+  "max_shed_full_MW": 104.7148867336478,
+  "max_shed_period_LP_MW": 104.59416305317004,
+  "rel_diff_EENS_pct": -1.7817011019318243,
+  "note": "hourly LP of 09_PeakOOS_R1c (base formulation of the hourly test: ATC/import caps at the tree values, reserve price betaR/h_t9); for case base the full model differs from it where the case changes those rows/costs"
+ },
+ "hourly": {
+  "exit_code": 0,
+  "folder": "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\_runs\\hourly_R2_indep_D1D3indep_realhours_warm_gap0p1_2018",
+  "prices": "prices and stage weights of the run's own case (hourly_eval_r2_v02 switches); D5a/D6a/noATC/noVpen row/cost changes are NOT in the hourly LP of 09_PeakOOS_R1c (base hourly LP for those plans)"
+ },
+ "case_settings": {
+  "case": "base",
+  "reserve_penalty": 1000.0,
+  "phi": 0.15,
+  "hours": "real",
+  "flat_voll": null,
+  "voll_scale": null,
+  "data": "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\data_R2\\D1D3_independent"
+ },
+ "plan": "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\_runs\\R2_indep_D1D3indep_realhours_warm_gap0p1\\gurobi_result.json",
+ "seconds": 453.04468029999407
+}

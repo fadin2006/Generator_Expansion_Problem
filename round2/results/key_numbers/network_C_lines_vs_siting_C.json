@@ -1,0 +1,160 @@
+{
+ "new_lines": [
+  {
+   "line": "3-61",
+   "conv_endpoint_C": [
+    3
+   ],
+   "new_conv_endpoint": [],
+   "conv_endpoint_B": [
+    3
+   ]
+  },
+  {
+   "line": "3-73",
+   "conv_endpoint_C": [
+    3
+   ],
+   "new_conv_endpoint": [],
+   "conv_endpoint_B": [
+    3
+   ]
+  },
+  {
+   "line": "4-15",
+   "conv_endpoint_C": [
+    4
+   ],
+   "new_conv_endpoint": [],
+   "conv_endpoint_B": [
+    4
+   ]
+  },
+  {
+   "line": "4-17",
+   "conv_endpoint_C": [
+    4
+   ],
+   "new_conv_endpoint": [],
+   "conv_endpoint_B": [
+    4
+   ]
+  },
+  {
+   "line": "125-130",
+   "conv_endpoint_C": [
+    125,
+    130
+   ],
+   "new_conv_endpoint": [
+    125
+   ],
+   "conv_endpoint_B": [
+    130
+   ]
+  },
+  {
+   "line": "130-178",
+   "conv_endpoint_C": [
+    130,
+    178
+   ],
+   "new_conv_endpoint": [
+    178
+   ],
+   "conv_endpoint_B": [
+    130
+   ]
+  },
+  {
+   "line": "137-157",
+   "conv_endpoint_C": [
+    137
+   ],
+   "new_conv_endpoint": [],
+   "conv_endpoint_B": [
+    137
+   ]
+  },
+  {
+   "line": "192-237",
+   "conv_endpoint_C": [
+    237
+   ],
+   "new_conv_endpoint": [],
+   "conv_endpoint_B": [
+    237
+   ]
+  },
+  {
+   "line": "225-237",
+   "conv_endpoint_C": [
+    237
+   ],
+   "new_conv_endpoint": [],
+   "conv_endpoint_B": [
+    237
+   ]
+  }
+ ],
+ "conv_buses_B": [
+  3,
+  4,
+  7,
+  12,
+  42,
+  130,
+  133,
+  137,
+  181,
+  188,
+  190,
+  194,
+  219,
+  224,
+  231,
+  237,
+  240,
+  1190,
+  9050
+ ],
+ "conv_buses_C": [
+  3,
+  4,
+  7,
+  12,
+  42,
+  119,
+  121,
+  125,
+  130,
+  133,
+  137,
+  167,
+  178,
+  181,
+  188,
+  190,
+  194,
+  211,
+  219,
+  224,
+  231,
+  234,
+  237,
+  240,
+  9050
+ ],
+ "new_conv_buses_C": [
+  119,
+  121,
+  125,
+  167,
+  178,
+  211,
+  234
+ ],
+ "dropped": [
+  1190
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "files": [
+  "ShedPrice_plan_4cases_R2.pdf",
+  "ShedPrice_plan_4cases_R2.png",
+  "Factorial_siting_network_R2.pdf",
+  "Factorial_siting_network_R2.png"
+ ],
+ "S6": {
+  "base": {
+   "by_tech": {
+    "coal": 780.0,
+    "conv_ct": 200.0,
+    "adv_ct": 711.0,
+    "ccgt": 8424.0,
+    "wind": 5000.0,
+    "solar": 3600.0
+   },
+   "by_zone": {
+    "1": 6045.0,
+    "2": 6673.0,
+    "3": 5847.0,
+    "9": 150.0
+   },
+   "MW": 18715.0,
+   "units": 67,
+   "added": [],
+   "dropped": []
+  },
+  "flat": {
+   "by_tech": {
+    "coal": 780.0,
+    "conv_ct": 200.0,
+    "adv_ct": 237.0,
+    "ccgt": 8424.0,
+    "wind": 5000.0,
+    "solar": 3600.0
+   },
+   "by_zone": {
+    "1": 5808.0,
+    "2": 6673.0,
+    "3": 5610.0,
+    "9": 150.0
+   },
+   "MW": 18241.0,
+   "units": 65,
+   "added": [
+    {
+     "name": "ccgt_9",
+     "tech": "ccgt",
+     "bus": 181,
+     "cap": 702.0,
+     "zone": 2,
+     "inv": 102.9834
+    }
+   ],
+   "dropped": [
+    {
+     "name": "adv_ct_1",
+     "tech": "adv_ct",
+     "bus": 194,
+     "cap": 237.0,
+     "zone": 3,
+     "inv": 24.1029
+    },
+    {
+     "name": "adv_ct_10",
+     "tech": "adv_ct",
+     "bus": 12,
+     "cap": 237.0,
+     "zone": 1,
+     "inv": 24.1029
+    },
+    {
+     "name": "ccgt_8",
+     "tech": "ccgt",
+     "bus": 188,
+     "cap": 702.0,
+     "zone": 2,
+     "inv": 102.9834
+    }
+   ]
+  },
+  "x0p5": {
+   "by_tech": {
+    "coal": 780.0,
+    "conv_ct": 0,
+    "adv_ct": 711.0,
+    "ccgt": 8424.0,
+    "wind": 5000.0,
+    "solar": 3600.0
+   },
+   "by_zone": {
+    "1": 5808.0,
+    "2": 6473.0,
+    "3": 6084.0,
+    "9": 150.0
+   },
+   "MW": 18515.0,
+   "units": 65,
+   "added": [
+    {
+     "name": "adv_ct_2",
+     "tech": "adv_ct",
+     "bus": 194,
+     "cap": 237.0,
+     "zone": 3,
+     "inv": 24.1029
+    }
+   ],
+   "dropped": [
+    {
+     "name": "adv_ct_10",
+     "tech": "adv_ct",
+     "bus": 12,
+     "cap": 237.0,
+     "zone": 1,
+     "inv": 24.1029
+    },
+    {
+     "name": "conv_ct_5",
+     "tech": "conv_ct",
+     "bus": 133,
+     "cap": 100.0,
+     "zone": 2,
+     "inv": 16.515
+    },
+    {
+     "name": "conv_ct_6",
+     "tech": "conv_ct",
+     "bus": 133,
+     "cap": 100.0,
+     "zone": 2,
+     "inv": 16.515
+    }
+   ]
+  },
+  "x2": {
+   "by_tech": {
+    "coal": 2340.0,
+    "conv_ct": 0,
+    "adv_ct": 0,
+    "ccgt": 8424.0,
+    "wind": 5000.0,
+    "solar": 3600.0
+   },
+   "by_zone": {
+    "1": 5808.0,
+    "2": 7016.0,
+    "3": 6390.0,
+    "9": 150.0
+   },
+   "MW": 19364.0,
+   "units": 64,
+   "added": [
+    {
+     "name": "ccgt_6",
+     "tech": "ccgt",
+     "bus": 137,
+     "cap": 702.0,
+     "zone": 2,
+     "inv": 102.9834
+    },
+    {
+     "name": "coal_2",
+     "tech": "coal",
+     "bus": 211,
+     "cap": 780.0,
+     "zone": 3,
+     "inv": 425.412
+    },
+    {
+     "name": "coal_3",
+     "tech": "coal",
+     "bus": 125,
+     "cap": 780.0,
+     "zone": 2,
+     "inv": 425.412
+    }
+   ],
+   "dropped": [
+    {
+     "name": "adv_ct_1",
+     "tech": "adv_ct",
+     "bus": 194,
+     "cap": 237.0,
+     "zone": 3,
+     "inv": 24.1029
+    },
+    {
+     "name": "adv_ct_10",
+     "tech": "adv_ct",
+     "bus": 12,
+     "cap": 237.0,
+     "zone": 1,
+     "inv": 24.1029
+    },
+    {
+     "name": "adv_ct_6",
+     "tech": "adv_ct",
+     "bus": 133,
+     "cap": 237.0,
+     "zone": 2,
+     "inv": 24.1029
+    },
+    {
+     "name": "ccgt_8",
+     "tech": "ccgt",
+     "bus": 188,
+     "cap": 702.0,
+     "zone": 2,
+     "inv": 102.9834
+    },
+    {
+     "name": "conv_ct_5",
+     "tech": "conv_ct",
+     "bus": 133,
+     "cap": 100.0,
+     "zone": 2,
+     "inv": 16.515
+    },
+    {
+     "name": "conv_ct_6",
+     "tech": "conv_ct",
+     "bus": 133,
+     "cap": 100.0,
+     "zone": 2,
+     "inv": 16.515
+    }
+   ]
+  }
+ },
+ "S7": {
+  "F1_AA": {
+   "pct": 48.45325860813762,
+   "MW": 8600.0,
+   "tag": "R2_baseline_A_realhours_cold_gap1em4"
+  },
+  "F1_AB": {
+   "pct": 47.92972655180778,
+   "MW": 12110.0,
+   "tag": "R2_fact_F1_sA_nB_realhours_cold_gap1em4"
+  },
+  "F1_AC": {
+   "pct": 42.523328550040446,
+   "MW": 12110.0,
+   "tag": "R2_fact_F1_sA_nC_realhours_cold_gap1em4"
+  },
+  "F1_BB": {
+   "pct": 11.465524138208481,
+   "MW": 18044.0,
+   "tag": "R2_baseline_B_realhours_warm_gap0p1"
+  },
+  "F1_BC": {
+   "pct": 0.18900494914271954,
+   "MW": 18709.0,
+   "tag": "R2_fact_F1_sB_nC_realhours_gap0p1"
+  },
+  "F1_CB": {
+   "pct": 4.699770153578798,
+   "MW": 21392.0,
+   "tag": "R2_fact_F1_sC_nB_realhours_gap0p1"
+  },
+  "F1_CC": {
+   "pct": 0.007014574893208962,
+   "MW": 18241.0,
+   "tag": "R2_baseline_C_realhours_warm_gap1em4"
+  },
+  "F2_AA": {
+   "pct": 48.44760961896156,
+   "MW": 18241.0,
+   "tag": "R2_fact_F2_Cplan_sA_nA_realhours"
+  },
+  "F2_AB": {
+   "pct": 47.92972655180778,
+   "MW": 18241.0,
+   "tag": "R2_fact_F2_Cplan_sA_nB_realhours"
+  },
+  "F2_AC": {
+   "pct": 42.52332999296874,
+   "MW": 18241.0,
+   "tag": "R2_fact_F2_Cplan_sA_nC_realhours"
+  },
+  "F2_BB": {
+   "pct": 11.475695174368703,
+   "MW": 18241.0,
+   "tag": "R2_fact_F2_Cplan_sB_nB_realhours"
+  },
+  "F2_BC": {
+   "pct": 0.19283197617901868,
+   "MW": 18241.0,
+   "tag": "R2_fact_F2_Cplan_sB_nC_realhours"
+  },
+  "F2_CB": {
+   "pct": 7.396048120187536,
+   "MW": 18241.0,
+   "tag": "R2_fact_F2_Cplan_sC_nB_realhours"
+  },
+  "F2_CC": {
+   "pct": 0.007014574893208962,
+   "MW": 18241.0,
+   "tag": "R2_fact_F2_Cplan_sC_nC_realhours"
+  }
+ }
+}

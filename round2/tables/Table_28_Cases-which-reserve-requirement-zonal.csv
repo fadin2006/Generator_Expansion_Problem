@@ -1,0 +1,4 @@
+﻿Case,Setting,Gap (%),Objective (M$),"Change (M$, %)",Units,Units changed against base,Z2 local firm (% of peak)
+Base plan,benchmark settings,0.018,"22,344.0",n/a,67,n/a,87.6
+Reserve priced,"1,000 $/MW-h, all stages",0.044,"22,422.8",+78.8 (+0.35),67,none,87.6
+Import cap,"φ_z=0.15, Z1 to Z3",0.049,"22,510.6",+166.6 (+0.75),68,"4 added, 3 dropped",99.6

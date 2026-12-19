@@ -1,0 +1,9 @@
+﻿Variant,Price basis,Units,New MW,Objective (M$),Gap (%),EENS in sample (MWh),"Unserved, 8,760 h (MWh)"
+Base case,tiered,67,"18,715","22,344.0",0.018,"17,373.0","32,004.6"
+Equal stage weights,tiered,67,"18,715","22,456.3",0.040,"17,736.8","32,004.6"
+Independent sampling,tiered,67,"18,715","22,304.4",0.021,"16,771.7","32,004.6"
+Flat value of lost load,"flat, 30,938 $/MWh",65,"18,241","22,246.2",0.017,"15,086.2","35,222.7"
+Shedding prices × 0.5,tiered × 0.5,65,"18,515","22,068.8",0.046,"20,093.7","43,804.1"
+Shedding prices × 2,tiered × 2,64,"19,364","22,544.9",0.022,0.0,454.7
+No ATC limits or import caps,tiered,67,"18,715","22,344.0",0.044,"17,373.0","32,004.6"
+No reserve-shortfall penalty,tiered,67,"18,715","22,340.4",0.044,"17,373.0","32,004.6"

@@ -1,0 +1,14 @@
+﻿Metric,Design A,Design B,Design C
+Expansion decisions,,,
+Candidate units built,49,69,65
+Renewable capacity built (MW),"8,600","8,600","8,600"
+Conventional capacity built (MW),0,"9,444","9,641"
+Total capacity built (MW),"8,600","18,044","18,241"
+Annualized investment cost (M$/yr),"2,776.11","4,103.09","4,494.46"
+Costs (M$),,,
+Objective value,"3,131,477.98","756,224.53","22,285.82"
+Generation operating cost,"2,942.03","5,853.11","6,858.79"
+Load-shedding penalty,"3,125,758.04","739,650.03",452.52
+Reserve-shortfall penalty,1.80,3.16,3.59
+RPS-shortfall penalty,0.00,"6,614.71","10,450.01"
+CO_2-excess penalty,0.00,0.43,26.47

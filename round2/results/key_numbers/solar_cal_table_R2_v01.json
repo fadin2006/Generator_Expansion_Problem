@@ -1,0 +1,69 @@
+{
+ "rows": [
+  {
+   "key": "S",
+   "label": "previous version",
+   "kappa": 1.306,
+   "yield_": 1776.6,
+   "peak": 106.8,
+   "basis": "scaled",
+   "CF_pct": 20.28082191780822,
+   "vs_PVGIS_pct": 20.561889250814325,
+   "share": 14.457942481769631,
+   "shortfall_TWh": 11.91645434357563,
+   "renewable_TWh": 31.087265139222744,
+   "generation_TWh": 215.01859741399184
+  },
+  {
+   "key": "a",
+   "label": "original parameters, no constant",
+   "kappa": 1.0,
+   "yield_": 1360.0,
+   "peak": 81.8,
+   "basis": "scaled",
+   "CF_pct": 15.525114155251142,
+   "vs_PVGIS_pct": -7.709011943539624,
+   "share": 13.577281272268594,
+   "shortfall_TWh": 13.810039724213858,
+   "renewable_TWh": 29.193679758584516,
+   "generation_TWh": 215.01859741399184
+  },
+  {
+   "key": "b",
+   "label": "PVGIS-yield calibration",
+   "kappa": 1.0832,
+   "yield_": 1473.6,
+   "peak": 88.6,
+   "basis": "re-solved",
+   "CF_pct": 16.82191780821918,
+   "vs_PVGIS_pct": 0.0,
+   "share": 13.818801538290124,
+   "shortfall_TWh": 13.290725784826082,
+   "renewable_TWh": 29.71299223897463,
+   "generation_TWh": 215.01859011900376
+  },
+  {
+   "key": "d",
+   "label": "corrected (this revision)",
+   "kappa": null,
+   "yield_": 1528.4,
+   "peak": 97.867,
+   "basis": "re-solved",
+   "CF_pct": 17.447488584474886,
+   "vs_PVGIS_pct": 3.7187839305103276,
+   "share": 13.933266264299258,
+   "shortfall_TWh": 13.044605787345196,
+   "renewable_TWh": 29.959113695453162,
+   "generation_TWh": 215.01859741399184
+  }
+ ],
+ "gate_scaled_minus_resolved_b_points": -0.0013783711599906212,
+ "solar_TWh_base": 6.947085683551293,
+ "d1s2": {
+  "gap_pct": 0.05293205086131697,
+  "objective_MUSD": 22564.550584071803,
+  "units": 67,
+  "EENS_MWh": 17380.260757358177,
+  "RPS_MUSD": 10632.580627860865
+ }
+}

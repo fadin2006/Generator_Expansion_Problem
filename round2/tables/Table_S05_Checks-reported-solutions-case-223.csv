@@ -1,0 +1,35 @@
+﻿No.,Group,Check,Tolerance,Result,Extended plan (Design C network),"Designs A, B and C"
+1,Solver,solver status,status returned,PASS,"Gurobi 12.0.3, optimal (within MIPGap)",A: optimal (within MIPGap); B: optimal (within MIPGap); C: optimal (within MIPGap)
+2,Solver,termination optimal or feasible,within MIPGap,PASS,MIPGap = 0.001,A: 0.0001; B: 0.001; C: 0.0001
+3,Solver,incumbent exists,n/a,PASS,67 of 87 units built,A: 49 units; B: 69 units; C: 65 units
+4,Solver,objective value finite,n/a,PASS,"22,344.0 M$","A: 3,131,478.0; B: 756,306.9; C: 22,285.8"
+5,Solver,best bound reported,n/a,PASS,"22,340.0 M$",reported in the run files
+6,Solver,relative MIP gap,≤ 0.1%,PASS,0.018%,A: 0.0000%; B: 0.0442%; C: 0.0000%
+7,Solver,runtime within limit,"≤ 28,800 s",PASS,"10,273.1 s","A: 57.8 s; B: 151.1 s; C: 1,083.1 s"
+8,Solver,node count reported,n/a,PASS,"192 nodes; 3,056 binaries, 590 stage-node pairs",reported in the run files
+9,Solver,solver version recorded,n/a,PASS,Gurobi 12.0.3,Gurobi 12.0.3 (all three)
+10,Data,scenario probabilities sum to one,10^-6,PASS,largest error 1.1×10^-14 over the 8 stages,same scenario set
+11,Data,scenario identifiers aligned row by row,0 rows,PASS,"0 of 223 rows differ (wind, both PV sizes and demand share the same 223 paths)",same scenario set
+12,Data,stage columns aligned,n/a,PASS,"eight stages, same order in every file",same scenario set
+13,Data,row counts aligned,n/a,PASS,K=223 in all files,same scenario set
+14,Integrality,binary integrality of x,10^-6,PASS,largest distance from 0 or 1: 0 (696 columns),A: 0; B: 0; C: 0
+15,Bounds,variable-bound violations,10^-4,PASS,largest 0 over 23 variable families,A: 0; B: 0; C: 0
+16,Objective,objective reconstruction (fixed-plan LP),rel. 10^-6,PASS,"22,344.033 M$, difference 4.9×10^-10 M$","A: 3,131,477.98 vs 3,131,477.98; B: 756,224.53 vs 756,306.88 (exact below the incumbent, within the 0.044% gap); C: 22,285.82 vs 22,285.82"
+17,Network,nodal-balance residual,10^-4,PASS,"2.0×10^-9 MW (178,180 rows, 302 buses)",A: 3.3×10^-10; B: 1.3×10^-10; C: 9.6×10^-10
+18,Network,DC-flow residual,10^-4,PASS,"2.0×10^-9 MW (254,290 rows, 431 lines)",A: 1.1×10^-6; B: 1.1×10^-9; C: 2.5×10^-8
+19,Network,thermal-limit violation,10^-4,PASS,0; 895 line-node rows at their rating,A: 0; B: 0; C: 0
+20,Network,angle-limit violation,10^-6,PASS,0; largest use 22.5% of the angle-difference limit,A: 0; B: 0; C: 0
+21,Zonal,ATC violation,10^-4,PASS,5.7×10^-13; largest use 20.2% of the ATC (Table S7a),no ATC in Designs A-C
+22,Zonal,import-limit violation,10^-4,PASS,2.2×10^-13; no zone at its import limit (Table S7b),no import limit in Designs A-C
+23,PWL,PWL generation decomposition residual,10^-4,PASS,5.7×10^-14 (existing and candidate units),no PWL segments in Designs A-C
+24,PWL,PWL shedding decomposition residual,10^-4,PASS,0,no PWL segments in Designs A-C
+25,Physical,U≤ P^D (no phantom shedding),10^-4,PASS,"0 (178,180 rows)",A: 0; B: 0; C: 0; all rows: A: 1.1×10^-6; B: 1.1×10^-7; C: 7.5×10^-8
+26,Investment,investment-stage consistency,10^-6,PASS,0 (609 rows: 87 units × 7 stages),A: 0; B: 0; C: 0
+27,Reporting,reported vs model build decisions,10^-6,PASS,67 of 87 built in the run file and in the article,A: 49; B: 69; C: 65 (Tables S6a-c)
+28,Reporting,reported vs objective costs,10^-6,PASS,cost terms re-add to the objective (largest rel. difference 1.4×10^-15),see row 16
+29,Reliability,model vs realized reliability indicators,n/a,done,"reliability rows 1.6×10^-11; EENS 17,373.0 MWh in the tree; 32,004.6 MWh (0.015%), 402 h, largest 671 MW on the 8,760 hours (Table S8)",see row 25 (all rows)
+30,Data,150 MW PV = 110 MW PV × 150/110 on every path,10^-3 MW (rounding of the stored data),PASS,largest difference 1.0×10^-3 MW (the scenario files store 3 decimals); joint set for both PV sizes,same scenario set
+31,Data,stage values equal the states of the path identifiers,exact,PASS,,same scenario set
+32,Data,ranges; night solar zero,exact,PASS,,same scenario set
+33,Data,annual wind mean and PV capacity factor,data,PASS,65.7 vs 65.1 MW; 16.9 vs 17.4% (Table S2),same scenario set
+34,Reliability,node operating problems vs full model,EENS,PASS,"17,066 vs 17,373 MWh; shed in 15 of 590 nodes in both",n/a

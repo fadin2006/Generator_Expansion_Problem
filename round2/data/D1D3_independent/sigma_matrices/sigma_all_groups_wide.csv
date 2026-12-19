@@ -1,0 +1,9 @@
+group,hours,rho_SW,rho_SD,rho_WD
+spring_day,1162,0.0,0.0,0.0
+spring_night,1046,,,0.0
+summer_day,1253,0.0,0.0,0.0
+summer_night,955,,,0.0
+fall_day,989,0.0,0.0,0.0
+fall_night,1195,,,0.0
+winter_day,845,0.0,0.0,0.0
+winter_night,1315,,,0.0

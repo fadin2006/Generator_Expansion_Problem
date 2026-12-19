@@ -1,0 +1,1361 @@
+{
+ "switches": {
+  "USE_HOURLY_MEAN": true,
+  "LIFT_ZERO_WIND": false,
+  "STOPPAGE_CORRECTION": false,
+  "WIND_MARGINAL": "mixed_empirical",
+  "SOLAR_MARGINAL": "parametric_aic",
+  "LOAD_MARGINAL": "parametric_aic",
+  "SIGMA_SCORES": "rank",
+  "N_TIE_ORDERINGS": 1,
+  "N_SAMPLES": 1000,
+  "STATE_METHOD": "zero_demand_strata",
+  "STATE_VALUE": "cluster_mean",
+  "PV_SCALING": "annual",
+  "JOINT_SET": true,
+  "PATH_PROB": "product",
+  "ALPHA": 0.03,
+  "K_MAX": 2000,
+  "DEMAND_PEAK_ADJUSTMENT": false,
+  "SEED": 20261124,
+  "LOAD_SCALE": 0.8,
+  "LOAD_SOURCE": "turkey_2018",
+  "LOAD_PEAK_MW": 44174.4,
+  "TIME_BASE": "TRT_UTC+3",
+  "CLIP_BOUND": "annual",
+  "LOAD_SERIES": "actual",
+  "PV_MODEL": "r2_noct_stc",
+  "NOCT_C": 45.0,
+  "T_REF_C": 25.0,
+  "ETA_SYS": 0.86,
+  "LOAD_SCALING": "energy",
+  "LOAD_MEAN_MW": null,
+  "REDUCTION_MARGINALS": "coverage_ipf",
+  "REDUCTION_ZERO_WEIGHT": 1.0,
+  "STATE_DEMAND_QUANTILE": 0.9,
+  "REDUCTION_HIGH_WEIGHT": 1.0,
+  "CASE": "R2_D1D3"
+ },
+ "normalisation_ranges": {
+  "solar": [
+   0.0,
+   47.387
+  ],
+  "wind": [
+   0.0,
+   101.624
+  ],
+  "demand": [
+   22087.995,
+   32713.139
+  ],
+  "zero_indicator_weight": [
+   0.0,
+   1.0
+  ],
+  "high_indicator_weight": [
+   0.0,
+   1.0
+  ]
+ },
+ "largest_distance": 4.746865919246098,
+ "product": {
+  "first_gain_pct": 11.143912240919576,
+  "threshold_pct": 0.33431736722758726,
+  "K_elbow": 213,
+  "cost_at_elbow": 0.26961401275270896,
+  "coverage_at_elbow_pct": 83.0584475032374,
+  "gain_at_elbow_pct": 0.3318628973466834,
+  "gain_before_elbow_pct": 0.34108920769692747,
+  "cost_K1": 1.5914362795513002,
+  "cost_Kmax": 0.01593495392011169,
+  "K_max": 2000,
+  "last50_gain_mean_pct": 0.11496045518023974,
+  "last50_gain_median_pct": 0.11491798948579596,
+  "last50_gain_max_pct": 0.11551764639178516,
+  "reduction_marginals": "coverage_ipf",
+  "reduction_zero_weight": 1.0,
+  "paths_holding_half_probability": 59,
+  "paths_with_prob_below_1e-6": 0,
+  "K_elbow_forward_selection": 213,
+  "states_added_for_coverage": [],
+  "ipf": {
+   "iterations": 36,
+   "max_marginal_error_before": 0.046745873360831136,
+   "max_marginal_error_after": 5.010436510133331e-13,
+   "KL_divergence_from_reassigned": 0.1251346321515735,
+   "prob_min": 0.0017490927504395955,
+   "prob_max": 0.036729341622854725
+  },
+  "stage_state_prob_target": [
+   [
+    0.196,
+    0.077,
+    0.727
+   ],
+   [
+    0.172,
+    0.084,
+    0.744
+   ],
+   [
+    0.133,
+    0.775,
+    0.092
+   ],
+   [
+    0.131,
+    0.088,
+    0.781
+   ],
+   [
+    0.086,
+    0.095,
+    0.819
+   ],
+   [
+    0.085,
+    0.823,
+    0.092
+   ],
+   [
+    0.286,
+    0.076,
+    0.638
+   ],
+   [
+    0.216,
+    0.71,
+    0.074
+   ]
+  ],
+  "stage_state_prob_nearest_reassignment": [
+   [
+    0.18714984852377065,
+    0.03998049580843658,
+    0.7728696556677928
+   ],
+   [
+    0.17136898020661556,
+    0.04873641980270852,
+    0.7798945999906759
+   ],
+   [
+    0.11279336627388777,
+    0.8146003079806823,
+    0.07260632574543006
+   ],
+   [
+    0.12769512107140354,
+    0.07678990372786576,
+    0.7955149752007306
+   ],
+   [
+    0.0764036547970578,
+    0.05785047184211112,
+    0.8657458733608311
+   ],
+   [
+    0.08380646782411325,
+    0.8517197139164367,
+    0.06447381825945006
+   ],
+   [
+    0.2859999999999979,
+    0.03923064698104427,
+    0.6747693530189578
+   ],
+   [
+    0.21599999999999794,
+    0.7351756380551311,
+    0.04882436194487098
+   ]
+  ],
+  "reduction_high_weight": 1.0,
+  "path_prob": "product",
+  "K_star": 213,
+  "K_strict_w10_r095": 677,
+  "prob_sum": 1.0,
+  "prob_min": 0.0017490927504395955,
+  "prob_max": 0.036729341622854725,
+  "tree": {
+   "nodes_per_stage": {
+    "spring_day": 3,
+    "spring_night": 9,
+    "summer_day": 21,
+    "summer_night": 39,
+    "fall_day": 57,
+    "fall_night": 81,
+    "winter_day": 140,
+    "winter_night": 213
+   },
+   "nodes_total_with_root": 564,
+   "distinct_paths": 213
+  },
+  "stage_statistics": {
+   "wind": {
+    "spring_day": {
+     "mean": 53.677641000019136,
+     "sd": 26.528124267980452,
+     "min": 0.0,
+     "max": 67.183
+    },
+    "spring_night": {
+     "mean": 65.55424800001603,
+     "sd": 29.88613248517959,
+     "min": 0.0,
+     "max": 79.431
+    },
+    "summer_day": {
+     "mean": 55.851242000009805,
+     "sd": 21.92385119336728,
+     "min": 0.0,
+     "max": 68.976
+    },
+    "summer_night": {
+     "mean": 62.724827000010784,
+     "sd": 24.522595328239383,
+     "min": 0.0,
+     "max": 73.215
+    },
+    "fall_day": {
+     "mean": 66.6533590000059,
+     "sd": 20.476498394886434,
+     "min": 0.0,
+     "max": 73.326
+    },
+    "fall_night": {
+     "mean": 84.2386040000031,
+     "sd": 25.678859110228018,
+     "min": 0.0,
+     "max": 93.46
+    },
+    "winter_day": {
+     "mean": 63.39865200000122,
+     "sd": 40.14141891526578,
+     "min": 0.0,
+     "max": 89.264
+    },
+    "winter_night": {
+     "mean": 71.901556,
+     "sd": 37.84668263194099,
+     "min": 0.0,
+     "max": 101.624
+    }
+   },
+   "solar_110": {
+    "spring_day": {
+     "mean": 37.42072900000228,
+     "sd": 2.186726448725195,
+     "min": 33.465,
+     "max": 38.742
+    },
+    "spring_night": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "min": 0.0,
+     "max": 0.0
+    },
+    "summer_day": {
+     "mean": 41.94877999999925,
+     "sd": 1.5985352143747218,
+     "min": 40.942,
+     "max": 46.932
+    },
+    "summer_night": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "min": 0.0,
+     "max": 0.0
+    },
+    "fall_day": {
+     "mean": 43.56319299999968,
+     "sd": 1.2439577339080852,
+     "min": 42.798,
+     "max": 47.387
+    },
+    "fall_night": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "min": 0.0,
+     "max": 0.0
+    },
+    "winter_day": {
+     "mean": 28.19708600000001,
+     "sd": 0.18093739968286965,
+     "min": 27.946,
+     "max": 28.333
+    },
+    "winter_night": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "min": 0.0,
+     "max": 0.0
+    }
+   },
+   "load": {
+    "spring_day": {
+     "mean": 24031.297172998962,
+     "sd": 954.2978270991031,
+     "min": 23602.962,
+     "max": 27155.807
+    },
+    "spring_night": {
+     "mean": 22587.010295998916,
+     "sd": 1366.2939337193486,
+     "min": 22091.111,
+     "max": 27063.808
+    },
+    "summer_day": {
+     "mean": 26888.854332998984,
+     "sd": 1854.174984827024,
+     "min": 26285.654,
+     "max": 32713.139
+    },
+    "summer_night": {
+     "mean": 24901.669559999027,
+     "sd": 1911.2246225288702,
+     "min": 24175.872,
+     "max": 30962.731
+    },
+    "fall_day": {
+     "mean": 24760.553856999537,
+     "sd": 1430.885282541642,
+     "min": 24244.779,
+     "max": 29148.576
+    },
+    "fall_night": {
+     "mean": 22716.71176399969,
+     "sd": 1839.819977454147,
+     "min": 22087.995,
+     "max": 28481.717
+    },
+    "winter_day": {
+     "mean": 27147.096875999923,
+     "sd": 932.9785984729828,
+     "min": 26826.51,
+     "max": 30388.998
+    },
+    "winter_night": {
+     "mean": 23906.30286,
+     "sd": 1453.4913495659819,
+     "min": 23347.889,
+     "max": 28958.563
+    }
+   },
+   "solar_150": {
+    "spring_day": {
+     "mean": 51.02919300000312,
+     "sd": 2.981993548574895,
+     "min": 45.635,
+     "max": 52.831
+    },
+    "spring_night": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "min": 0.0,
+     "max": 0.0
+    },
+    "summer_day": {
+     "mean": 57.20209799999898,
+     "sd": 2.18001848487315,
+     "min": 55.829,
+     "max": 63.998
+    },
+    "summer_night": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "min": 0.0,
+     "max": 0.0
+    },
+    "fall_day": {
+     "mean": 59.40422699999955,
+     "sd": 1.6961370986652744,
+     "min": 58.361,
+     "max": 64.618
+    },
+    "fall_night": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "min": 0.0,
+     "max": 0.0
+    },
+    "winter_day": {
+     "mean": 38.45085000000002,
+     "sd": 0.2464667431926639,
+     "min": 38.109,
+     "max": 38.636
+    },
+    "winter_night": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "min": 0.0,
+     "max": 0.0
+    }
+   }
+  },
+  "annual_mean_MW_model_stage_hours": {
+   "wind": 65.46098560137817,
+   "solar_110": 18.909565932876866,
+   "load": 24614.86251103362,
+   "solar_150": 25.785808121918016
+  },
+  "marginals_by_K": [
+   {
+    "K": 25,
+    "states_present_of_24": 24,
+    "states_with_probability_below_0.01": 0,
+    "wind_annual_mean_MW": 68.24630635163678,
+    "wind_annual_mean_of_all_paths_MW": 65.46098560137008,
+    "wind_largest_stage_deviation_from_all_paths_MW": 4.971027860474585,
+    "wind_annual_mean_of_data_stage_hours_MW": 64.99838167081566,
+    "wind_largest_stage_deviation_from_data_MW": 7.904725604159864,
+    "solar_annual_mean_MW": 18.899725958119,
+    "solar_annual_mean_of_all_paths_MW": 18.909565932876713,
+    "solar_largest_stage_deviation_from_all_paths_MW": 0.5301864505259317,
+    "solar_annual_mean_of_data_stage_hours_MW": 19.46019397689456,
+    "solar_largest_stage_deviation_from_data_MW": 2.4356077091948336,
+    "demand_annual_mean_MW": 24239.080682990818,
+    "demand_annual_mean_of_all_paths_MW": 24614.86251103423,
+    "demand_largest_stage_deviation_from_all_paths_MW": 476.8349942357381,
+    "demand_annual_mean_of_data_stage_hours_MW": 24599.250786972734,
+    "demand_largest_stage_deviation_from_data_MW": 531.2601908649704
+   },
+   {
+    "K": 50,
+    "states_present_of_24": 24,
+    "states_with_probability_below_0.01": 0,
+    "wind_annual_mean_MW": 67.08862545332346,
+    "wind_annual_mean_of_all_paths_MW": 65.46098560137008,
+    "wind_largest_stage_deviation_from_all_paths_MW": 3.469617332842205,
+    "wind_annual_mean_of_data_stage_hours_MW": 64.99838167081566,
+    "wind_largest_stage_deviation_from_data_MW": 6.079517322744223,
+    "solar_annual_mean_MW": 18.89918075142568,
+    "solar_annual_mean_of_all_paths_MW": 18.909565932876713,
+    "solar_largest_stage_deviation_from_all_paths_MW": 0.4036278979588772,
+    "solar_annual_mean_of_data_stage_hours_MW": 19.46019397689456,
+    "solar_largest_stage_deviation_from_data_MW": 2.562166261761888,
+    "demand_annual_mean_MW": 24313.51374326451,
+    "demand_annual_mean_of_all_paths_MW": 24614.86251103423,
+    "demand_largest_stage_deviation_from_all_paths_MW": 386.22190411128395,
+    "demand_annual_mean_of_data_stage_hours_MW": 24599.250786972734,
+    "demand_largest_stage_deviation_from_data_MW": 416.2040995032876
+   },
+   {
+    "K": 75,
+    "states_present_of_24": 24,
+    "states_with_probability_below_0.01": 0,
+    "wind_annual_mean_MW": 66.5446813661659,
+    "wind_annual_mean_of_all_paths_MW": 65.46098560137008,
+    "wind_largest_stage_deviation_from_all_paths_MW": 2.627372771399699,
+    "wind_annual_mean_of_data_stage_hours_MW": 64.99838167081566,
+    "wind_largest_stage_deviation_from_data_MW": 5.561070515084978,
+    "solar_annual_mean_MW": 18.89885661718696,
+    "solar_annual_mean_of_all_paths_MW": 18.909565932876713,
+    "solar_largest_stage_deviation_from_all_paths_MW": 0.32182583795254516,
+    "solar_annual_mean_of_data_stage_hours_MW": 19.46019397689456,
+    "solar_largest_stage_deviation_from_data_MW": 2.64396832176822,
+    "demand_annual_mean_MW": 24351.801076371758,
+    "demand_annual_mean_of_all_paths_MW": 24614.86251103423,
+    "demand_largest_stage_deviation_from_all_paths_MW": 333.13067509000757,
+    "demand_annual_mean_of_data_stage_hours_MW": 24599.250786972734,
+    "demand_largest_stage_deviation_from_data_MW": 343.7399569438239
+   },
+   {
+    "K": 100,
+    "states_present_of_24": 24,
+    "states_with_probability_below_0.01": 0,
+    "wind_annual_mean_MW": 66.29094411713075,
+    "wind_annual_mean_of_all_paths_MW": 65.46098560137008,
+    "wind_largest_stage_deviation_from_all_paths_MW": 1.971003202177613,
+    "wind_annual_mean_of_data_stage_hours_MW": 64.99838167081566,
+    "wind_largest_stage_deviation_from_data_MW": 4.904700945862892,
+    "solar_annual_mean_MW": 18.903648268726826,
+    "solar_annual_mean_of_all_paths_MW": 18.909565932876713,
+    "solar_largest_stage_deviation_from_all_paths_MW": 0.30708506015887593,
+    "solar_annual_mean_of_data_stage_hours_MW": 19.46019397689456,
+    "solar_largest_stage_deviation_from_data_MW": 2.6587090995618894,
+    "demand_annual_mean_MW": 24383.304674226645,
+    "demand_annual_mean_of_all_paths_MW": 24614.86251103423,
+    "demand_largest_stage_deviation_from_all_paths_MW": 290.85913927157526,
+    "demand_annual_mean_of_data_stage_hours_MW": 24599.250786972734,
+    "demand_largest_stage_deviation_from_data_MW": 315.50967388171193
+   },
+   {
+    "K": 156,
+    "states_present_of_24": 24,
+    "states_with_probability_below_0.01": 0,
+    "wind_annual_mean_MW": 66.05916470010953,
+    "wind_annual_mean_of_all_paths_MW": 65.46098560137008,
+    "wind_largest_stage_deviation_from_all_paths_MW": 1.6630808839500446,
+    "wind_annual_mean_of_data_stage_hours_MW": 64.99838167081566,
+    "wind_largest_stage_deviation_from_data_MW": 4.596778627635324,
+    "solar_annual_mean_MW": 18.906904620845463,
+    "solar_annual_mean_of_all_paths_MW": 18.909565932876713,
+    "solar_largest_stage_deviation_from_all_paths_MW": 0.2487647339206447,
+    "solar_annual_mean_of_data_stage_hours_MW": 19.46019397689456,
+    "solar_largest_stage_deviation_from_data_MW": 2.7170294258001206,
+    "demand_annual_mean_MW": 24438.722157124677,
+    "demand_annual_mean_of_all_paths_MW": 24614.86251103423,
+    "demand_largest_stage_deviation_from_all_paths_MW": 216.2671829038518,
+    "demand_annual_mean_of_data_stage_hours_MW": 24599.250786972734,
+    "demand_largest_stage_deviation_from_data_MW": 251.05263703061428
+   },
+   {
+    "K": 200,
+    "states_present_of_24": 24,
+    "states_with_probability_below_0.01": 0,
+    "wind_annual_mean_MW": 65.90314431156332,
+    "wind_annual_mean_of_all_paths_MW": 65.46098560137008,
+    "wind_largest_stage_deviation_from_all_paths_MW": 1.3201404911895622,
+    "wind_annual_mean_of_data_stage_hours_MW": 64.99838167081566,
+    "wind_largest_stage_deviation_from_data_MW": 4.253838234874841,
+    "solar_annual_mean_MW": 18.90256263849933,
+    "solar_annual_mean_of_all_paths_MW": 18.909565932876713,
+    "solar_largest_stage_deviation_from_all_paths_MW": 0.18983545239806432,
+    "solar_annual_mean_of_data_stage_hours_MW": 19.46019397689456,
+    "solar_largest_stage_deviation_from_data_MW": 2.775958707322701,
+    "demand_annual_mean_MW": 24463.631642236447,
+    "demand_annual_mean_of_all_paths_MW": 24614.86251103423,
+    "demand_largest_stage_deviation_from_all_paths_MW": 191.36778127670186,
+    "demand_annual_mean_of_data_stage_hours_MW": 24599.250786972734,
+    "demand_largest_stage_deviation_from_data_MW": 235.64784937219156
+   },
+   {
+    "K": 213,
+    "states_present_of_24": 24,
+    "states_with_probability_below_0.01": 0,
+    "wind_annual_mean_MW": 65.86917167425258,
+    "wind_annual_mean_of_all_paths_MW": 65.46098560137008,
+    "wind_largest_stage_deviation_from_all_paths_MW": 1.1918903978066595,
+    "wind_annual_mean_of_data_stage_hours_MW": 64.99838167081566,
+    "wind_largest_stage_deviation_from_data_MW": 4.125588141491939,
+    "solar_annual_mean_MW": 18.903730145020695,
+    "solar_annual_mean_of_all_paths_MW": 18.909565932876713,
+    "solar_largest_stage_deviation_from_all_paths_MW": 0.18467394146198046,
+    "solar_annual_mean_of_data_stage_hours_MW": 19.46019397689456,
+    "solar_largest_stage_deviation_from_data_MW": 2.781120218258785,
+    "demand_annual_mean_MW": 24470.358636415924,
+    "demand_annual_mean_of_all_paths_MW": 24614.86251103423,
+    "demand_largest_stage_deviation_from_all_paths_MW": 187.7434346988157,
+    "demand_annual_mean_of_data_stage_hours_MW": 24599.250786972734,
+    "demand_largest_stage_deviation_from_data_MW": 232.74121716120135
+   },
+   {
+    "K": 250,
+    "states_present_of_24": 24,
+    "states_with_probability_below_0.01": 0,
+    "wind_annual_mean_MW": 65.77389415014679,
+    "wind_annual_mean_of_all_paths_MW": 65.46098560137008,
+    "wind_largest_stage_deviation_from_all_paths_MW": 0.8965525048106713,
+    "wind_annual_mean_of_data_stage_hours_MW": 64.99838167081566,
+    "wind_largest_stage_deviation_from_data_MW": 3.8302502484959504,
+    "solar_annual_mean_MW": 18.904367814748255,
+    "solar_annual_mean_of_all_paths_MW": 18.909565932876713,
+    "solar_largest_stage_deviation_from_all_paths_MW": 0.16349868118555833,
+    "solar_annual_mean_of_data_stage_hours_MW": 19.46019397689456,
+    "solar_largest_stage_deviation_from_data_MW": 2.802295478535207,
+    "demand_annual_mean_MW": 24485.327772504574,
+    "demand_annual_mean_of_all_paths_MW": 24614.86251103423,
+    "demand_largest_stage_deviation_from_all_paths_MW": 169.78289123544891,
+    "demand_annual_mean_of_data_stage_hours_MW": 24599.250786972734,
+    "demand_largest_stage_deviation_from_data_MW": 227.42274323913807
+   },
+   {
+    "K": 300,
+    "states_present_of_24": 24,
+    "states_with_probability_below_0.01": 0,
+    "wind_annual_mean_MW": 65.72038588956467,
+    "wind_annual_mean_of_all_paths_MW": 65.46098560137008,
+    "wind_largest_stage_deviation_from_all_paths_MW": 0.7704807627232455,
+    "wind_annual_mean_of_data_stage_hours_MW": 64.99838167081566,
+    "wind_largest_stage_deviation_from_data_MW": 3.7041785064085246,
+    "solar_annual_mean_MW": 18.90626278747459,
+    "solar_annual_mean_of_all_paths_MW": 18.909565932876713,
+    "solar_largest_stage_deviation_from_all_paths_MW": 0.14335602354937294,
+    "solar_annual_mean_of_data_stage_hours_MW": 19.46019397689456,
+    "solar_largest_stage_deviation_from_data_MW": 2.8224381361713924,
+    "demand_annual_mean_MW": 24502.376293752546,
+    "demand_annual_mean_of_all_paths_MW": 24614.86251103423,
+    "demand_largest_stage_deviation_from_all_paths_MW": 146.1698201572508,
+    "demand_annual_mean_of_data_stage_hours_MW": 24599.250786972734,
+    "demand_largest_stage_deviation_from_data_MW": 219.23916010295216
+   },
+   {
+    "K": 400,
+    "states_present_of_24": 24,
+    "states_with_probability_below_0.01": 0,
+    "wind_annual_mean_MW": 65.64384515434041,
+    "wind_annual_mean_of_all_paths_MW": 65.46098560137008,
+    "wind_largest_stage_deviation_from_all_paths_MW": 0.6203645682108174,
+    "wind_annual_mean_of_data_stage_hours_MW": 64.99838167081566,
+    "wind_largest_stage_deviation_from_data_MW": 3.5540623118960966,
+    "solar_annual_mean_MW": 18.90764586713864,
+    "solar_annual_mean_of_all_paths_MW": 18.909565932876713,
+    "solar_largest_stage_deviation_from_all_paths_MW": 0.11449134223442314,
+    "solar_annual_mean_of_data_stage_hours_MW": 19.46019397689456,
+    "solar_largest_stage_deviation_from_data_MW": 2.851302817486342,
+    "demand_annual_mean_MW": 24527.91723065024,
+    "demand_annual_mean_of_all_paths_MW": 24614.86251103423,
+    "demand_largest_stage_deviation_from_all_paths_MW": 113.60323199510458,
+    "demand_annual_mean_of_data_stage_hours_MW": 24599.250786972734,
+    "demand_largest_stage_deviation_from_data_MW": 193.43076911821117
+   },
+   {
+    "K": 500,
+    "states_present_of_24": 24,
+    "states_with_probability_below_0.01": 0,
+    "wind_annual_mean_MW": 65.58154138501143,
+    "wind_annual_mean_of_all_paths_MW": 65.46098560137008,
+    "wind_largest_stage_deviation_from_all_paths_MW": 0.3711242977644602,
+    "wind_annual_mean_of_data_stage_hours_MW": 64.99838167081566,
+    "wind_largest_stage_deviation_from_data_MW": 3.3048220414497393,
+    "solar_annual_mean_MW": 18.908708451041093,
+    "solar_annual_mean_of_all_paths_MW": 18.909565932876713,
+    "solar_largest_stage_deviation_from_all_paths_MW": 0.09736923786989848,
+    "solar_annual_mean_of_data_stage_hours_MW": 19.46019397689456,
+    "solar_largest_stage_deviation_from_data_MW": 2.868424921850867,
+    "demand_annual_mean_MW": 24544.022395392858,
+    "demand_annual_mean_of_all_paths_MW": 24614.86251103423,
+    "demand_largest_stage_deviation_from_all_paths_MW": 97.23636916449323,
+    "demand_annual_mean_of_data_stage_hours_MW": 24599.250786972734,
+    "demand_largest_stage_deviation_from_data_MW": 181.58830082032728
+   },
+   {
+    "K": 750,
+    "states_present_of_24": 24,
+    "states_with_probability_below_0.01": 0,
+    "wind_annual_mean_MW": 65.5306338860423,
+    "wind_annual_mean_of_all_paths_MW": 65.46098560137008,
+    "wind_largest_stage_deviation_from_all_paths_MW": 0.245924837521855,
+    "wind_annual_mean_of_data_stage_hours_MW": 64.99838167081566,
+    "wind_largest_stage_deviation_from_data_MW": 3.179622581207134,
+    "solar_annual_mean_MW": 18.910150843113307,
+    "solar_annual_mean_of_all_paths_MW": 18.909565932876713,
+    "solar_largest_stage_deviation_from_all_paths_MW": 0.06770414134441438,
+    "solar_annual_mean_of_data_stage_hours_MW": 19.46019397689456,
+    "solar_largest_stage_deviation_from_data_MW": 2.898090018376351,
+    "demand_annual_mean_MW": 24570.568746479414,
+    "demand_annual_mean_of_all_paths_MW": 24614.86251103423,
+    "demand_largest_stage_deviation_from_all_paths_MW": 60.867016228865396,
+    "demand_annual_mean_of_data_stage_hours_MW": 24599.250786972734,
+    "demand_largest_stage_deviation_from_data_MW": 179.66883353143203
+   },
+   {
+    "K": 1000,
+    "states_present_of_24": 24,
+    "states_with_probability_below_0.01": 0,
+    "wind_annual_mean_MW": 65.4990446430384,
+    "wind_annual_mean_of_all_paths_MW": 65.46098560137008,
+    "wind_largest_stage_deviation_from_all_paths_MW": 0.1249236085312404,
+    "wind_annual_mean_of_data_stage_hours_MW": 64.99838167081566,
+    "wind_largest_stage_deviation_from_data_MW": 3.0586213522165195,
+    "solar_annual_mean_MW": 18.909931828968595,
+    "solar_annual_mean_of_all_paths_MW": 18.909565932876713,
+    "solar_largest_stage_deviation_from_all_paths_MW": 0.04220567756327398,
+    "solar_annual_mean_of_data_stage_hours_MW": 19.46019397689456,
+    "solar_largest_stage_deviation_from_data_MW": 2.9235884821574913,
+    "demand_annual_mean_MW": 24585.264055652748,
+    "demand_annual_mean_of_all_paths_MW": 24614.86251103423,
+    "demand_largest_stage_deviation_from_all_paths_MW": 43.661329281836515,
+    "demand_annual_mean_of_data_stage_hours_MW": 24599.250786972734,
+    "demand_largest_stage_deviation_from_data_MW": 192.56965736193888
+   },
+   {
+    "K": 1500,
+    "states_present_of_24": 24,
+    "states_with_probability_below_0.01": 0,
+    "wind_annual_mean_MW": 65.47828582931325,
+    "wind_annual_mean_of_all_paths_MW": 65.46098560137008,
+    "wind_largest_stage_deviation_from_all_paths_MW": 0.05741798669789944,
+    "wind_annual_mean_of_data_stage_hours_MW": 64.99838167081566,
+    "wind_largest_stage_deviation_from_data_MW": 2.9911157303831786,
+    "solar_annual_mean_MW": 18.910353592002863,
+    "solar_annual_mean_of_all_paths_MW": 18.909565932876713,
+    "solar_largest_stage_deviation_from_all_paths_MW": 0.024084101844245254,
+    "solar_annual_mean_of_data_stage_hours_MW": 19.46019397689456,
+    "solar_largest_stage_deviation_from_data_MW": 2.94171005787652,
+    "demand_annual_mean_MW": 24599.918793715944,
+    "demand_annual_mean_of_all_paths_MW": 24614.86251103423,
+    "demand_largest_stage_deviation_from_all_paths_MW": 23.868071773220436,
+    "demand_annual_mean_of_data_stage_hours_MW": 24599.250786972734,
+    "demand_largest_stage_deviation_from_data_MW": 201.34734443484194
+   },
+   {
+    "K": 2000,
+    "states_present_of_24": 24,
+    "states_with_probability_below_0.01": 0,
+    "wind_annual_mean_MW": 65.46888767726027,
+    "wind_annual_mean_of_all_paths_MW": 65.46098560137008,
+    "wind_largest_stage_deviation_from_all_paths_MW": 0.021546903925482752,
+    "wind_annual_mean_of_data_stage_hours_MW": 64.99838167081566,
+    "wind_largest_stage_deviation_from_data_MW": 2.955244647610762,
+    "solar_annual_mean_MW": 18.910273266140454,
+    "solar_annual_mean_of_all_paths_MW": 18.909565932876713,
+    "solar_largest_stage_deviation_from_all_paths_MW": 0.014094536659641221,
+    "solar_annual_mean_of_data_stage_hours_MW": 19.46019397689456,
+    "solar_largest_stage_deviation_from_data_MW": 2.951699623061124,
+    "demand_annual_mean_MW": 24606.721066408918,
+    "demand_annual_mean_of_all_paths_MW": 24614.86251103423,
+    "demand_largest_stage_deviation_from_all_paths_MW": 14.992059378178965,
+    "demand_annual_mean_of_data_stage_hours_MW": 24599.250786972734,
+    "demand_largest_stage_deviation_from_data_MW": 204.93548585844837
+   }
+  ]
+ },
+ "equal": {
+  "first_gain_pct": 4.148835103968501,
+  "threshold_pct": 0.12446505311905504,
+  "K_elbow": 136,
+  "cost_at_elbow": 1.5541061970228616,
+  "coverage_at_elbow_pct": 43.39380267349837,
+  "gain_at_elbow_pct": 0.12417034767187934,
+  "gain_before_elbow_pct": 0.1265201827709663,
+  "cost_K1": 2.7454700552641915,
+  "cost_Kmax": 0.7530740226893133,
+  "K_max": 2000,
+  "last50_gain_mean_pct": 0.02433292327575166,
+  "last50_gain_median_pct": 0.02433684510702331,
+  "last50_gain_max_pct": 0.02439019435748774,
+  "reduction_marginals": "coverage_ipf",
+  "reduction_zero_weight": 1.0,
+  "paths_holding_half_probability": 2,
+  "paths_with_prob_below_1e-6": 0,
+  "K_elbow_forward_selection": 136,
+  "states_added_for_coverage": [],
+  "ipf": {
+   "iterations": 58,
+   "max_marginal_error_before": 0.45445861911294005,
+   "max_marginal_error_after": 7.368550214437164e-13,
+   "KL_divergence_from_reassigned": 2.2255637481150834,
+   "prob_min": 8.782271618216642e-06,
+   "prob_max": 0.49882882176533183
+  },
+  "stage_state_prob_target": [
+   [
+    0.196,
+    0.077,
+    0.727
+   ],
+   [
+    0.172,
+    0.084,
+    0.744
+   ],
+   [
+    0.133,
+    0.775,
+    0.092
+   ],
+   [
+    0.131,
+    0.088,
+    0.781
+   ],
+   [
+    0.086,
+    0.095,
+    0.819
+   ],
+   [
+    0.085,
+    0.823,
+    0.092
+   ],
+   [
+    0.286,
+    0.076,
+    0.638
+   ],
+   [
+    0.216,
+    0.71,
+    0.074
+   ]
+  ],
+  "stage_state_prob_nearest_reassignment": [
+   [
+    0.30437433318091756,
+    0.30285017527815883,
+    0.3927754915409236
+   ],
+   [
+    0.31793933851547024,
+    0.3206828227404359,
+    0.3613778387440939
+   ],
+   [
+    0.3115378753238836,
+    0.37052278616064627,
+    0.31793933851547024
+   ],
+   [
+    0.32434080170705687,
+    0.32235939643347056,
+    0.3532998018594727
+   ],
+   [
+    0.32053040695016005,
+    0.3113854595336077,
+    0.36808413351623226
+   ],
+   [
+    0.31915866483767724,
+    0.3685413808870599,
+    0.31229995427526297
+   ],
+   [
+    0.31778692272519427,
+    0.30909922267946965,
+    0.3731138545953361
+   ],
+   [
+    0.32296905959457395,
+    0.3542142966011279,
+    0.32281664380429814
+   ]
+  ],
+  "reduction_high_weight": 1.0,
+  "path_prob": "equal",
+  "K_star": 136,
+  "K_strict_w10_r095": 1493,
+  "prob_sum": 1.0,
+  "prob_min": 8.782271618216642e-06,
+  "prob_max": 0.49882882176533183,
+  "tree": {
+   "nodes_per_stage": {
+    "spring_day": 3,
+    "spring_night": 9,
+    "summer_day": 27,
+    "summer_night": 78,
+    "fall_day": 122,
+    "fall_night": 135,
+    "winter_day": 136,
+    "winter_night": 136
+   },
+   "nodes_total_with_root": 647,
+   "distinct_paths": 136
+  },
+  "stage_statistics": {
+   "wind": {
+    "spring_day": {
+     "mean": 53.67764100001701,
+     "sd": 26.528124267981703,
+     "min": 0.0,
+     "max": 67.183
+    },
+    "spring_night": {
+     "mean": 65.55424800004505,
+     "sd": 29.886132485154423,
+     "min": 0.0,
+     "max": 79.431
+    },
+    "summer_day": {
+     "mean": 55.85124199997604,
+     "sd": 21.92385119340613,
+     "min": 0.0,
+     "max": 68.976
+    },
+    "summer_night": {
+     "mean": 62.72482699999126,
+     "sd": 24.52259532825708,
+     "min": 0.0,
+     "max": 73.215
+    },
+    "fall_day": {
+     "mean": 66.65335899998604,
+     "sd": 20.476498394912763,
+     "min": 0.0,
+     "max": 73.326
+    },
+    "fall_night": {
+     "mean": 84.23860400000335,
+     "sd": 25.678859110228778,
+     "min": 0.0,
+     "max": 93.46
+    },
+    "winter_day": {
+     "mean": 63.39865200002508,
+     "sd": 40.1414189152549,
+     "min": 0.0,
+     "max": 89.264
+    },
+    "winter_night": {
+     "mean": 71.90155600000001,
+     "sd": 37.84668263194099,
+     "min": 0.0,
+     "max": 101.624
+    }
+   },
+   "solar_110": {
+    "spring_day": {
+     "mean": 37.42072900000186,
+     "sd": 2.1867264487253504,
+     "min": 33.465,
+     "max": 38.742
+    },
+    "spring_night": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "min": 0.0,
+     "max": 0.0
+    },
+    "summer_day": {
+     "mean": 41.94878000000029,
+     "sd": 1.5985352143767921,
+     "min": 40.942,
+     "max": 46.932
+    },
+    "summer_night": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "min": 0.0,
+     "max": 0.0
+    },
+    "fall_day": {
+     "mean": 43.56319300000138,
+     "sd": 1.2439577339106134,
+     "min": 42.798,
+     "max": 47.387
+    },
+    "fall_night": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "min": 0.0,
+     "max": 0.0
+    },
+    "winter_day": {
+     "mean": 28.19708600000014,
+     "sd": 0.18093739968283387,
+     "min": 27.946,
+     "max": 28.333
+    },
+    "winter_night": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "min": 0.0,
+     "max": 0.0
+    }
+   },
+   "load": {
+    "spring_day": {
+     "mean": 24031.297172999257,
+     "sd": 954.2978270994752,
+     "min": 23602.962,
+     "max": 27155.807
+    },
+    "spring_night": {
+     "mean": 22587.010295998876,
+     "sd": 1366.2939337195571,
+     "min": 22091.111,
+     "max": 27063.808
+    },
+    "summer_day": {
+     "mean": 26888.854333000647,
+     "sd": 1854.1749848292698,
+     "min": 26285.654,
+     "max": 32713.139
+    },
+    "summer_night": {
+     "mean": 24901.669560000868,
+     "sd": 1911.224622531092,
+     "min": 24175.872,
+     "max": 30962.731
+    },
+    "fall_day": {
+     "mean": 24760.553857001774,
+     "sd": 1430.885282544448,
+     "min": 24244.779,
+     "max": 29148.576
+    },
+    "fall_night": {
+     "mean": 22716.711764002226,
+     "sd": 1839.8199774576708,
+     "min": 22087.995,
+     "max": 28481.717
+    },
+    "winter_day": {
+     "mean": 27147.096875999676,
+     "sd": 932.9785984726673,
+     "min": 26826.51,
+     "max": 30388.998
+    },
+    "winter_night": {
+     "mean": 23906.302860000003,
+     "sd": 1453.4913495659823,
+     "min": 23347.889,
+     "max": 28958.563
+    }
+   },
+   "solar_150": {
+    "spring_day": {
+     "mean": 51.02919300000255,
+     "sd": 2.9819935485751072,
+     "min": 45.635,
+     "max": 52.831
+    },
+    "spring_night": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "min": 0.0,
+     "max": 0.0
+    },
+    "summer_day": {
+     "mean": 57.20209800000039,
+     "sd": 2.1800184848759736,
+     "min": 55.829,
+     "max": 63.998
+    },
+    "summer_night": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "min": 0.0,
+     "max": 0.0
+    },
+    "fall_day": {
+     "mean": 59.404227000001875,
+     "sd": 1.6961370986687214,
+     "min": 58.361,
+     "max": 64.618
+    },
+    "fall_night": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "min": 0.0,
+     "max": 0.0
+    },
+    "winter_day": {
+     "mean": 38.45085000000019,
+     "sd": 0.24646674319261522,
+     "min": 38.109,
+     "max": 38.636
+    },
+    "winter_night": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "min": 0.0,
+     "max": 0.0
+    }
+   }
+  },
+  "annual_mean_MW_model_stage_hours": {
+   "wind": 65.46098560137533,
+   "solar_110": 18.90956593287717,
+   "load": 24614.862511034662,
+   "solar_150": 25.785808121918436
+  },
+  "marginals_by_K": [
+   {
+    "K": 25,
+    "states_present_of_24": 24,
+    "states_with_probability_below_0.01": 0,
+    "wind_annual_mean_MW": 56.477412494754184,
+    "wind_annual_mean_of_all_paths_MW": 52.024007762557126,
+    "wind_largest_stage_deviation_from_all_paths_MW": 7.180258192348596,
+    "wind_annual_mean_of_data_stage_hours_MW": 64.99838167081566,
+    "wind_largest_stage_deviation_from_data_MW": 17.651444733751603,
+    "solar_annual_mean_MW": 18.994535568625736,
+    "solar_annual_mean_of_all_paths_MW": 18.946496347031953,
+    "solar_largest_stage_deviation_from_all_paths_MW": 0.9924334705075424,
+    "solar_annual_mean_of_data_stage_hours_MW": 19.46019397689456,
+    "solar_largest_stage_deviation_from_data_MW": 3.6534230225465834,
+    "demand_annual_mean_MW": 25618.262224040354,
+    "demand_annual_mean_of_all_paths_MW": 26015.114602739755,
+    "demand_largest_stage_deviation_from_all_paths_MW": 527.8616485292187,
+    "demand_annual_mean_of_data_stage_hours_MW": 24599.250786972734,
+    "demand_largest_stage_deviation_from_data_MW": 1434.9284744109027
+   },
+   {
+    "K": 50,
+    "states_present_of_24": 24,
+    "states_with_probability_below_0.01": 0,
+    "wind_annual_mean_MW": 54.87525533925041,
+    "wind_annual_mean_of_all_paths_MW": 52.024007762557126,
+    "wind_largest_stage_deviation_from_all_paths_MW": 4.936270080780659,
+    "wind_annual_mean_of_data_stage_hours_MW": 64.99838167081566,
+    "wind_largest_stage_deviation_from_data_MW": 18.135449611056913,
+    "solar_annual_mean_MW": 18.97405210302472,
+    "solar_annual_mean_of_all_paths_MW": 18.946496347031953,
+    "solar_largest_stage_deviation_from_all_paths_MW": 0.5795811614083135,
+    "solar_annual_mean_of_data_stage_hours_MW": 19.46019397689456,
+    "solar_largest_stage_deviation_from_data_MW": 4.066275331645812,
+    "demand_annual_mean_MW": 25783.541568358065,
+    "demand_annual_mean_of_all_paths_MW": 26015.114602739755,
+    "demand_largest_stage_deviation_from_all_paths_MW": 312.69751684197763,
+    "demand_annual_mean_of_data_stage_hours_MW": 24599.250786972734,
+    "demand_largest_stage_deviation_from_data_MW": 1578.918207378436
+   },
+   {
+    "K": 75,
+    "states_present_of_24": 24,
+    "states_with_probability_below_0.01": 0,
+    "wind_annual_mean_MW": 54.12726657918418,
+    "wind_annual_mean_of_all_paths_MW": 52.024007762557126,
+    "wind_largest_stage_deviation_from_all_paths_MW": 2.9316409083984,
+    "wind_annual_mean_of_data_stage_hours_MW": 64.99838167081566,
+    "wind_largest_stage_deviation_from_data_MW": 18.450963709517502,
+    "solar_annual_mean_MW": 18.951054445634544,
+    "solar_annual_mean_of_all_paths_MW": 18.946496347031953,
+    "solar_largest_stage_deviation_from_all_paths_MW": 0.3249606767261142,
+    "solar_annual_mean_of_data_stage_hours_MW": 19.46019397689456,
+    "solar_largest_stage_deviation_from_data_MW": 4.320895816328012,
+    "demand_annual_mean_MW": 25843.69079229486,
+    "demand_annual_mean_of_all_paths_MW": 26015.114602739755,
+    "demand_largest_stage_deviation_from_all_paths_MW": 225.23567139160878,
+    "demand_annual_mean_of_data_stage_hours_MW": 24599.250786972734,
+    "demand_largest_stage_deviation_from_data_MW": 1601.5731300517327
+   },
+   {
+    "K": 100,
+    "states_present_of_24": 24,
+    "states_with_probability_below_0.01": 0,
+    "wind_annual_mean_MW": 53.43197240292888,
+    "wind_annual_mean_of_all_paths_MW": 52.024007762557126,
+    "wind_largest_stage_deviation_from_all_paths_MW": 3.0196724584665517,
+    "wind_annual_mean_of_data_stage_hours_MW": 64.99838167081566,
+    "wind_largest_stage_deviation_from_data_MW": 19.22123165647684,
+    "solar_annual_mean_MW": 18.959865826709507,
+    "solar_annual_mean_of_all_paths_MW": 18.946496347031953,
+    "solar_largest_stage_deviation_from_all_paths_MW": 0.3707207742722005,
+    "solar_annual_mean_of_data_stage_hours_MW": 19.46019397689456,
+    "solar_largest_stage_deviation_from_data_MW": 4.275135718781925,
+    "demand_annual_mean_MW": 25899.887019558493,
+    "demand_annual_mean_of_all_paths_MW": 26015.114602739755,
+    "demand_largest_stage_deviation_from_all_paths_MW": 188.69134445978125,
+    "demand_annual_mean_of_data_stage_hours_MW": 24599.250786972734,
+    "demand_largest_stage_deviation_from_data_MW": 1676.950318285224
+   },
+   {
+    "K": 136,
+    "states_present_of_24": 24,
+    "states_with_probability_below_0.01": 0,
+    "wind_annual_mean_MW": 53.27877238580822,
+    "wind_annual_mean_of_all_paths_MW": 52.024007762557126,
+    "wind_largest_stage_deviation_from_all_paths_MW": 2.079160188995438,
+    "wind_annual_mean_of_data_stage_hours_MW": 64.99838167081566,
+    "wind_largest_stage_deviation_from_data_MW": 19.54945269522792,
+    "solar_annual_mean_MW": 18.962128178130214,
+    "solar_annual_mean_of_all_paths_MW": 18.946496347031953,
+    "solar_largest_stage_deviation_from_all_paths_MW": 0.26642737387593485,
+    "solar_annual_mean_of_data_stage_hours_MW": 19.46019397689456,
+    "solar_largest_stage_deviation_from_data_MW": 4.379429119178191,
+    "demand_annual_mean_MW": 25915.511660797616,
+    "demand_annual_mean_of_all_paths_MW": 26015.114602739755,
+    "demand_largest_stage_deviation_from_all_paths_MW": 141.2344471879005,
+    "demand_annual_mean_of_data_stage_hours_MW": 24599.250786972734,
+    "demand_largest_stage_deviation_from_data_MW": 1710.3145537676246
+   },
+   {
+    "K": 156,
+    "states_present_of_24": 24,
+    "states_with_probability_below_0.01": 0,
+    "wind_annual_mean_MW": 53.16286060824339,
+    "wind_annual_mean_of_all_paths_MW": 52.024007762557126,
+    "wind_largest_stage_deviation_from_all_paths_MW": 2.051551440329071,
+    "wind_annual_mean_of_data_stage_hours_MW": 64.99838167081566,
+    "wind_largest_stage_deviation_from_data_MW": 19.22417118326328,
+    "solar_annual_mean_MW": 18.958759170732822,
+    "solar_annual_mean_of_all_paths_MW": 18.946496347031953,
+    "solar_largest_stage_deviation_from_all_paths_MW": 0.2508536808413311,
+    "solar_annual_mean_of_data_stage_hours_MW": 19.46019397689456,
+    "solar_largest_stage_deviation_from_data_MW": 4.395002812212795,
+    "demand_annual_mean_MW": 25926.2102670406,
+    "demand_annual_mean_of_all_paths_MW": 26015.114602739755,
+    "demand_largest_stage_deviation_from_all_paths_MW": 119.11891830520108,
+    "demand_annual_mean_of_data_stage_hours_MW": 24599.250786972734,
+    "demand_largest_stage_deviation_from_data_MW": 1712.5204079057075
+   },
+   {
+    "K": 200,
+    "states_present_of_24": 24,
+    "states_with_probability_below_0.01": 0,
+    "wind_annual_mean_MW": 52.87677837428725,
+    "wind_annual_mean_of_all_paths_MW": 52.024007762557126,
+    "wind_largest_stage_deviation_from_all_paths_MW": 1.1034715744549715,
+    "wind_annual_mean_of_data_stage_hours_MW": 64.99838167081566,
+    "wind_largest_stage_deviation_from_data_MW": 19.62944720825947,
+    "solar_annual_mean_MW": 18.955476982292623,
+    "solar_annual_mean_of_all_paths_MW": 18.946496347031953,
+    "solar_largest_stage_deviation_from_all_paths_MW": 0.14802819692119584,
+    "solar_annual_mean_of_data_stage_hours_MW": 19.46019397689456,
+    "solar_largest_stage_deviation_from_data_MW": 4.49782829613293,
+    "demand_annual_mean_MW": 25960.725933671154,
+    "demand_annual_mean_of_all_paths_MW": 26015.114602739755,
+    "demand_largest_stage_deviation_from_all_paths_MW": 104.8260973937613,
+    "demand_annual_mean_of_data_stage_hours_MW": 24599.250786972734,
+    "demand_largest_stage_deviation_from_data_MW": 1746.656415678921
+   },
+   {
+    "K": 250,
+    "states_present_of_24": 24,
+    "states_with_probability_below_0.01": 0,
+    "wind_annual_mean_MW": 52.86373016141459,
+    "wind_annual_mean_of_all_paths_MW": 52.024007762557126,
+    "wind_largest_stage_deviation_from_all_paths_MW": 1.2746537113247882,
+    "wind_annual_mean_of_data_stage_hours_MW": 64.99838167081566,
+    "wind_largest_stage_deviation_from_data_MW": 19.615169775665983,
+    "solar_annual_mean_MW": 18.95199620630834,
+    "solar_annual_mean_of_all_paths_MW": 18.946496347031953,
+    "solar_largest_stage_deviation_from_all_paths_MW": 0.13869775948788288,
+    "solar_annual_mean_of_data_stage_hours_MW": 19.46019397689456,
+    "solar_largest_stage_deviation_from_data_MW": 4.507158733566243,
+    "demand_annual_mean_MW": 25961.765201749437,
+    "demand_annual_mean_of_all_paths_MW": 26015.114602739755,
+    "demand_largest_stage_deviation_from_all_paths_MW": 95.13056439576394,
+    "demand_annual_mean_of_data_stage_hours_MW": 24599.250786972734,
+    "demand_largest_stage_deviation_from_data_MW": 1700.9849637100779
+   },
+   {
+    "K": 300,
+    "states_present_of_24": 24,
+    "states_with_probability_below_0.01": 0,
+    "wind_annual_mean_MW": 52.86420837848391,
+    "wind_annual_mean_of_all_paths_MW": 52.024007762557126,
+    "wind_largest_stage_deviation_from_all_paths_MW": 1.268654168571743,
+    "wind_annual_mean_of_data_stage_hours_MW": 64.99838167081566,
+    "wind_largest_stage_deviation_from_data_MW": 19.722031534544186,
+    "solar_annual_mean_MW": 18.959149755195188,
+    "solar_annual_mean_of_all_paths_MW": 18.946496347031953,
+    "solar_largest_stage_deviation_from_all_paths_MW": 0.18575064776711514,
+    "solar_annual_mean_of_data_stage_hours_MW": 19.46019397689456,
+    "solar_largest_stage_deviation_from_data_MW": 4.460105845287011,
+    "demand_annual_mean_MW": 25954.789581712823,
+    "demand_annual_mean_of_all_paths_MW": 26015.114602739755,
+    "demand_largest_stage_deviation_from_all_paths_MW": 104.0317808261243,
+    "demand_annual_mean_of_data_stage_hours_MW": 24599.250786972734,
+    "demand_largest_stage_deviation_from_data_MW": 1706.7812362295226
+   },
+   {
+    "K": 400,
+    "states_present_of_24": 24,
+    "states_with_probability_below_0.01": 0,
+    "wind_annual_mean_MW": 52.60712637398659,
+    "wind_annual_mean_of_all_paths_MW": 52.024007762557126,
+    "wind_largest_stage_deviation_from_all_paths_MW": 1.087208962048308,
+    "wind_annual_mean_of_data_stage_hours_MW": 64.99838167081566,
+    "wind_largest_stage_deviation_from_data_MW": 20.02524506906638,
+    "solar_annual_mean_MW": 18.949299754255637,
+    "solar_annual_mean_of_all_paths_MW": 18.946496347031953,
+    "solar_largest_stage_deviation_from_all_paths_MW": 0.11839384240207096,
+    "solar_annual_mean_of_data_stage_hours_MW": 19.46019397689456,
+    "solar_largest_stage_deviation_from_data_MW": 4.527462650652055,
+    "demand_annual_mean_MW": 25964.982711020497,
+    "demand_annual_mean_of_all_paths_MW": 26015.114602739755,
+    "demand_largest_stage_deviation_from_all_paths_MW": 87.50167276339926,
+    "demand_annual_mean_of_data_stage_hours_MW": 24599.250786972734,
+    "demand_largest_stage_deviation_from_data_MW": 1730.1684475338225
+   },
+   {
+    "K": 500,
+    "states_present_of_24": 24,
+    "states_with_probability_below_0.01": 0,
+    "wind_annual_mean_MW": 52.39136184594313,
+    "wind_annual_mean_of_all_paths_MW": 52.024007762557126,
+    "wind_largest_stage_deviation_from_all_paths_MW": 0.6517951531777157,
+    "wind_annual_mean_of_data_stage_hours_MW": 64.99838167081566,
+    "wind_largest_stage_deviation_from_data_MW": 20.057755966795376,
+    "solar_annual_mean_MW": 18.94894139550227,
+    "solar_annual_mean_of_all_paths_MW": 18.946496347031953,
+    "solar_largest_stage_deviation_from_all_paths_MW": 0.08006889193720212,
+    "solar_annual_mean_of_data_stage_hours_MW": 19.46019397689456,
+    "solar_largest_stage_deviation_from_data_MW": 4.565787601116924,
+    "demand_annual_mean_MW": 25984.79632150837,
+    "demand_annual_mean_of_all_paths_MW": 26015.114602739755,
+    "demand_largest_stage_deviation_from_all_paths_MW": 59.05681466247188,
+    "demand_annual_mean_of_data_stage_hours_MW": 24599.250786972734,
+    "demand_largest_stage_deviation_from_data_MW": 1779.6838172945172
+   },
+   {
+    "K": 750,
+    "states_present_of_24": 24,
+    "states_with_probability_below_0.01": 0,
+    "wind_annual_mean_MW": 52.14515699891221,
+    "wind_annual_mean_of_all_paths_MW": 52.024007762557126,
+    "wind_largest_stage_deviation_from_all_paths_MW": 0.253770461819677,
+    "wind_annual_mean_of_data_stage_hours_MW": 64.99838167081566,
+    "wind_largest_stage_deviation_from_data_MW": 20.407060072152184,
+    "solar_annual_mean_MW": 18.952947978402896,
+    "solar_annual_mean_of_all_paths_MW": 18.946496347031953,
+    "solar_largest_stage_deviation_from_all_paths_MW": 0.026119798811166106,
+    "solar_annual_mean_of_data_stage_hours_MW": 19.46019397689456,
+    "solar_largest_stage_deviation_from_data_MW": 4.61973669424296,
+    "demand_annual_mean_MW": 26016.275276477663,
+    "demand_annual_mean_of_all_paths_MW": 26015.114602739755,
+    "demand_largest_stage_deviation_from_all_paths_MW": 15.0277674134486,
+    "demand_annual_mean_of_data_stage_hours_MW": 24599.250786972734,
+    "demand_largest_stage_deviation_from_data_MW": 1799.0638720118004
+   },
+   {
+    "K": 1000,
+    "states_present_of_24": 24,
+    "states_with_probability_below_0.01": 0,
+    "wind_annual_mean_MW": 52.176928904923884,
+    "wind_annual_mean_of_all_paths_MW": 52.024007762557126,
+    "wind_largest_stage_deviation_from_all_paths_MW": 0.45811659807940686,
+    "wind_annual_mean_of_data_stage_hours_MW": 64.99838167081566,
+    "wind_largest_stage_deviation_from_data_MW": 20.368238398626808,
+    "solar_annual_mean_MW": 18.955459993778092,
+    "solar_annual_mean_of_all_paths_MW": 18.946496347031953,
+    "solar_largest_stage_deviation_from_all_paths_MW": 0.03392120103644203,
+    "solar_annual_mean_of_data_stage_hours_MW": 19.46019397689456,
+    "solar_largest_stage_deviation_from_data_MW": 4.611935292017684,
+    "demand_annual_mean_MW": 26024.419743723494,
+    "demand_annual_mean_of_all_paths_MW": 26015.114602739755,
+    "demand_largest_stage_deviation_from_all_paths_MW": 36.067851546915335,
+    "demand_annual_mean_of_data_stage_hours_MW": 24599.250786972734,
+    "demand_largest_stage_deviation_from_data_MW": 1829.685590804649
+   },
+   {
+    "K": 1500,
+    "states_present_of_24": 24,
+    "states_with_probability_below_0.01": 0,
+    "wind_annual_mean_MW": 52.0914610481613,
+    "wind_annual_mean_of_all_paths_MW": 52.024007762557126,
+    "wind_largest_stage_deviation_from_all_paths_MW": 0.46680109739354236,
+    "wind_annual_mean_of_data_stage_hours_MW": 64.99838167081566,
+    "wind_largest_stage_deviation_from_data_MW": 20.57587778286701,
+    "solar_annual_mean_MW": 18.954323766632637,
+    "solar_annual_mean_of_all_paths_MW": 18.946496347031953,
+    "solar_largest_stage_deviation_from_all_paths_MW": 0.041305898491081905,
+    "solar_annual_mean_of_data_stage_hours_MW": 19.46019397689456,
+    "solar_largest_stage_deviation_from_data_MW": 4.604550594563044,
+    "demand_annual_mean_MW": 26016.89752529559,
+    "demand_annual_mean_of_all_paths_MW": 26015.114602739755,
+    "demand_largest_stage_deviation_from_all_paths_MW": 21.593118884225987,
+    "demand_annual_mean_of_data_stage_hours_MW": 24599.250786972734,
+    "demand_largest_stage_deviation_from_data_MW": 1798.283138530991
+   },
+   {
+    "K": 2000,
+    "states_present_of_24": 24,
+    "states_with_probability_below_0.01": 0,
+    "wind_annual_mean_MW": 52.009785417984645,
+    "wind_annual_mean_of_all_paths_MW": 52.024007762557126,
+    "wind_largest_stage_deviation_from_all_paths_MW": 0.06600548696860642,
+    "wind_annual_mean_of_data_stage_hours_MW": 64.99838167081566,
+    "wind_largest_stage_deviation_from_data_MW": 20.595287476511267,
+    "solar_annual_mean_MW": 18.944336821984617,
+    "solar_annual_mean_of_all_paths_MW": 18.946496347031953,
+    "solar_largest_stage_deviation_from_all_paths_MW": 0.033515165371127864,
+    "solar_annual_mean_of_data_stage_hours_MW": 19.46019397689456,
+    "solar_largest_stage_deviation_from_data_MW": 4.679371658425254,
+    "demand_annual_mean_MW": 26028.834873415555,
+    "demand_annual_mean_of_all_paths_MW": 26015.114602739755,
+    "demand_largest_stage_deviation_from_all_paths_MW": 53.21198353908039,
+    "demand_annual_mean_of_data_stage_hours_MW": 24599.250786972734,
+    "demand_largest_stage_deviation_from_data_MW": 1792.5833147796693
+   }
+  ]
+ },
+ "demand_peak": {
+  "main_case_adjusted": false,
+  "highest_summer_night_state_main_MW": 30962.731,
+  "highest_summer_night_state_alternative_MW": 41046.612,
+  "probability_of_that_state": 0.08799999999987526
+ },
+ "figures": [
+  "Dissertation Writing draft/Journal 3/Review_Round2/data_R2/D1D3_independent/figures/Fig4_elbow_R1_product.png",
+  "Dissertation Writing draft/Journal 3/Review_Round2/data_R2/D1D3_independent/figures/Fig4_elbow_R1_product_zoom.png",
+  "Dissertation Writing draft/Journal 3/Review_Round2/data_R2/D1D3_independent/figures/Fig4_elbow_R1_product_vs_equal.png"
+ ]
+}

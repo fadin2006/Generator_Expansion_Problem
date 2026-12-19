@@ -1,0 +1,265 @@
+{
+ "Solar_Wind_Load_Scaled_Combined_R1.csv": {
+  "sha_equal": false,
+  "shape": [
+   [
+    8760,
+    8
+   ],
+   [
+    8760,
+    8
+   ]
+  ],
+  "same_columns": true,
+  "mtime_D1D3": "Fri Dec 18 15:21:30 2026",
+  "max_abs_diff_by_column": {
+   "load_PJME_MW": 1.8189894035458565e-11,
+   "wind_Energy_scaled_MW": 5.684341886080802e-14
+  }
+ },
+ "Wind_Speed_1_year_R1.csv": {
+  "sha_equal": true,
+  "shape": [
+   [
+    8760,
+    6
+   ],
+   [
+    8760,
+    6
+   ]
+  ],
+  "same_columns": true,
+  "mtime_D1D3": "Fri Dec 18 15:21:23 2026",
+  "max_abs_diff_by_column": {}
+ },
+ "Data_Wind_Solar_Load_Capacity_Adjusted_MW_spring.csv": {
+  "sha_equal": false,
+  "shape": [
+   [
+    2208,
+    8
+   ],
+   [
+    2208,
+    8
+   ]
+  ],
+  "same_columns": true,
+  "mtime_D1D3": "Fri Dec 18 15:21:30 2026",
+  "max_abs_diff_by_column": {
+   "load_PJME_MW": 1.8189894035458565e-11,
+   "wind_Energy_scaled_MW": 5.684341886080802e-14
+  }
+ },
+ "Data_Wind_Solar_Load_Capacity_Adjusted_MW_summer.csv": {
+  "sha_equal": false,
+  "shape": [
+   [
+    2208,
+    8
+   ],
+   [
+    2208,
+    8
+   ]
+  ],
+  "same_columns": true,
+  "mtime_D1D3": "Fri Dec 18 15:21:30 2026",
+  "max_abs_diff_by_column": {
+   "load_PJME_MW": 1.8189894035458565e-11,
+   "wind_Energy_scaled_MW": 4.263256414560601e-14
+  }
+ },
+ "Data_Wind_Solar_Load_Capacity_Adjusted_MW_fall.csv": {
+  "sha_equal": false,
+  "shape": [
+   [
+    2184,
+    8
+   ],
+   [
+    2184,
+    8
+   ]
+  ],
+  "same_columns": true,
+  "mtime_D1D3": "Fri Dec 18 15:21:30 2026",
+  "max_abs_diff_by_column": {
+   "load_PJME_MW": 1.8189894035458565e-11,
+   "wind_Energy_scaled_MW": 5.684341886080802e-14
+  }
+ },
+ "Data_Wind_Solar_Load_Capacity_Adjusted_MW_winter.csv": {
+  "sha_equal": false,
+  "shape": [
+   [
+    2160,
+    8
+   ],
+   [
+    2160,
+    8
+   ]
+  ],
+  "same_columns": true,
+  "mtime_D1D3": "Fri Dec 18 15:21:30 2026",
+  "max_abs_diff_by_column": {
+   "load_PJME_MW": 1.8189894035458565e-11,
+   "wind_Energy_scaled_MW": 5.684341886080802e-14
+  }
+ },
+ "Data_Wind_Solar_Load_Capacity_Adjusted_MW_spring_day.csv": {
+  "sha_equal": false,
+  "shape": [
+   [
+    1162,
+    8
+   ],
+   [
+    1162,
+    8
+   ]
+  ],
+  "same_columns": true,
+  "mtime_D1D3": "Fri Dec 18 15:21:30 2026",
+  "max_abs_diff_by_column": {
+   "load_PJME_MW": 1.8189894035458565e-11,
+   "wind_Energy_scaled_MW": 5.684341886080802e-14
+  }
+ },
+ "Data_Wind_Solar_Load_Capacity_Adjusted_MW_spring_night.csv": {
+  "sha_equal": false,
+  "shape": [
+   [
+    1046,
+    8
+   ],
+   [
+    1046,
+    8
+   ]
+  ],
+  "same_columns": true,
+  "mtime_D1D3": "Fri Dec 18 15:21:30 2026",
+  "max_abs_diff_by_column": {
+   "load_PJME_MW": 1.4551915228366852e-11,
+   "wind_Energy_scaled_MW": 5.684341886080802e-14
+  }
+ },
+ "Data_Wind_Solar_Load_Capacity_Adjusted_MW_summer_day.csv": {
+  "sha_equal": false,
+  "shape": [
+   [
+    1253,
+    8
+   ],
+   [
+    1253,
+    8
+   ]
+  ],
+  "same_columns": true,
+  "mtime_D1D3": "Fri Dec 18 15:21:30 2026",
+  "max_abs_diff_by_column": {
+   "load_PJME_MW": 1.8189894035458565e-11,
+   "wind_Energy_scaled_MW": 4.263256414560601e-14
+  }
+ },
+ "Data_Wind_Solar_Load_Capacity_Adjusted_MW_summer_night.csv": {
+  "sha_equal": false,
+  "shape": [
+   [
+    955,
+    8
+   ],
+   [
+    955,
+    8
+   ]
+  ],
+  "same_columns": true,
+  "mtime_D1D3": "Fri Dec 18 15:21:30 2026",
+  "max_abs_diff_by_column": {
+   "load_PJME_MW": 1.8189894035458565e-11,
+   "wind_Energy_scaled_MW": 4.263256414560601e-14
+  }
+ },
+ "Data_Wind_Solar_Load_Capacity_Adjusted_MW_fall_day.csv": {
+  "sha_equal": false,
+  "shape": [
+   [
+    989,
+    8
+   ],
+   [
+    989,
+    8
+   ]
+  ],
+  "same_columns": true,
+  "mtime_D1D3": "Fri Dec 18 15:21:30 2026",
+  "max_abs_diff_by_column": {
+   "load_PJME_MW": 1.8189894035458565e-11,
+   "wind_Energy_scaled_MW": 5.684341886080802e-14
+  }
+ },
+ "Data_Wind_Solar_Load_Capacity_Adjusted_MW_fall_night.csv": {
+  "sha_equal": false,
+  "shape": [
+   [
+    1195,
+    8
+   ],
+   [
+    1195,
+    8
+   ]
+  ],
+  "same_columns": true,
+  "mtime_D1D3": "Fri Dec 18 15:21:30 2026",
+  "max_abs_diff_by_column": {
+   "load_PJME_MW": 1.8189894035458565e-11,
+   "wind_Energy_scaled_MW": 5.684341886080802e-14
+  }
+ },
+ "Data_Wind_Solar_Load_Capacity_Adjusted_MW_winter_day.csv": {
+  "sha_equal": false,
+  "shape": [
+   [
+    845,
+    8
+   ],
+   [
+    845,
+    8
+   ]
+  ],
+  "same_columns": true,
+  "mtime_D1D3": "Fri Dec 18 15:21:30 2026",
+  "max_abs_diff_by_column": {
+   "load_PJME_MW": 1.8189894035458565e-11,
+   "wind_Energy_scaled_MW": 4.263256414560601e-14
+  }
+ },
+ "Data_Wind_Solar_Load_Capacity_Adjusted_MW_winter_night.csv": {
+  "sha_equal": false,
+  "shape": [
+   [
+    1315,
+    8
+   ],
+   [
+    1315,
+    8
+   ]
+  ],
+  "same_columns": true,
+  "mtime_D1D3": "Fri Dec 18 15:21:30 2026",
+  "max_abs_diff_by_column": {
+   "load_PJME_MW": 1.8189894035458565e-11,
+   "wind_Energy_scaled_MW": 5.684341886080802e-14
+  }
+ }
+}

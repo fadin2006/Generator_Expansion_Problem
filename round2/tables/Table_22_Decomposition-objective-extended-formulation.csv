@@ -1,0 +1,10 @@
+﻿Category,Component,Cost (M$),Share of objective (%),Share within category (%)
+Investment,Annualized generation investment,"4,542.662",20.331,100.000
+Operation,Energy generation,"6,807.123",30.465,100.000
+,Reserve procurement,0.000,0.000,0.000
+Penalties,Load shedding,537.485,2.405,4.889
+,Reserve shortfall,3.586,0.016,0.033
+,RPS shortfall,"10,435.685",46.705,94.919
+,CO_2 excess,17.492,0.078,0.159
+,Subtotal,"10,994.248",49.204,100.000
+Total objective,,"22,344.033",100.000,n/a

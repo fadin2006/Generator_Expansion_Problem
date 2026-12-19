@@ -1,0 +1,9 @@
+﻿a,Corridor,"ATC, first to second zone (MW)","ATC, reverse (MW)",Hours at the limit,Maximum use in the scenario tree (%)
+a,Z1-Z2,"15,660","15,660",0,20.2
+a,Z1-Z3,"16,740","16,740",0,10.0
+a,Z1-Z9,"8,910","8,910",0,1.5
+b,Zone,Import limit (MW),Zonal demand at the annual peak (MW),Hours at the limit,Unserved (MWh),Maximum use in the scenario tree (%)
+b,Z1,"9,131","9,423",0,"9,927",net exporter
+b,Z2,"13,451","13,880",0,"18,263",23.5
+b,Z3,"10,004","10,323",0,"3,814",net exporter
+b,Z9,185,191,0,0,73.4

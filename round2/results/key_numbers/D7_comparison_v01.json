@@ -1,0 +1,83 @@
+{
+ "2018_turbine": {
+  "label": "2018, turbine wind (in-sample)",
+  "demand_TWh": 214.80911280000007,
+  "peak_MW": 33817.22497206052,
+  "peak_time": "2018-08-03 16:00:00",
+  "hours_above_firm": 8,
+  "EENS_MWh": 32004.633527189104,
+  "LOLE_h": 402,
+  "max_shed_MW": 671.0993579766538,
+  "EENS_by_zone_MWh": {
+   "Z1": 9927.346450589272,
+   "Z2": 18263.471198105373,
+   "Z3": 3813.815878494448
+  },
+  "top50_demand_EENS_MWh": 7154.6572420112025,
+  "top50_netload_EENS_MWh": 10961.361896585027,
+  "lowwind_top10_hours": 273,
+  "lowwind_top10_EENS_MWh": 10151.381055671423,
+  "zero_wind_hours": 1456,
+  "wind_avail_TWh": 22.808882427141025,
+  "solar_avail_TWh": 7.183634352788973,
+  "renewable_share_served_pct": 13.93915455491744,
+  "wind_curtailed_MWh": 812.9767266793833,
+  "solar_curtailed_MWh": 53590.74729645799,
+  "operating_cost_MUSD": 6785.440383187963,
+  "seconds": 346.08039740000095
+ },
+ "2018_natwind": {
+  "label": "2018, national wind",
+  "demand_TWh": 214.80911280000007,
+  "peak_MW": 33817.22497206052,
+  "peak_time": "2018-08-03 16:00:00",
+  "hours_above_firm": 8,
+  "EENS_MWh": 25910.05356883043,
+  "LOLE_h": 361,
+  "max_shed_MW": 469.5741547880325,
+  "EENS_by_zone_MWh": {
+   "Z2": 16711.654043325005,
+   "Z1": 6576.483422218572,
+   "Z3": 2621.9161032868433
+  },
+  "top50_demand_EENS_MWh": 6779.424978754016,
+  "top50_netload_EENS_MWh": 5502.896058462382,
+  "lowwind_top10_hours": 0,
+  "lowwind_top10_EENS_MWh": 0.0,
+  "zero_wind_hours": 0,
+  "wind_avail_TWh": 24.57072507884251,
+  "solar_avail_TWh": 7.183634352788973,
+  "renewable_share_served_pct": 14.758135494498905,
+  "wind_curtailed_MWh": 274.8306940867242,
+  "solar_curtailed_MWh": 56088.520194780365,
+  "operating_cost_MUSD": 6466.919136085429,
+  "seconds": 318.5920763999893
+ },
+ "2019_natwind": {
+  "label": "2019, national wind (independent year)",
+  "demand_TWh": 213.54128416351443,
+  "peak_MW": 33339.15063856368,
+  "peak_time": "2019-08-01 16:00:00",
+  "hours_above_firm": 0,
+  "EENS_MWh": 11263.348384083687,
+  "LOLE_h": 190,
+  "max_shed_MW": 341.5285779228965,
+  "EENS_by_zone_MWh": {
+   "Z2": 8501.699105135367,
+   "Z1": 2119.9159015978153,
+   "Z3": 641.7333773505002
+  },
+  "top50_demand_EENS_MWh": 3928.4047828002317,
+  "top50_netload_EENS_MWh": 3195.5044099498105,
+  "lowwind_top10_hours": 0,
+  "lowwind_top10_EENS_MWh": 0.0,
+  "zero_wind_hours": 0,
+  "wind_avail_TWh": 25.22037900715558,
+  "solar_avail_TWh": 7.267454805420076,
+  "renewable_share_served_pct": 15.195041390622967,
+  "wind_curtailed_MWh": 0.0,
+  "solar_curtailed_MWh": 41858.768310760744,
+  "operating_cost_MUSD": 5876.499655511374,
+  "seconds": 222.5349395999947
+ }
+}

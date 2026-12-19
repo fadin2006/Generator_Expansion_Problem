@@ -1,0 +1,484 @@
+{
+ "check_R1plan_R1data": {
+  "unserved_MWh": 36851.01569299321,
+  "unserved_pct": 0.017155238533713275,
+  "hours": 386,
+  "max_shed_MW": 742.0061499615401,
+  "by_zone": {
+   "Z2": 22910.578916613405,
+   "Z1": 8648.3070480001,
+   "Z3": 5292.1297283796985
+  },
+  "capacity_short_hours": 0,
+  "network_limited_hours": 386,
+  "min_margin_MW": 860.3225471680998,
+  "import_binding_hours": 0,
+  "atc_binding_hours": 0,
+  "max_lines": 9,
+  "peak_MW": 33801.81728165494,
+  "peak_time": "2018-08-07 14:00:00",
+  "peak_shed_MW": 179.67324551931804,
+  "peak_unused_firm_MW": 7239.0752134215,
+  "no_shed_below_MW": 29000,
+  "all_shed_above_MW": 32000,
+  "levels": [
+   {
+    "lo": 0,
+    "hi": 29000,
+    "hours": 7753,
+    "hours_shed": 0,
+    "unserved_MWh": 0.0
+   },
+   {
+    "lo": 29000,
+    "hi": 30000,
+    "hours": 403,
+    "hours_shed": 25,
+    "unserved_MWh": 433.37879934809433
+   },
+   {
+    "lo": 30000,
+    "hi": 31000,
+    "hours": 285,
+    "hours_shed": 95,
+    "unserved_MWh": 7851.110851110847
+   },
+   {
+    "lo": 31000,
+    "hi": 32000,
+    "hours": 199,
+    "hours_shed": 146,
+    "unserved_MWh": 16335.186468683438
+   },
+   {
+    "lo": 32000,
+    "hi": 33000,
+    "hours": 90,
+    "hours_shed": 90,
+    "unserved_MWh": 7686.15494468062
+   },
+   {
+    "lo": 33000,
+    "hi": 1000000000.0,
+    "hours": 30,
+    "hours_shed": 30,
+    "unserved_MWh": 4545.184629170207
+   }
+  ],
+  "extra_firm": [
+   [
+    null,
+    null,
+    36851.01569300466
+   ],
+   [
+    "coal_3",
+    125,
+    9709.908095928275
+   ],
+   [
+    "coal_2",
+    211,
+    51.65194922495532
+   ]
+  ],
+  "tier_share_pct": [
+   90.89539992406532,
+   9.10455875936726,
+   4.131656743352984e-05
+  ],
+  "reserve_ok_hours": 8467,
+  "reserve_ok_pct": 96.65525114155251,
+  "min_headroom_MW": 1602.3286971297712,
+  "firm_conventional_MW": 33215.0,
+  "sets": {
+   "a_top50_demand": [
+    6783.842443710745,
+    50,
+    null
+   ],
+   "b2_top50_netload_own_RE": [
+    13014.766581769802,
+    50,
+    null
+   ],
+   "c_zero_wind_top10pct_demand": [
+    4575.984414483614,
+    156,
+    null
+   ],
+   "d_all_8760": [
+    36851.01569299321,
+    8760,
+    null
+   ]
+  }
+ },
+ "R2base_2018_turbine": {
+  "unserved_MWh": 32004.633527189104,
+  "unserved_pct": 0.014899104190699442,
+  "hours": 402,
+  "max_shed_MW": 671.0993579766538,
+  "by_zone": {
+   "Z1": 9927.346450589272,
+   "Z2": 18263.471198105373,
+   "Z3": 3813.815878494448
+  },
+  "capacity_short_hours": 0,
+  "network_limited_hours": 402,
+  "min_margin_MW": 1375.940342575279,
+  "import_binding_hours": 0,
+  "atc_binding_hours": 0,
+  "max_lines": 9,
+  "peak_MW": 33817.22497206052,
+  "peak_time": "2018-08-03 16:00:00",
+  "peak_shed_MW": 355.9194357710876,
+  "peak_unused_firm_MW": 6493.107693325881,
+  "no_shed_below_MW": 30000,
+  "all_shed_above_MW": 32000,
+  "levels": [
+   {
+    "lo": 0,
+    "hi": 29000,
+    "hours": 7761,
+    "hours_shed": 0,
+    "unserved_MWh": 0.0
+   },
+   {
+    "lo": 29000,
+    "hi": 30000,
+    "hours": 373,
+    "hours_shed": 0,
+    "unserved_MWh": 0.0
+   },
+   {
+    "lo": 30000,
+    "hi": 31000,
+    "hours": 293,
+    "hours_shed": 99,
+    "unserved_MWh": 4494.564028542174
+   },
+   {
+    "lo": 31000,
+    "hi": 32000,
+    "hours": 210,
+    "hours_shed": 180,
+    "unserved_MWh": 14448.148805199828
+   },
+   {
+    "lo": 32000,
+    "hi": 33000,
+    "hours": 94,
+    "hours_shed": 94,
+    "unserved_MWh": 7689.805728694918
+   },
+   {
+    "lo": 33000,
+    "hi": 1000000000.0,
+    "hours": 29,
+    "hours_shed": 29,
+    "unserved_MWh": 5372.114964752179
+   }
+  ],
+  "extra_firm": [
+   [
+    null,
+    null,
+    32004.633527009646
+   ],
+   [
+    "coal_3",
+    125,
+    10358.697727852734
+   ],
+   [
+    "coal_2",
+    211,
+    104.18523811148668
+   ]
+  ],
+  "tier_share_pct": [
+   93.20094786188987,
+   6.798997045537887,
+   5.509257224835811e-05
+  ],
+  "reserve_ok_hours": 8462,
+  "reserve_ok_pct": 96.59817351598174,
+  "min_headroom_MW": 1736.987062698212,
+  "firm_conventional_MW": 33415.0,
+  "sets": {
+   "a_top50_demand": [
+    7154.6572420112025,
+    50,
+    null
+   ],
+   "b2_top50_netload_own_RE": [
+    10961.361896585027,
+    50,
+    null
+   ],
+   "c_zero_wind_top10pct_demand": [
+    3081.2254869053586,
+    130,
+    null
+   ],
+   "d_all_8760": [
+    32004.633527189104,
+    8760,
+    null
+   ]
+  }
+ },
+ "R2base_2018_natwind": {
+  "unserved_MWh": 25910.05356883043,
+  "unserved_pct": 0.012061896830677855,
+  "hours": 361,
+  "max_shed_MW": 469.57415478803244,
+  "by_zone": {
+   "Z2": 16711.654043325005,
+   "Z1": 6576.483422218572,
+   "Z3": 2621.9161032868433
+  },
+  "capacity_short_hours": 0,
+  "network_limited_hours": 361,
+  "min_margin_MW": 2915.716303351859,
+  "import_binding_hours": 0,
+  "atc_binding_hours": 0,
+  "max_lines": 9,
+  "peak_MW": 33817.22497206052,
+  "peak_time": "2018-08-03 16:00:00",
+  "peak_shed_MW": 352.46496495153065,
+  "peak_unused_firm_MW": 6782.908195390337,
+  "no_shed_below_MW": 30000,
+  "all_shed_above_MW": 32000,
+  "levels": [
+   {
+    "lo": 0,
+    "hi": 29000,
+    "hours": 7761,
+    "hours_shed": 0,
+    "unserved_MWh": 0.0
+   },
+   {
+    "lo": 29000,
+    "hi": 30000,
+    "hours": 373,
+    "hours_shed": 0,
+    "unserved_MWh": 0.0
+   },
+   {
+    "lo": 30000,
+    "hi": 31000,
+    "hours": 293,
+    "hours_shed": 76,
+    "unserved_MWh": 3649.8756461955
+   },
+   {
+    "lo": 31000,
+    "hi": 32000,
+    "hours": 210,
+    "hours_shed": 162,
+    "unserved_MWh": 10684.740376752074
+   },
+   {
+    "lo": 32000,
+    "hi": 33000,
+    "hours": 94,
+    "hours_shed": 94,
+    "unserved_MWh": 6472.506924487107
+   },
+   {
+    "lo": 33000,
+    "hi": 1000000000.0,
+    "hours": 29,
+    "hours_shed": 29,
+    "unserved_MWh": 5102.930621395749
+   }
+  ],
+  "extra_firm": [
+   [
+    null,
+    null,
+    25910.053568814517
+   ],
+   [
+    "coal_3",
+    125,
+    8686.63751605047
+   ],
+   [
+    "coal_2",
+    211,
+    41.028883022309145
+   ]
+  ],
+  "tier_share_pct": [
+   94.09800457290821,
+   5.901956038006288,
+   3.938908550177667e-05
+  ],
+  "reserve_ok_hours": 8707,
+  "reserve_ok_pct": 99.39497716894977,
+  "min_headroom_MW": 3381.943248233976,
+  "firm_conventional_MW": 33415.0,
+  "sets": {
+   "a_top50_demand": [
+    6779.424978754016,
+    50,
+    null
+   ],
+   "b2_top50_netload_own_RE": [
+    5502.896058462382,
+    50,
+    null
+   ],
+   "c_zero_wind_top10pct_demand": [
+    0.0,
+    0,
+    [
+     "hours",
+     "note"
+    ]
+   ],
+   "d_all_8760": [
+    25910.05356883043,
+    8760,
+    null
+   ]
+  }
+ },
+ "R2base_2019_natwind": {
+  "unserved_MWh": 11263.348384083687,
+  "unserved_pct": 0.005274553081482375,
+  "hours": 190,
+  "max_shed_MW": 341.5285779228965,
+  "by_zone": {
+   "Z2": 8501.699105135367,
+   "Z1": 2119.9159015978153,
+   "Z3": 641.7333773505002
+  },
+  "capacity_short_hours": 0,
+  "network_limited_hours": 190,
+  "min_margin_MW": 3474.9379332681638,
+  "import_binding_hours": 0,
+  "atc_binding_hours": 0,
+  "max_lines": 9,
+  "peak_MW": 33339.15063856368,
+  "peak_time": "2019-08-01 16:00:00",
+  "peak_shed_MW": 118.05130493968905,
+  "peak_unused_firm_MW": 6058.4078750643785,
+  "no_shed_below_MW": 30000,
+  "all_shed_above_MW": 32000,
+  "levels": [
+   {
+    "lo": 0,
+    "hi": 29000,
+    "hours": 7859,
+    "hours_shed": 0,
+    "unserved_MWh": 0.0
+   },
+   {
+    "lo": 29000,
+    "hi": 30000,
+    "hours": 458,
+    "hours_shed": 0,
+    "unserved_MWh": 0.0
+   },
+   {
+    "lo": 30000,
+    "hi": 31000,
+    "hours": 267,
+    "hours_shed": 69,
+    "unserved_MWh": 3297.908202987417
+   },
+   {
+    "lo": 31000,
+    "hi": 32000,
+    "hours": 134,
+    "hours_shed": 79,
+    "unserved_MWh": 4460.196646855683
+   },
+   {
+    "lo": 32000,
+    "hi": 33000,
+    "hours": 35,
+    "hours_shed": 35,
+    "unserved_MWh": 2772.3388351260196
+   },
+   {
+    "lo": 33000,
+    "hi": 1000000000.0,
+    "hours": 7,
+    "hours_shed": 7,
+    "unserved_MWh": 732.9046991145678
+   }
+  ],
+  "extra_firm": [
+   [
+    null,
+    null,
+    11263.348384085222
+   ],
+   [
+    "coal_3",
+    125,
+    2565.466307216583
+   ],
+   [
+    "coal_2",
+    211,
+    0.0
+   ]
+  ],
+  "tier_share_pct": [
+   95.54181627039172,
+   4.458167171990501,
+   1.6557617769822162e-05
+  ],
+  "reserve_ok_hours": 8744,
+  "reserve_ok_pct": 99.81735159817352,
+  "min_headroom_MW": 3763.126287596719,
+  "firm_conventional_MW": 33415.0,
+  "sets": {
+   "a_top50_demand": [
+    3928.4047828002317,
+    50,
+    null
+   ],
+   "b2_top50_netload_own_RE": [
+    3195.5044099498105,
+    50,
+    null
+   ],
+   "c_zero_wind_top10pct_demand": [
+    0.0,
+    0,
+    [
+     "hours",
+     "note"
+    ]
+   ],
+   "d_all_8760": [
+    11263.348384083687,
+    8760,
+    null
+   ]
+  }
+ },
+ "gate_R1": {
+  "EENS": true,
+  "pct": true,
+  "hours": true,
+  "max": true,
+  "z": true,
+  "margin": true,
+  "peak": true,
+  "levels": true,
+  "extra": true,
+  "tier1": "True",
+  "reserve": true,
+  "firm": true,
+  "lines": true,
+  "sets": true
+ }
+}

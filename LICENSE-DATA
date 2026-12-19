@@ -11,8 +11,10 @@ Licensed under the Creative Commons Attribution 4.0 International licence (CC BY
 
 Covered: the authors' derived data (the processed load series, the derived hourly wind series, the merged hourly files),
 the scenario sets, the network and design input files as modified by the authors, the solver outputs, the value files and
-the figures in this repository, and the two scripts that assemble Supplementary Tables S6 and S8
-(model/model_B1/num_physical_checks_R1_v01.py, model/model_B1/results_atc_check_r1c_L5c_realhours.py).
+the figures in this repository, including the Round 2 files in round2/ (input data, results, table CSV files,
+figures; release smartcities-R2-data), and the two scripts that assemble Supplementary Tables S6 and S8
+(model/model_B1/num_physical_checks_R1_v01.py, model/model_B1/results_atc_check_r1c_L5c_realhours.py), which are in the
+release smartcities-R1-data and no longer in the tree since Round 2.
 
 The licence covers the authors' own contributions. It grants no rights in the primary data beyond what their publishers
 grant: Turkish load (Kurucu 2024, Mendeley Data, doi:10.17632/7z3fndwnjv.1, CC BY 4.0; original EPIAS Transparency

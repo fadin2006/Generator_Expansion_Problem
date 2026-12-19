@@ -1,0 +1,50 @@
+{
+ "reeval": {
+  "objective_USD": 22544885971.877544,
+  "investment_USD": 5288146800.0,
+  "operating_and_penalty_USD": 17256739171.877544,
+  "totals": {
+   "generation_TWh": 215.03597037976093,
+   "renewable_TWh": 29.9769564559095,
+   "renewable_share_pct": 13.94043815226316,
+   "CO2_Mt": 75.34245568859805,
+   "intensity_t_per_MWh": 0.3503714078883672,
+   "EENS_MWh": 0,
+   "LOLE_h": 0.0,
+   "expected_demand_MWh": 215035970.37976128
+  },
+  "avg_shedding_price_USD_per_MWh": null,
+  "shedding_cost_USD": 0.0,
+  "exact_minus_incumbent_USD": 0.0001983642578125,
+  "exact_le_incumbent": true,
+  "nodes_with_shed": 0,
+  "stage_node_pairs": 590,
+  "EENS_by_zone_MWh": {
+   "1": 0,
+   "2": 0,
+   "3": 0,
+   "9": 0
+  },
+  "EENS_by_stage_MWh": {
+   "spring_day": 0,
+   "spring_night": 0,
+   "summer_day": 0,
+   "summer_night": 0,
+   "fall_day": 0,
+   "fall_night": 0,
+   "winter_day": 0,
+   "winter_night": 0
+  }
+ },
+ "case_settings": {
+  "case": "base",
+  "reserve_penalty": 1000.0,
+  "phi": 0.15,
+  "hours": "real",
+  "flat_voll": null,
+  "voll_scale": null,
+  "data": "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\data_R2\\D1D3_solar_load"
+ },
+ "plan": "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\_runs\\R2_voll_x2_realhours_warm_gap0p1\\gurobi_result.json",
+ "seconds": 144.0979331999988
+}

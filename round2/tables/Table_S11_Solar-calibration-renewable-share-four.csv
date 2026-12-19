@@ -1,0 +1,5 @@
+﻿Profile,Settings,Yield (kWh/kW),Capacity factor (%),vs PVGIS (%),"Peak, 110 MW plant (MW)",Renewable share (%),Shortfall to 20% (TWh),Basis
+Previous version,"k_c=18, η_inv=0.85, T_ref=20 °C, κ=1.306","1,777",20.3,+20.6,106.8,14.46,11.92,scaled
+"Original parameters, no constant","as above, κ=1","1,360",15.5,-7.7,81.8,13.58,13.81,scaled
+Calibrated to the PVGIS yield,"as above, κ=1.0832","1,474",16.8,0.0,88.6,13.82,13.29,re-solved
+Corrected (this revision),"NOCT 45 °C, η_sys=0.86, T_ref=25 °C, no constant","1,528",17.4,+3.7,97.9,13.93,13.04,re-solved

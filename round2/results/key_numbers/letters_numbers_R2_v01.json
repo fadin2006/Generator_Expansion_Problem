@@ -1,0 +1,152 @@
+{
+ "above_states_R2": {
+  "total": 32004.633527189104,
+  "hours": 402,
+  "above_own_MWh": 21877.061933445657,
+  "above_own_pct": 68.35592076022459,
+  "above_own_hours": 343,
+  "above_own_shed_hours": 150,
+  "above_top_MWh": 6585.756827890217,
+  "above_top_pct": 20.57751051045586,
+  "above_top_hours": 42,
+  "top_state_MW": 32772.0,
+  "fall_winter_MWh": 1634.6017353178484
+ },
+ "curtailment_R2base_MWh": {
+  "wind": 812.9767266793833,
+  "solar": 53590.74729645799,
+  "total": 54403.72402313737,
+  "renewable_avail": 29992516.77993,
+  "share_pct": 0.18139099303444434,
+  "hours_with": 299,
+  "in_shed_hours": 31608.852095004127
+ },
+ "tree_EENS_by_stage_R2": {
+  "spring_day": 0,
+  "spring_night": 0,
+  "summer_day": 8528.755913058381,
+  "summer_night": 8844.209856135543,
+  "fall_day": 0,
+  "fall_night": 0,
+  "winter_day": 0,
+  "winter_night": 0
+ },
+ "gap_controllable": {
+  "controllable_MUSD": 11887.270033969857,
+  "gap_abs_MUSD": 4.017993170379639,
+  "gap_pct_full": 0.017982399181836164,
+  "gap_pct_controllable": 0.033800806736092925,
+  "RPS_MUSD": 10435.684629876156,
+  "families_MUSD": {
+   "P_c": 718.23444454599,
+   "P_j": 79.03574818751653,
+   "V": 3.5858867469,
+   "Y": 10435.684629876156,
+   "Z": 17.492243641120776,
+   "p_seg": 6009.853281377455,
+   "u_seg": 537.4850598588953,
+   "x": 4542.6615,
+   "constant_c0": 0.0
+  }
+ },
+ "xeval": {
+  "base": 22344.032794234554,
+  "flat_own": 22246.236723084923,
+  "x2_own": 22544.885971877346,
+  "x0p5_own": 22068.82842334664,
+  "baseplan_at_x2": 22880.61549148979,
+  "x2plan_at_base": 22544.885971877546,
+  "baseplan_at_flat": 22270.53615787741,
+  "flatplan_at_base": 22419.00137854104,
+  "baseplan_at_x0p5": 22075.26938390333,
+  "x0p5plan_at_base": 22378.370230095057
+ },
+ "xeval_diffs": {
+  "x2_basecost_more_at_x2": 335.72951961244326,
+  "x2plan_more_at_base": 200.8531776429918,
+  "base_more_at_flat": 24.299434792486863,
+  "flatplan_more_at_base": 74.96858430648717,
+  "base_more_at_x0p5": 6.440960556690698,
+  "x0p5plan_more_at_base": 34.33743586050332
+ },
+ "gaps_abs": {
+  "base": 4.017993170379639,
+  "equal": 9.078762217346192,
+  "indep": 4.6791265342750545,
+  "flat": 3.7210853957366945,
+  "flatC": 3.721085542129517,
+  "x0p5": 10.09872216917038,
+  "x2": 4.97250028943634,
+  "noATC": 9.84133395476532,
+  "noVpen": 9.840070945167541
+ },
+ "gaps_pct": {
+  "base": 0.017982399181836164,
+  "equal": 0.0404285736818924,
+  "indep": 0.02097850391636171,
+  "flat": 0.01672680841283741,
+  "flatC": 0.016726809070907355,
+  "x0p5": 0.04576011909398384,
+  "x2": 0.022056001062232353,
+  "noATC": 0.044044573535107184,
+  "noVpen": 0.04404598970609705
+ },
+ "units": {
+  "base": 67,
+  "equal": 67,
+  "indep": 67,
+  "flat": 65,
+  "flatC": 65,
+  "x0p5": 65,
+  "x2": 64,
+  "noATC": 67,
+  "noVpen": 67
+ },
+ "same_plan_as_base": {
+  "base": true,
+  "equal": true,
+  "indep": true,
+  "flat": false,
+  "flatC": false,
+  "x0p5": false,
+  "x2": false,
+  "noATC": true,
+  "noVpen": true
+ },
+ "n_unit_changes": {
+  "base": 0,
+  "equal": 0,
+  "indep": 0,
+  "flat": 4,
+  "flatC": 4,
+  "x0p5": 4,
+  "x2": 9,
+  "noATC": 0,
+  "noVpen": 0
+ },
+ "hourly": {
+  "base": 32004.633527189104,
+  "equal": 32004.63352718936,
+  "indep": 32004.633527189104,
+  "flat": 35222.7419068803,
+  "flatC": 35222.7419068803,
+  "x0p5": 43804.10780924525,
+  "x2": 454.66800472160486,
+  "noATC": 32004.633527189104,
+  "noVpen": 32004.633527189104,
+  "flat_at_base": 46681.73271491324,
+  "x2_at_base": 455.8997417708869,
+  "x0p5_at_base": 43752.62887943928
+ },
+ "exact_equals_incumbent": {
+  "base": true,
+  "equal": true,
+  "indep": true,
+  "flat": true,
+  "flatC": true,
+  "x0p5": true,
+  "x2": true,
+  "noATC": true,
+  "noVpen": true
+ }
+}

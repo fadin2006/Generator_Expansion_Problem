@@ -1,0 +1,9 @@
+{
+ "model": "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\_runs\\_mps_cache\\_nosolve_R2_base_nostart_realhours.mps.gz",
+ "rows": 2952272,
+ "columns": 1400622,
+ "integer_columns_relaxed": 3056,
+ "status": 13,
+ "objective": 21995892474.713867,
+ "seconds": 59.61587569999392
+}

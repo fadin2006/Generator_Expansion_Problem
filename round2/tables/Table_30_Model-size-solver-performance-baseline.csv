@@ -1,0 +1,8 @@
+﻿Metric,Baseline,Extended,Ratio
+Variables,"745,722","1,400,622",1.88
+Binary variables,"3,056","3,056",1.00
+Constraints,"1,389,362","2,261,972",1.63
+Solver time (s),"1,083.1","10,273.1",9.48
+Branch-and-bound nodes,22,192,n/a
+MIP-gap tolerance (%),0.01,0.1,n/a
+Final MIP gap (%),0.0000,0.018,n/a

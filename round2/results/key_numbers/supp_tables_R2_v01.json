@@ -1,0 +1,185 @@
+{
+ "row33": {
+  "wind_scen_MW": 65.68014357946183,
+  "pv_scen_MW": 18.60219945650604,
+  "pv_scen_CF_pct": 16.91109041500549,
+  "pv_data_CF_pct_fleet": 17.44786348195126
+ },
+ "source": {
+  "hourly": "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\_runs\\hourly_R2base_2018_turbine",
+  "post": "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\_runs\\R2_base_D1D3_realhours_cold_gap0p1_post_v01",
+  "log": "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\_runs\\R2_base_D1D3_realhours_cold_gap0p1\\notebook_stdout.log",
+  "phys": null
+ },
+ "S8": {
+  "stages": {
+   "spring_day": {
+    "hours": 1162,
+    "hours_shed": 0,
+    "unserved": 0.0,
+    "largest": 0.0,
+    "Z1": 0.0,
+    "Z2": 0.0,
+    "Z3": 0.0,
+    "Z9": 0.0,
+    "tree": 0.0,
+    "share": 0.0,
+    "tree_share": 0.0
+   },
+   "spring_night": {
+    "hours": 1046,
+    "hours_shed": 0,
+    "unserved": 0.0,
+    "largest": 0.0,
+    "Z1": 0.0,
+    "Z2": 0.0,
+    "Z3": 0.0,
+    "Z9": 0.0,
+    "tree": 0.0,
+    "share": 0.0,
+    "tree_share": 0.0
+   },
+   "summer_day": {
+    "hours": 1253,
+    "hours_shed": 241,
+    "unserved": 13527.965298844107,
+    "largest": 574.2743010346508,
+    "Z1": 6996.82402836061,
+    "Z2": 3678.278461646807,
+    "Z3": 2852.862808836692,
+    "Z9": 0.0,
+    "tree": 8528.755913058381,
+    "share": 42.268771137003036,
+    "tree_share": 49.092112575169715
+   },
+   "summer_night": {
+    "hours": 955,
+    "hours_shed": 110,
+    "unserved": 16842.066493027145,
+    "largest": 671.0993579766538,
+    "Z1": 2523.95208802711,
+    "Z2": 13417.479783574834,
+    "Z3": 900.6346214252035,
+    "Z9": 0.0,
+    "tree": 8844.209856135543,
+    "share": 52.62383797870766,
+    "tree_share": 50.907887424830285
+   },
+   "fall_day": {
+    "hours": 989,
+    "hours_shed": 11,
+    "unserved": 144.45820884690224,
+    "largest": 27.95004449760994,
+    "Z1": 143.6482333663588,
+    "Z2": 0.0,
+    "Z3": 0.8099754805434233,
+    "Z9": 0.0,
+    "tree": 0.0,
+    "share": 0.45136654579775054,
+    "tree_share": 0.0
+   },
+   "fall_night": {
+    "hours": 1195,
+    "hours_shed": 8,
+    "unserved": 758.5902990336384,
+    "largest": 211.04738342776795,
+    "Z1": 88.24349417695456,
+    "Z2": 633.3172699993225,
+    "Z3": 37.02953485736136,
+    "Z9": 0.0,
+    "tree": 0.0,
+    "share": 2.370251477459313,
+    "tree_share": 0.0
+   },
+   "winter_day": {
+    "hours": 845,
+    "hours_shed": 27,
+    "unserved": 599.3554729190308,
+    "largest": 95.903180435029,
+    "Z1": 172.53075956142703,
+    "Z2": 404.3457754629542,
+    "Z3": 22.478937894649683,
+    "Z9": 0.0,
+    "tree": 0.0,
+    "share": 1.8727146880462058,
+    "tree_share": 0.0
+   },
+   "winter_night": {
+    "hours": 1315,
+    "hours_shed": 5,
+    "unserved": 132.19775451827675,
+    "largest": 48.046664387943295,
+    "Z1": 2.147847096809258,
+    "Z2": 130.04990742146748,
+    "Z3": 0.0,
+    "Z9": 0.0,
+    "tree": 0.0,
+    "share": 0.4130581729860145,
+    "tree_share": 0.0
+   }
+  },
+  "year": {
+   "hours": 8760,
+   "hours_shed": 402,
+   "unserved": 32004.633527189104,
+   "largest": 671.0993579766538,
+   "Z1": 9927.34645058927,
+   "Z2": 18263.471198105384,
+   "Z3": 3813.8158784944494,
+   "Z9": 0.0,
+   "tree": 17372.965769193925
+  }
+ },
+ "S7": {
+  "atc": {
+   "1-2": 15660.0,
+   "1-3": 16740.0,
+   "1-9": 8910.0,
+   "2-1": 15660.0,
+   "3-1": 16740.0,
+   "9-1": 8910.0
+  },
+  "zones": {
+   "1": {
+    "import_limit": 9131.36,
+    "tree_peak": 9131.36,
+    "demand_at_annual_peak": 9422.536644499747,
+    "unserved": 9927.34645058927
+   },
+   "2": {
+    "import_limit": 13451.13,
+    "tree_peak": 13451.13,
+    "demand_at_annual_peak": 13880.05350078519,
+    "unserved": 18263.471198105384
+   },
+   "3": {
+    "import_limit": 10004.41,
+    "tree_peak": 10004.41,
+    "demand_at_annual_peak": 10323.426064857777,
+    "unserved": 3813.8158784944494
+   },
+   "9": {
+    "import_limit": 185.3,
+    "tree_peak": 185.3,
+    "demand_at_annual_peak": 191.20876191780883,
+    "unserved": 0.0
+   }
+  },
+  "system_tree_peak": 32772.2,
+  "observed_peak": 33817.22497206052,
+  "observed_peak_time": "2018-08-03 16:00:00",
+  "hours_atc_binding": 0,
+  "hours_import_binding": 0,
+  "max_lines_at_limit": 9,
+  "hours_lines_at_limit": 5607,
+  "shed_hours_with_lines_at_limit": 402
+ },
+ "curtailment": {
+  "wind": 812.976726680994,
+  "solar": 53590.74729645811,
+  "total": 54403.724023139104,
+  "available": 29992516.77993,
+  "share_pct": 0.1813909930344501,
+  "hours_with": 299
+ }
+}

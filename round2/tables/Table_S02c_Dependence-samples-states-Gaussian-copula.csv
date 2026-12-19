@@ -1,0 +1,35 @@
+﻿a,,Standard deviation (MW),,,,Above the 99% level of the data (%),,
+a,Split,Data,Copula,Indep.,Copula vs indep.,Data,Copula,Indep.
+a,Spring Day,"3,384","3,871","4,137",-6.4%,1.0,0.5,1.0
+a,Spring Night,"3,660","3,599","3,686",-2.4%,1.1,1.7,2.1
+a,Summer Day,"4,800","4,754","5,144",-7.6%,1.0,1.7,2.9
+a,Summer Night,"4,459","4,578","4,614",-0.8%,1.1,1.2,1.2
+a,Fall Day,"3,533","3,608","3,823",-5.6%,1.0,0.5,1.0
+a,Fall Night,"3,954","4,046","4,074",-0.7%,1.0,1.1,1.1
+a,Winter Day,"4,426","4,322","3,956",+9.3%,1.1,1.2,0.6
+a,Winter Night,"4,140","4,138","4,126",+0.3%,1.1,1.1,1.1
+b,Split,"One unit each (200 MW wind, 110 MW PV)","All candidates (25 wind, 24 PV)",Whole fleet
+b,Spring Day,"2,524 → 2,516 (-0.3%)","3,095 → 2,844 (-8.1%)","3,719 → 3,384 (-9.0%)"
+b,Summer Day,"4,512 → 4,504 (-0.2%)","4,800 → 4,535 (-5.5%)","5,149 → 4,800 (-6.8%)"
+b,Fall Day,"2,855 → 2,848 (-0.2%)","3,331 → 3,126 (-6.1%)","3,865 → 3,533 (-8.6%)"
+b,Winter Day,"2,652 → 2,666 (+0.5%)","3,276 → 3,608 (+10.2%)","3,992 → 4,426 (+10.9%)"
+b,Spring Night,"2,594 → 2,589 (-0.2%)","3,113 → 3,018 (-3.1%)","3,785 → 3,660 (-3.3%)"
+b,Summer Night,"3,745 → 3,745 (0.0%)","4,036 → 4,040 (+0.1%)","4,452 → 4,459 (+0.1%)"
+b,Fall Night,"2,978 → 2,976 (0.0%)","3,411 → 3,381 (-0.9%)","3,995 → 3,954 (-1.0%)"
+b,Winter Night,"3,073 → 3,072 (0.0%)","3,541 → 3,520 (-0.6%)","4,168 → 4,140 (-0.7%)"
+c,,Zero wind and high demand,,,,Solar below its 10% quantile and high demand,,,
+c,Split,Data,Independence,Copula,Indep.,Data,Independence,Copula,Indep.
+c,Spring Day,1.89,2.14,1.9,2.4,1.03,1.01,0.8,1.2
+c,Summer Day,0.88,1.40,0.7,1.0,0.08,1.01,0.8,1.2
+c,Fall Day,0.51,0.73,0.2,0.5,1.72,1.00,1.1,0.9
+c,Winter Day,3.31,2.73,3.4,2.6,1.66,1.01,2.1,1.3
+d,,Zero-wind state,,,Normal state,,,High-demand state,,
+d,Split,Solar,Wind,Demand,Solar,Wind,Demand,Solar,Wind,Demand
+d,Spring Day,+7.5,0.0,-307,-2.6,-1.2,+60,+5.4,+9.8,+18
+d,Summer Day,0.0,0.0,-688,-0.8,-0.7,+114,+6.8,+6.0,+59
+d,Fall Day,+9.2,0.0,-1004,-0.1,-1.3,+64,-7.5,+7.8,+18
+d,Winter Day,-2.5,0.0,+385,+1.7,+0.3,-109,-6.1,-14.0,+10
+d,Spring Night,--,0.0,-192,--,-0.5,+37,--,+4.7,+15
+d,Summer Night,--,0.0,-114,--,-0.1,+20,--,+1.3,+6
+d,Fall Night,--,0.0,-80,--,-0.1,+3,--,+0.9,-6
+d,Winter Night,--,0.0,+28,--,-0.1,-2,--,+0.9,+6

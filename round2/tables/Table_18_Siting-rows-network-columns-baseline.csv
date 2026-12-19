@@ -1,0 +1,8 @@
+﻿Siting,Network A,Network B,Network C
+A,"48.453 [8,600]","47.930 [12,110]","42.523 [12,110]"
+B,n/a,"11.466 [18,044]","0.189 [18,709]"
+C,n/a,"4.700 [21,392]","0.0070 [18,241]"
+"A→C: siting -43.230, network -5.406, interaction 0.714, total -47.923",,,
+"B→C: siting -6.766, network -11.277, interaction 6.584, total -11.459",,,
+"Shapley split, A→C: siting -42.873, network -5.050",,,
+"Shapley split, B→C: siting -3.474, network -7.985",,,

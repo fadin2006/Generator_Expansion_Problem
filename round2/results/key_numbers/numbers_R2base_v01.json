@@ -1,0 +1,3089 @@
+{
+ "meta": {
+  "script": "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\code_R2\\results\\numbers_R2base_v01.py",
+  "date": "2026-12-19 05:55",
+  "manuscript_gated": "E:\\hermes\\cache\\scratch\\j3r2\\manuscript_mark_R2_K223_v09.tex",
+  "old_source": "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\_runs\\_gate_post_R1base_realhours",
+  "new_source": "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\_runs\\R2_base_D1D3_realhours_cold_gap0p1_post_v01",
+  "plan_old": "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round1\\Revision_R1\\code\\model_B1\\_runs\\g_r1c_L5c_q90_realhours_node_fast\\gurobi_result.json",
+  "plan_new": "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\_runs\\R2_base_D1D3_realhours_cold_gap0p1\\gurobi_result.json",
+  "n_keys": 148,
+  "n_changed": 116,
+  "gate_failures": []
+ },
+ "keys": {
+  "units": {
+   "old": "65",
+   "new": "67",
+   "changed": true,
+   "old_value": 65,
+   "new_value": 67,
+   "decimals": 0,
+   "formula": "units_built",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.1, Fig 7, Tab 19, Tab 27, 6.4"
+  },
+  "new_MW": {
+   "old": "18,515",
+   "new": "18,715",
+   "changed": true,
+   "old_value": 18515.0,
+   "new_value": 18715.0,
+   "decimals": 0,
+   "formula": "sum MW of built candidates",
+   "source": "plan_from gurobi_result.json + decomp_meta.json (unit order) + generator_capacity_detail.csv",
+   "gate": "PASS",
+   "where": "6.2.1, Fig 7, Tab 19, Tab 27, Sec 8"
+  },
+  "inv_1": {
+   "old": "4,509.6",
+   "new": "4,542.7",
+   "changed": true,
+   "old_value": 4509.6315,
+   "new_value": 4542.6615,
+   "decimals": 1,
+   "formula": "family x / 1e6",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.1"
+  },
+  "inv_3": {
+   "old": "4,509.632",
+   "new": "4,542.662",
+   "changed": true,
+   "old_value": 4509.6315,
+   "new_value": 4542.6615,
+   "decimals": 3,
+   "formula": "family x / 1e6",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 19, Tab 22, Eq, Tab 29"
+  },
+  "new_t_coal": {
+   "old": "780",
+   "new": "780",
+   "changed": false,
+   "old_value": 780.0,
+   "new_value": 780.0,
+   "decimals": 0,
+   "formula": "new MW coal",
+   "source": "plan_from gurobi_result.json + decomp_meta.json (unit order) + generator_capacity_detail.csv",
+   "gate": "PASS",
+   "where": "6.2.1, Tab 19"
+  },
+  "units_t_coal": {
+   "old": "1",
+   "new": "1",
+   "changed": false,
+   "old_value": 1,
+   "new_value": 1,
+   "decimals": 0,
+   "formula": "units coal",
+   "source": "plan_from gurobi_result.json + decomp_meta.json (unit order) + generator_capacity_detail.csv",
+   "gate": "PASS",
+   "where": "Tab 19"
+  },
+  "inv_t_coal": {
+   "old": "425.412",
+   "new": "425.412",
+   "changed": false,
+   "old_value": 425.412,
+   "new_value": 425.412,
+   "decimals": 3,
+   "formula": "sum inv_cost coal / 1e6",
+   "source": "decomp_meta.json inv_cost",
+   "gate": "PASS",
+   "where": "Tab 19"
+  },
+  "new_t_adv_ct": {
+   "old": "711",
+   "new": "711",
+   "changed": false,
+   "old_value": 711.0,
+   "new_value": 711.0,
+   "decimals": 0,
+   "formula": "new MW adv_ct",
+   "source": "plan_from gurobi_result.json + decomp_meta.json (unit order) + generator_capacity_detail.csv",
+   "gate": "PASS",
+   "where": "6.2.1, Tab 19"
+  },
+  "units_t_adv_ct": {
+   "old": "3",
+   "new": "3",
+   "changed": false,
+   "old_value": 3,
+   "new_value": 3,
+   "decimals": 0,
+   "formula": "units adv_ct",
+   "source": "plan_from gurobi_result.json + decomp_meta.json (unit order) + generator_capacity_detail.csv",
+   "gate": "PASS",
+   "where": "Tab 19"
+  },
+  "inv_t_adv_ct": {
+   "old": "72.309",
+   "new": "72.309",
+   "changed": false,
+   "old_value": 72.3087,
+   "new_value": 72.3087,
+   "decimals": 3,
+   "formula": "sum inv_cost adv_ct / 1e6",
+   "source": "decomp_meta.json inv_cost",
+   "gate": "PASS",
+   "where": "Tab 19"
+  },
+  "new_t_ccgt": {
+   "old": "8,424",
+   "new": "8,424",
+   "changed": false,
+   "old_value": 8424.0,
+   "new_value": 8424.0,
+   "decimals": 0,
+   "formula": "new MW ccgt",
+   "source": "plan_from gurobi_result.json + decomp_meta.json (unit order) + generator_capacity_detail.csv",
+   "gate": "PASS",
+   "where": "6.2.1, Tab 19"
+  },
+  "units_t_ccgt": {
+   "old": "12",
+   "new": "12",
+   "changed": false,
+   "old_value": 12,
+   "new_value": 12,
+   "decimals": 0,
+   "formula": "units ccgt",
+   "source": "plan_from gurobi_result.json + decomp_meta.json (unit order) + generator_capacity_detail.csv",
+   "gate": "PASS",
+   "where": "Tab 19"
+  },
+  "inv_t_ccgt": {
+   "old": "1,235.801",
+   "new": "1,235.801",
+   "changed": false,
+   "old_value": 1235.8008,
+   "new_value": 1235.8008,
+   "decimals": 3,
+   "formula": "sum inv_cost ccgt / 1e6",
+   "source": "decomp_meta.json inv_cost",
+   "gate": "PASS",
+   "where": "Tab 19"
+  },
+  "new_t_wind": {
+   "old": "5,000",
+   "new": "5,000",
+   "changed": false,
+   "old_value": 5000.0,
+   "new_value": 5000.0,
+   "decimals": 0,
+   "formula": "new MW wind",
+   "source": "plan_from gurobi_result.json + decomp_meta.json (unit order) + generator_capacity_detail.csv",
+   "gate": "PASS",
+   "where": "6.2.1, Tab 19"
+  },
+  "units_t_wind": {
+   "old": "25",
+   "new": "25",
+   "changed": false,
+   "old_value": 25,
+   "new_value": 25,
+   "decimals": 0,
+   "formula": "units wind",
+   "source": "plan_from gurobi_result.json + decomp_meta.json (unit order) + generator_capacity_detail.csv",
+   "gate": "PASS",
+   "where": "Tab 19"
+  },
+  "inv_t_wind": {
+   "old": "1,407.750",
+   "new": "1,407.750",
+   "changed": false,
+   "old_value": 1407.7499999999993,
+   "new_value": 1407.7499999999993,
+   "decimals": 3,
+   "formula": "sum inv_cost wind / 1e6",
+   "source": "decomp_meta.json inv_cost",
+   "gate": "PASS",
+   "where": "Tab 19"
+  },
+  "new_t_solar": {
+   "old": "3,600",
+   "new": "3,600",
+   "changed": false,
+   "old_value": 3600.0,
+   "new_value": 3600.0,
+   "decimals": 0,
+   "formula": "new MW solar",
+   "source": "plan_from gurobi_result.json + decomp_meta.json (unit order) + generator_capacity_detail.csv",
+   "gate": "PASS",
+   "where": "6.2.1, Tab 19"
+  },
+  "units_t_solar": {
+   "old": "24",
+   "new": "24",
+   "changed": false,
+   "old_value": 24,
+   "new_value": 24,
+   "decimals": 0,
+   "formula": "units solar",
+   "source": "plan_from gurobi_result.json + decomp_meta.json (unit order) + generator_capacity_detail.csv",
+   "gate": "PASS",
+   "where": "Tab 19"
+  },
+  "inv_t_solar": {
+   "old": "1,368.360",
+   "new": "1,368.360",
+   "changed": false,
+   "old_value": 1368.3600000000006,
+   "new_value": 1368.3600000000006,
+   "decimals": 3,
+   "formula": "sum inv_cost solar / 1e6",
+   "source": "decomp_meta.json inv_cost",
+   "gate": "PASS",
+   "where": "Tab 19"
+  },
+  "new_t_conv_ct": {
+   "old": "0",
+   "new": "200",
+   "changed": true,
+   "old_value": 0.0,
+   "new_value": 200.0,
+   "decimals": 0,
+   "formula": "new MW conv_ct",
+   "source": "plan_from gurobi_result.json + decomp_meta.json (unit order) + generator_capacity_detail.csv",
+   "gate": "PASS",
+   "where": "6.2.1, Tab 19"
+  },
+  "units_t_conv_ct": {
+   "old": "0",
+   "new": "2",
+   "changed": true,
+   "old_value": 0,
+   "new_value": 2,
+   "decimals": 0,
+   "formula": "units conv_ct",
+   "source": "plan_from gurobi_result.json + decomp_meta.json (unit order) + generator_capacity_detail.csv",
+   "gate": "PASS",
+   "where": "Tab 19"
+  },
+  "inv_t_conv_ct": {
+   "old": "0.000",
+   "new": "33.030",
+   "changed": true,
+   "old_value": 0.0,
+   "new_value": 33.03,
+   "decimals": 3,
+   "formula": "sum inv_cost conv_ct / 1e6",
+   "source": "decomp_meta.json inv_cost",
+   "gate": "PASS",
+   "where": "Tab 19"
+  },
+  "ccgt_share_new": {
+   "old": "45.5",
+   "new": "45.0",
+   "changed": true,
+   "old_value": 45.498244666486634,
+   "new_value": 45.01202244189153,
+   "decimals": 1,
+   "formula": "ccgt new / new MW",
+   "source": "plan_from gurobi_result.json + decomp_meta.json (unit order) + generator_capacity_detail.csv",
+   "gate": "PASS",
+   "where": "6.2.1"
+  },
+  "ren_share_new": {
+   "old": "46.4",
+   "new": "46.0",
+   "changed": true,
+   "old_value": 46.448825276802594,
+   "new_value": 45.95244456318461,
+   "decimals": 1,
+   "formula": "(wind+solar new) / new MW",
+   "source": "plan_from gurobi_result.json + decomp_meta.json (unit order) + generator_capacity_detail.csv",
+   "gate": "PASS",
+   "where": "6.2.1"
+  },
+  "conv_new_MW": {
+   "old": "9,915",
+   "new": "10,115",
+   "changed": true,
+   "old_value": 9915.0,
+   "new_value": 10115.0,
+   "decimals": 0,
+   "formula": "new MW minus new wind and PV",
+   "source": "plan_from gurobi_result.json + decomp_meta.json (unit order) + generator_capacity_detail.csv",
+   "gate": "PASS",
+   "where": "6.2.1 (vs Design C)"
+  },
+  "new_z1": {
+   "old": "6,045",
+   "new": "6,045",
+   "changed": false,
+   "old_value": 6045.0,
+   "new_value": 6045.0,
+   "decimals": 0,
+   "formula": "new MW zone 1",
+   "source": "plan_from gurobi_result.json + decomp_meta.json (unit order) + generator_capacity_detail.csv",
+   "gate": "PASS",
+   "where": "6.2.1, Tab 19, Fig 7"
+  },
+  "new_zsh1": {
+   "old": "32.6",
+   "new": "32.3",
+   "changed": true,
+   "old_value": 32.64920334863624,
+   "new_value": 32.30029388191291,
+   "decimals": 1,
+   "formula": "new MW zone 1 / new MW",
+   "source": "plan_from gurobi_result.json + decomp_meta.json (unit order) + generator_capacity_detail.csv",
+   "gate": "PASS",
+   "where": "6.2.1, 7.1"
+  },
+  "new_z2": {
+   "old": "6,236",
+   "new": "6,673",
+   "changed": true,
+   "old_value": 6236.0,
+   "new_value": 6673.0,
+   "decimals": 0,
+   "formula": "new MW zone 2",
+   "source": "plan_from gurobi_result.json + decomp_meta.json (unit order) + generator_capacity_detail.csv",
+   "gate": "PASS",
+   "where": "6.2.1, Tab 19, Fig 7"
+  },
+  "new_zsh2": {
+   "old": "33.7",
+   "new": "35.7",
+   "changed": true,
+   "old_value": 33.68079935187686,
+   "new_value": 35.65589099652685,
+   "decimals": 1,
+   "formula": "new MW zone 2 / new MW",
+   "source": "plan_from gurobi_result.json + decomp_meta.json (unit order) + generator_capacity_detail.csv",
+   "gate": "PASS",
+   "where": "6.2.1, 7.1"
+  },
+  "new_z3": {
+   "old": "6,084",
+   "new": "5,847",
+   "changed": true,
+   "old_value": 6084.0,
+   "new_value": 5847.0,
+   "decimals": 0,
+   "formula": "new MW zone 3",
+   "source": "plan_from gurobi_result.json + decomp_meta.json (unit order) + generator_capacity_detail.csv",
+   "gate": "PASS",
+   "where": "6.2.1, Tab 19, Fig 7"
+  },
+  "new_zsh3": {
+   "old": "32.9",
+   "new": "31.2",
+   "changed": true,
+   "old_value": 32.85984337024035,
+   "new_value": 31.242318995458188,
+   "decimals": 1,
+   "formula": "new MW zone 3 / new MW",
+   "source": "plan_from gurobi_result.json + decomp_meta.json (unit order) + generator_capacity_detail.csv",
+   "gate": "PASS",
+   "where": "6.2.1, 7.1"
+  },
+  "new_z9": {
+   "old": "150",
+   "new": "150",
+   "changed": false,
+   "old_value": 150.0,
+   "new_value": 150.0,
+   "decimals": 0,
+   "formula": "new MW zone 9",
+   "source": "plan_from gurobi_result.json + decomp_meta.json (unit order) + generator_capacity_detail.csv",
+   "gate": "PASS",
+   "where": "6.2.1, Tab 19, Fig 7"
+  },
+  "new_zsh9": {
+   "old": "0.8",
+   "new": "0.8",
+   "changed": false,
+   "old_value": 0.8101539292465568,
+   "new_value": 0.8014961261020572,
+   "decimals": 1,
+   "formula": "new MW zone 9 / new MW",
+   "source": "plan_from gurobi_result.json + decomp_meta.json (unit order) + generator_capacity_detail.csv",
+   "gate": "PASS",
+   "where": "6.2.1, 7.1"
+  },
+  "inst_total": {
+   "old": "45,915",
+   "new": "46,115",
+   "changed": true,
+   "old_value": 45915.0,
+   "new_value": 46115.0,
+   "decimals": 0,
+   "formula": "27,400 existing + new MW",
+   "source": "plan_from gurobi_result.json + decomp_meta.json (unit order) + generator_capacity_detail.csv",
+   "gate": "PASS",
+   "where": "6.2.1, 6.2.2, Tab 20"
+  },
+  "inst_z1": {
+   "old": "14,345",
+   "new": "14,345",
+   "changed": false,
+   "old_value": 14345.0,
+   "new_value": 14345.0,
+   "decimals": 0,
+   "formula": "existing + new MW zone 1",
+   "source": "plan_from gurobi_result.json + decomp_meta.json (unit order) + generator_capacity_detail.csv",
+   "gate": "PASS",
+   "where": "6.2.1, Tab 20"
+  },
+  "inst_z2": {
+   "old": "15,826",
+   "new": "16,263",
+   "changed": true,
+   "old_value": 15826.0,
+   "new_value": 16263.0,
+   "decimals": 0,
+   "formula": "existing + new MW zone 2",
+   "source": "plan_from gurobi_result.json + decomp_meta.json (unit order) + generator_capacity_detail.csv",
+   "gate": "PASS",
+   "where": "6.2.1, Tab 20"
+  },
+  "inst_z3": {
+   "old": "15,184",
+   "new": "14,947",
+   "changed": true,
+   "old_value": 15184.0,
+   "new_value": 14947.0,
+   "decimals": 0,
+   "formula": "existing + new MW zone 3",
+   "source": "plan_from gurobi_result.json + decomp_meta.json (unit order) + generator_capacity_detail.csv",
+   "gate": "PASS",
+   "where": "6.2.1, Tab 20"
+  },
+  "inst_z9": {
+   "old": "560",
+   "new": "560",
+   "changed": false,
+   "old_value": 560.0,
+   "new_value": 560.0,
+   "decimals": 0,
+   "formula": "existing + new MW zone 9",
+   "source": "plan_from gurobi_result.json + decomp_meta.json (unit order) + generator_capacity_detail.csv",
+   "gate": "PASS",
+   "where": "6.2.1, Tab 20"
+  },
+  "ren_cap_share": {
+   "old": "27.7",
+   "new": "27.5",
+   "changed": true,
+   "old_value": 27.659806163563104,
+   "new_value": 27.53984603708121,
+   "decimals": 1,
+   "formula": "installed wind+PV / installed total",
+   "source": "plan_from gurobi_result.json + decomp_meta.json (unit order) + generator_capacity_detail.csv",
+   "gate": "PASS",
+   "where": "6.2.2"
+  },
+  "obj_1": {
+   "old": "21,343.7",
+   "new": "22,344.0",
+   "changed": true,
+   "old_value": 21343.730619252914,
+   "new_value": 22344.032794234554,
+   "decimals": 1,
+   "formula": "gurobi objective / 1e6",
+   "source": "plan run gurobi_result.json",
+   "gate": "PASS",
+   "where": "6.2.1, 6.2.3, Tab 27, 6.4"
+  },
+  "obj_0": {
+   "old": "21,344",
+   "new": "22,344",
+   "changed": true,
+   "old_value": 21343.730619252914,
+   "new_value": 22344.032794234554,
+   "decimals": 0,
+   "formula": "gurobi objective / 1e6",
+   "source": "plan run gurobi_result.json",
+   "gate": "PASS",
+   "where": "6.6"
+  },
+  "bound_1": {
+   "old": "20,977.3",
+   "new": "22,340.0",
+   "changed": true,
+   "old_value": 20977.28257810397,
+   "new_value": 22340.014801064175,
+   "decimals": 1,
+   "formula": "best bound / 1e6",
+   "source": "plan run gurobi_result.json",
+   "gate": "PASS",
+   "where": "6.2.1"
+  },
+  "gap_2": {
+   "old": "1.72",
+   "new": "0.02",
+   "changed": true,
+   "old_value": 1.7168884282038013,
+   "new_value": 0.017982399181836164,
+   "decimals": 2,
+   "formula": "100 gap",
+   "source": "plan run gurobi_result.json",
+   "gate": "PASS",
+   "where": "6.2.1, Tab 27, 6.6, Tab 30, Sec 8"
+  },
+  "gap_3": {
+   "old": "1.717",
+   "new": "0.018",
+   "changed": true,
+   "old_value": 1.7168884282038013,
+   "new_value": 0.017982399181836164,
+   "decimals": 3,
+   "formula": "100 gap",
+   "source": "plan run gurobi_result.json",
+   "gate": "PASS",
+   "where": ""
+  },
+  "runtime_1": {
+   "old": "133.2",
+   "new": "10,273.1",
+   "changed": true,
+   "old_value": 133.2079999446869,
+   "new_value": 10273.065999984741,
+   "decimals": 1,
+   "formula": "Gurobi runtime",
+   "source": "plan run gurobi_result.json",
+   "gate": "PASS",
+   "where": "6.6, Tab 30, Sec 8"
+  },
+  "mipgap_param": {
+   "old": "2.0",
+   "new": "0.1",
+   "changed": true,
+   "old_value": 2.0,
+   "new_value": 0.1,
+   "decimals": 1,
+   "formula": "100 MIPGap parameter",
+   "source": "plan run gurobi_result.json",
+   "gate": "PASS",
+   "where": "Tab 30, 6.6, Sec 8"
+  },
+  "columns": {
+   "old": "1,381,640",
+   "new": "1,400,622",
+   "changed": true,
+   "old_value": 1381640,
+   "new_value": 1400622,
+   "decimals": 0,
+   "formula": "model columns",
+   "source": "plan run gurobi_result.json",
+   "gate": "PASS",
+   "where": "Tab 30"
+  },
+  "rows": {
+   "old": "2,231,310",
+   "new": "2,261,972",
+   "changed": true,
+   "old_value": 2231310,
+   "new_value": 2261972,
+   "decimals": 0,
+   "formula": "model notebook_rows",
+   "source": "plan run gurobi_result.json",
+   "gate": "PASS",
+   "where": "Tab 30"
+  },
+  "binaries": {
+   "old": "3,024",
+   "new": "3,056",
+   "changed": true,
+   "old_value": 3024,
+   "new_value": 3056,
+   "decimals": 0,
+   "formula": "integer columns",
+   "source": "plan run gurobi_result.json",
+   "gate": "PASS",
+   "where": "Tab 30, 6.6"
+  },
+  "bb_nodes": {
+   "old": "1",
+   "new": "192",
+   "changed": true,
+   "old_value": 1.0,
+   "new_value": 192.0,
+   "decimals": 0,
+   "formula": "B&B nodes",
+   "source": "plan run gurobi_result.json",
+   "gate": "PASS",
+   "where": "Tab 30"
+  },
+  "columns_M": {
+   "old": "1.38",
+   "new": "1.40",
+   "changed": true,
+   "old_value": 1.38164,
+   "new_value": 1.400622,
+   "decimals": 2,
+   "formula": "columns / 1e6",
+   "source": "plan run gurobi_result.json",
+   "gate": "PASS",
+   "where": "6.6"
+  },
+  "rows_M": {
+   "old": "2.23",
+   "new": "2.26",
+   "changed": true,
+   "old_value": 2.23131,
+   "new_value": 2.261972,
+   "decimals": 2,
+   "formula": "rows / 1e6",
+   "source": "plan run gurobi_result.json",
+   "gate": "PASS",
+   "where": "6.6"
+  },
+  "pairs": {
+   "old": "582",
+   "new": "590",
+   "changed": true,
+   "old_value": 582,
+   "new_value": 590,
+   "decimals": 0,
+   "formula": "stage-node pairs",
+   "source": "plan run gurobi_result.json",
+   "gate": "PASS",
+   "where": "6.6 (4 x pairs)"
+  },
+  "gen_1": {
+   "old": "215.0",
+   "new": "215.0",
+   "changed": false,
+   "old_value": 215.02432706821415,
+   "new_value": 215.01859741399193,
+   "decimals": 1,
+   "formula": "sum dispatch",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.2"
+  },
+  "gen_3": {
+   "old": "215.024",
+   "new": "215.019",
+   "changed": true,
+   "old_value": 215.02432706821415,
+   "new_value": 215.01859741399193,
+   "decimals": 3,
+   "formula": "sum dispatch",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 21"
+  },
+  "ren_TWh": {
+   "old": "31.1",
+   "new": "30.0",
+   "changed": true,
+   "old_value": 31.09039778541785,
+   "new_value": 29.959113695453162,
+   "decimals": 1,
+   "formula": "wind + solar dispatch",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "5.5 D11, 6.2.2"
+  },
+  "share_2": {
+   "old": "14.46",
+   "new": "13.93",
+   "changed": true,
+   "old_value": 14.45901410753152,
+   "new_value": 13.933266264299258,
+   "decimals": 2,
+   "formula": "totals.renewable_share_pct",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "5.5, 6.2.2, 6.2.3, 7.3, Sec 8, 6.4 indep"
+  },
+  "share_1": {
+   "old": "14.5",
+   "new": "13.9",
+   "changed": true,
+   "old_value": 14.45901410753152,
+   "new_value": 13.933266264299258,
+   "decimals": 1,
+   "formula": "totals.renewable_share_pct",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Highlights, Abstract"
+  },
+  "cf_wind": {
+   "old": "32.8",
+   "new": "32.8",
+   "changed": false,
+   "old_value": 32.83769900717389,
+   "new_value": 32.83679796218874,
+   "decimals": 1,
+   "formula": "wind TWh / (installed wind MW x 8,760 h)",
+   "source": "reeval_summary.json + plan_from gurobi_result.json + decomp_meta.json (unit order) + generator_capacity_detail.csv",
+   "gate": "PASS",
+   "where": "6.2.2"
+  },
+  "cf_pv": {
+   "old": "19.6",
+   "new": "16.9",
+   "changed": true,
+   "old_value": 19.61949461087727,
+   "new_value": 16.87332576399323,
+   "decimals": 1,
+   "formula": "PV TWh / (installed PV MW x 8,760 h)",
+   "source": "reeval_summary.json + plan_from gurobi_result.json + decomp_meta.json (unit order) + generator_capacity_detail.csv",
+   "gate": "PASS",
+   "where": "6.2.2"
+  },
+  "co2_1": {
+   "old": "75.3",
+   "new": "75.3",
+   "changed": false,
+   "old_value": 75.29242924883289,
+   "new_value": 75.3148165737008,
+   "decimals": 1,
+   "formula": "sum co2_by_tech_stage_t",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.2, Fig 9"
+  },
+  "co2_2": {
+   "old": "75.29",
+   "new": "75.31",
+   "changed": true,
+   "old_value": 75.29242924883289,
+   "new_value": 75.3148165737008,
+   "decimals": 2,
+   "formula": "sum co2_by_tech_stage_t",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.4 (indep sentence)"
+  },
+  "intensity": {
+   "old": "0.3502",
+   "new": "0.3503",
+   "changed": true,
+   "old_value": 0.35015772529285555,
+   "new_value": 0.35027117411937825,
+   "decimals": 4,
+   "formula": "totals.intensity_t_per_MWh",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.2, 7.3"
+  },
+  "co2pen_1": {
+   "old": "10.2",
+   "new": "17.5",
+   "changed": true,
+   "old_value": 10.174432487378157,
+   "new_value": 17.492243641120776,
+   "decimals": 1,
+   "formula": "family Z / 1e6",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.2, 6.2.3"
+  },
+  "gen_t_ccgt": {
+   "old": "147.5",
+   "new": "147.9",
+   "changed": true,
+   "old_value": 147.5268158813959,
+   "new_value": 147.94569652527474,
+   "decimals": 1,
+   "formula": "dispatch ccgt",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.2"
+  },
+  "gen_sh_ccgt": {
+   "old": "68.6",
+   "new": "68.8",
+   "changed": true,
+   "old_value": 68.60936057462679,
+   "new_value": 68.80600018073017,
+   "decimals": 1,
+   "formula": "dispatch ccgt / generation",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.2"
+  },
+  "gen_t_wind": {
+   "old": "23.0",
+   "new": "23.0",
+   "changed": false,
+   "old_value": 23.01265946422746,
+   "new_value": 23.01202801190187,
+   "decimals": 1,
+   "formula": "dispatch wind",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.2"
+  },
+  "gen_t_nuclear": {
+   "old": "17.5",
+   "new": "17.5",
+   "changed": false,
+   "old_value": 17.519999999999992,
+   "new_value": 17.52,
+   "decimals": 1,
+   "formula": "dispatch nuclear",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.2"
+  },
+  "gen_t_coal": {
+   "old": "14.5",
+   "new": "12.9",
+   "changed": true,
+   "old_value": 14.461816718844684,
+   "new_value": 12.934356821181241,
+   "decimals": 1,
+   "formula": "dispatch coal",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.2"
+  },
+  "gen_t_solar": {
+   "old": "8.1",
+   "new": "6.9",
+   "changed": true,
+   "old_value": 8.077738321190388,
+   "new_value": 6.947085683551293,
+   "decimals": 1,
+   "formula": "dispatch solar",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.2"
+  },
+  "gen_ct": {
+   "old": "4.4",
+   "new": "6.7",
+   "changed": true,
+   "old_value": 4.425296682555733,
+   "new_value": 6.6594303720827845,
+   "decimals": 1,
+   "formula": "dispatch adv_ct + conv_ct",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.2"
+  },
+  "co2_ccgt": {
+   "old": "59.0",
+   "new": "59.2",
+   "changed": true,
+   "old_value": 59.010726352558365,
+   "new_value": 59.17827861010986,
+   "decimals": 1,
+   "formula": "co2 ccgt",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.2, Fig 9"
+  },
+  "co2_ccgt_sh": {
+   "old": "78.4",
+   "new": "78.6",
+   "changed": true,
+   "old_value": 78.37537842952928,
+   "new_value": 78.57455053641375,
+   "decimals": 1,
+   "formula": "co2 ccgt / co2",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.2"
+  },
+  "co2_coal": {
+   "old": "13.7",
+   "new": "12.3",
+   "changed": true,
+   "old_value": 13.738725882902443,
+   "new_value": 12.287638980122182,
+   "decimals": 1,
+   "formula": "co2 coal",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.2, Fig 9"
+  },
+  "co2_coal_sh": {
+   "old": "18.2",
+   "new": "16.3",
+   "changed": true,
+   "old_value": 18.24715448813256,
+   "new_value": 16.31503539293344,
+   "decimals": 1,
+   "formula": "co2 coal / co2",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.2"
+  },
+  "co2_ct": {
+   "old": "2.5",
+   "new": "3.8",
+   "changed": true,
+   "old_value": 2.5429770133720826,
+   "new_value": 3.8488989834687564,
+   "decimals": 1,
+   "formula": "co2 adv_ct + conv_ct",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.2"
+  },
+  "demand_3": {
+   "old": "215.043",
+   "new": "215.036",
+   "changed": true,
+   "old_value": 215.04298266675437,
+   "new_value": 215.03597037976127,
+   "decimals": 3,
+   "formula": "totals.expected_demand_MWh / 1e6",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 21 note"
+  },
+  "c_gen_3": {
+   "old": "6,710.412",
+   "new": "6,807.123",
+   "changed": true,
+   "old_value": 6710.4121922839395,
+   "new_value": 6807.123474110966,
+   "decimals": 3,
+   "formula": "c_gen (M$)",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Eq, Tab 22, Tab 29"
+  },
+  "c_op_3": {
+   "old": "6,710.412",
+   "new": "6,807.123",
+   "changed": true,
+   "old_value": 6710.4121922839395,
+   "new_value": 6807.123474110966,
+   "decimals": 3,
+   "formula": "c_op (M$)",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Eq, Tab 22, Tab 29"
+  },
+  "c_pen_3": {
+   "old": "10,123.687",
+   "new": "10,994.248",
+   "changed": true,
+   "old_value": 10123.68692696719,
+   "new_value": 10994.247820123073,
+   "decimals": 3,
+   "formula": "c_pen (M$)",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Eq, Tab 22, Tab 29"
+  },
+  "c_tot_3": {
+   "old": "21,343.731",
+   "new": "22,344.033",
+   "changed": true,
+   "old_value": 21343.73061925113,
+   "new_value": 22344.032794234037,
+   "decimals": 3,
+   "formula": "c_tot (M$)",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Eq, Tab 22, Tab 29"
+  },
+  "c_shed_3": {
+   "old": "578.336",
+   "new": "537.485",
+   "changed": true,
+   "old_value": 578.3360555567779,
+   "new_value": 537.4850598588953,
+   "decimals": 3,
+   "formula": "c_shed (M$)",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Eq, Tab 22, Tab 29"
+  },
+  "c_V_3": {
+   "old": "3.602",
+   "new": "3.586",
+   "changed": true,
+   "old_value": 3.602336342999993,
+   "new_value": 3.5858867469,
+   "decimals": 3,
+   "formula": "c_V (M$)",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Eq, Tab 22, Tab 29"
+  },
+  "c_Y_3": {
+   "old": "9,531.574",
+   "new": "10,435.685",
+   "changed": true,
+   "old_value": 9531.574102580034,
+   "new_value": 10435.684629876156,
+   "decimals": 3,
+   "formula": "c_Y (M$)",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Eq, Tab 22, Tab 29"
+  },
+  "c_Z_3": {
+   "old": "10.174",
+   "new": "17.492",
+   "changed": true,
+   "old_value": 10.174432487378157,
+   "new_value": 17.492243641120776,
+   "decimals": 3,
+   "formula": "c_Z (M$)",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Eq, Tab 22, Tab 29"
+  },
+  "sh_inv": {
+   "old": "21.129",
+   "new": "20.331",
+   "changed": true,
+   "old_value": 21.128600151711556,
+   "new_value": 20.33053541333976,
+   "decimals": 3,
+   "formula": "c_inv / objective",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 22"
+  },
+  "sh_gen": {
+   "old": "31.440",
+   "new": "30.465",
+   "changed": true,
+   "old_value": 31.43973428071396,
+   "new_value": 30.465062134475428,
+   "decimals": 3,
+   "formula": "c_gen / objective",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 22"
+  },
+  "sh_shed": {
+   "old": "2.710",
+   "new": "2.405",
+   "changed": true,
+   "old_value": 2.7096296606889494,
+   "new_value": 2.405497095392714,
+   "decimals": 3,
+   "formula": "c_shed / objective",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 22"
+  },
+  "sh_V": {
+   "old": "0.017",
+   "new": "0.016",
+   "changed": true,
+   "old_value": 0.016877725863682143,
+   "new_value": 0.016048520783702714,
+   "decimals": 3,
+   "formula": "c_V / objective",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 22"
+  },
+  "sh_Y": {
+   "old": "44.657",
+   "new": "46.705",
+   "changed": true,
+   "old_value": 44.65748876151464,
+   "new_value": 46.704570862289124,
+   "decimals": 3,
+   "formula": "c_Y / objective",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 22"
+  },
+  "sh_Z": {
+   "old": "0.048",
+   "new": "0.078",
+   "changed": true,
+   "old_value": 0.04766941950720299,
+   "new_value": 0.07828597371927737,
+   "decimals": 3,
+   "formula": "c_Z / objective",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 22"
+  },
+  "sh_pen": {
+   "old": "47.432",
+   "new": "49.204",
+   "changed": true,
+   "old_value": 47.43166556757448,
+   "new_value": 49.20440245218482,
+   "decimals": 3,
+   "formula": "c_pen / objective",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 22"
+  },
+  "cat_shed": {
+   "old": "5.713",
+   "new": "4.889",
+   "changed": true,
+   "old_value": 5.712701901282849,
+   "new_value": 4.88878428658959,
+   "decimals": 3,
+   "formula": "c_shed / penalties",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 22"
+  },
+  "cat_V": {
+   "old": "0.036",
+   "new": "0.033",
+   "changed": true,
+   "old_value": 0.03558324520490842,
+   "new_value": 0.03261602617631243,
+   "decimals": 3,
+   "formula": "c_V / penalties",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 22"
+  },
+  "cat_Y": {
+   "old": "94.151",
+   "new": "94.919",
+   "changed": true,
+   "old_value": 94.15121359778617,
+   "new_value": 94.91949609117812,
+   "decimals": 3,
+   "formula": "c_Y / penalties",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 22"
+  },
+  "cat_Z": {
+   "old": "0.101",
+   "new": "0.159",
+   "changed": true,
+   "old_value": 0.10050125572607142,
+   "new_value": 0.15910359605596885,
+   "decimals": 3,
+   "formula": "c_Z / penalties",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 22"
+  },
+  "c_Y_1": {
+   "old": "9,531.6",
+   "new": "10,435.7",
+   "changed": true,
+   "old_value": 9531.574102580034,
+   "new_value": 10435.684629876156,
+   "decimals": 1,
+   "formula": "family Y / 1e6",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.3"
+  },
+  "c_Y_0": {
+   "old": "9,532",
+   "new": "10,436",
+   "changed": true,
+   "old_value": 9531.574102580034,
+   "new_value": 10435.684629876156,
+   "decimals": 0,
+   "formula": "family Y / 1e6",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "7.3"
+  },
+  "sh_Y_1": {
+   "old": "44.7",
+   "new": "46.7",
+   "changed": true,
+   "old_value": 44.65748876151464,
+   "new_value": 46.704570862289124,
+   "decimals": 1,
+   "formula": "Y / objective",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.3"
+  },
+  "rps_short": {
+   "old": "11.9",
+   "new": "13.0",
+   "changed": true,
+   "old_value": 11.914467628225044,
+   "new_value": 13.044605787345196,
+   "decimals": 1,
+   "formula": "Y / 800 $/MWh",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.3"
+  },
+  "c_shed_1": {
+   "old": "578.3",
+   "new": "537.5",
+   "changed": true,
+   "old_value": 578.3360555567779,
+   "new_value": 537.4850598588953,
+   "decimals": 1,
+   "formula": "family u_seg / 1e6",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.3"
+  },
+  "sh_shed_1": {
+   "old": "2.7",
+   "new": "2.4",
+   "changed": true,
+   "old_value": 2.7096296606889494,
+   "new_value": 2.405497095392714,
+   "decimals": 1,
+   "formula": "u_seg / objective",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.3"
+  },
+  "avg_price": {
+   "old": "31,001",
+   "new": "30,938",
+   "changed": true,
+   "old_value": 31000.670083871446,
+   "new_value": 30938.014096129406,
+   "decimals": 0,
+   "formula": "u_seg / EENS",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.3, 6.4 flat sentence"
+  },
+  "sh_V_3": {
+   "old": "0.017",
+   "new": "0.016",
+   "changed": true,
+   "old_value": 0.016877725863682143,
+   "new_value": 0.016048520783702714,
+   "decimals": 3,
+   "formula": "V / objective",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.3"
+  },
+  "eens_0": {
+   "old": "18,656",
+   "new": "17,373",
+   "changed": true,
+   "old_value": 18655.598540034967,
+   "new_value": 17372.965769193925,
+   "decimals": 0,
+   "formula": "totals.EENS_MWh",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.4, 6.6"
+  },
+  "eens_1": {
+   "old": "18,655.6",
+   "new": "17,373.0",
+   "changed": true,
+   "old_value": 18655.598540034967,
+   "new_value": 17372.965769193925,
+   "decimals": 1,
+   "formula": "totals.EENS_MWh",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 24, Tab 27, 6.3, 6.4, 7.5"
+  },
+  "eens_3": {
+   "old": "18,655.599",
+   "new": "17,372.966",
+   "changed": true,
+   "old_value": 18655.598540034967,
+   "new_value": 17372.965769193925,
+   "decimals": 3,
+   "formula": "totals.EENS_MWh",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 23"
+  },
+  "eens_pct": {
+   "old": "0.009",
+   "new": "0.008",
+   "changed": true,
+   "old_value": 0.00867528821851629,
+   "new_value": 0.00807909752889837,
+   "decimals": 3,
+   "formula": "EENS / expected demand",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.1, 6.2.3, 6.2.4, Abstract, Sec 8"
+  },
+  "epns_1": {
+   "old": "2.1",
+   "new": "2.0",
+   "changed": true,
+   "old_value": 2.129634536533672,
+   "new_value": 1.9832152704559274,
+   "decimals": 1,
+   "formula": "EENS / 8,760",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.4"
+  },
+  "epns_3": {
+   "old": "2.130",
+   "new": "1.983",
+   "changed": true,
+   "old_value": 2.129634536533672,
+   "new_value": 1.9832152704559274,
+   "decimals": 3,
+   "formula": "EENS / 8,760",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 23 note, Tab 29"
+  },
+  "eens_sd_0": {
+   "old": "7,887",
+   "new": "8,529",
+   "changed": true,
+   "old_value": 7886.569629110983,
+   "new_value": 8528.755913058381,
+   "decimals": 0,
+   "formula": "EENS summer day",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.4"
+  },
+  "eens_sn_0": {
+   "old": "10,769",
+   "new": "8,844",
+   "changed": true,
+   "old_value": 10769.028910923984,
+   "new_value": 8844.209856135543,
+   "decimals": 0,
+   "formula": "EENS summer night",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.4"
+  },
+  "lolp_sd": {
+   "old": "0.093",
+   "new": "0.094",
+   "changed": true,
+   "old_value": 0.09299999999973102,
+   "new_value": 0.0939999999997991,
+   "decimals": 3,
+   "formula": "LOLP_sys summer day",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.4, Tab 23"
+  },
+  "lolp_sn": {
+   "old": "0.088",
+   "new": "0.088",
+   "changed": false,
+   "old_value": 0.08799999999978095,
+   "new_value": 0.08799999999982674,
+   "decimals": 3,
+   "formula": "LOLP_sys summer night",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.4, Tab 23"
+  },
+  "lole_1": {
+   "old": "200.6",
+   "new": "201.8",
+   "changed": true,
+   "old_value": 200.56899999945378,
+   "new_value": 201.82199999958283,
+   "decimals": 1,
+   "formula": "totals.LOLE_h",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.4, 7.2"
+  },
+  "lole_3": {
+   "old": "200.569",
+   "new": "201.822",
+   "changed": true,
+   "old_value": 200.56899999945378,
+   "new_value": 201.82199999958283,
+   "decimals": 3,
+   "formula": "totals.LOLE_h",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 23, Tab 24"
+  },
+  "lole_z2_0": {
+   "old": "84",
+   "new": "84",
+   "changed": false,
+   "old_value": 84.03999999979081,
+   "new_value": 84.03999999983454,
+   "decimals": 0,
+   "formula": "LOLE_zonal_h.2",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.4"
+  },
+  "lole_z3_0": {
+   "old": "117",
+   "new": "118",
+   "changed": true,
+   "old_value": 116.52899999966297,
+   "new_value": 117.78199999974828,
+   "decimals": 0,
+   "formula": "LOLE_zonal_h.3",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.4"
+  },
+  "eens_z2_sh0": {
+   "old": "58",
+   "new": "50",
+   "changed": true,
+   "old_value": 57.59786843097748,
+   "new_value": 50.01794328627301,
+   "decimals": 0,
+   "formula": "EENS Z2 / EENS",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "6.2.4"
+  },
+  "lolp_annual_old_rule": {
+   "old": "0.0226",
+   "new": "0.0227",
+   "changed": true,
+   "old_value": 0.022624999999938996,
+   "new_value": 0.02274999999995323,
+   "decimals": 4,
+   "formula": "arithmetic mean of the eight stage LOLP_sys (Round 1 rule)",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 23 (old)"
+  },
+  "lolp_annual_weighted": {
+   "old": "0.0229",
+   "new": "0.0230",
+   "changed": true,
+   "old_value": 0.022896004566147692,
+   "new_value": 0.023039041095842788,
+   "decimals": 4,
+   "formula": "sum_t h_t LOLP_sys,t / 8,760 = LOLE_sys / 8,760 (R3-C2)",
+   "source": "reeval_summary.json",
+   "gate": "n/a (new rule)",
+   "where": "Tab 23 Total (new)",
+   "note": "Round 2 arithmetic mean would be 0.0227"
+  },
+  "lole_s_summer_day": {
+   "old": "116.529",
+   "new": "117.782",
+   "changed": true,
+   "old_value": 116.52899999966297,
+   "new_value": 117.78199999974828,
+   "decimals": 3,
+   "formula": "lole_s[summer_day]",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 23"
+  },
+  "eens_s_summer_day": {
+   "old": "7,886.570",
+   "new": "8,528.756",
+   "changed": true,
+   "old_value": 7886.569629110983,
+   "new_value": 8528.755913058381,
+   "decimals": 3,
+   "formula": "eens_s[summer_day]",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 23"
+  },
+  "shed_s_summer_day": {
+   "old": "6.294",
+   "new": "6.807",
+   "changed": true,
+   "old_value": 6.294149743903419,
+   "new_value": 6.806668725505492,
+   "decimals": 3,
+   "formula": "shed_s[summer_day]",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 23"
+  },
+  "lole_s_summer_night": {
+   "old": "84.040",
+   "new": "84.040",
+   "changed": false,
+   "old_value": 84.03999999979081,
+   "new_value": 84.03999999983454,
+   "decimals": 3,
+   "formula": "lole_s[summer_night]",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 23"
+  },
+  "eens_s_summer_night": {
+   "old": "10,769.029",
+   "new": "8,844.210",
+   "changed": true,
+   "old_value": 10769.028910923984,
+   "new_value": 8844.209856135543,
+   "decimals": 3,
+   "formula": "eens_s[summer_night]",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 23"
+  },
+  "shed_s_summer_night": {
+   "old": "11.276",
+   "new": "9.261",
+   "changed": true,
+   "old_value": 11.276470063794747,
+   "new_value": 9.260952728937742,
+   "decimals": 3,
+   "formula": "shed_s[summer_night]",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 23"
+  },
+  "shed_tot": {
+   "old": "17.570",
+   "new": "16.068",
+   "changed": true,
+   "old_value": 17.57,
+   "new_value": 16.067999999999998,
+   "decimals": 3,
+   "formula": "sum of the printed (3-decimal) stage values EENS_t / h_t (Round 1 rule)",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 23"
+  },
+  "lole_z1_3": {
+   "old": "200.569",
+   "new": "201.822",
+   "changed": true,
+   "old_value": 200.56899999945378,
+   "new_value": 201.82199999958283,
+   "decimals": 3,
+   "formula": "LOLE_zonal_h.1",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 24"
+  },
+  "eens_z1_1": {
+   "old": "3,982.5",
+   "new": "6,012.0",
+   "changed": true,
+   "old_value": 3982.488336960279,
+   "new_value": 6011.991286207197,
+   "decimals": 1,
+   "formula": "EENS_by_zone_MWh.1",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 24"
+  },
+  "eens_zsh1_2": {
+   "old": "21.35",
+   "new": "34.61",
+   "changed": true,
+   "old_value": 21.347416586039024,
+   "new_value": 34.60544023443467,
+   "decimals": 2,
+   "formula": "EENS zone 1 / EENS",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 24"
+  },
+  "lole_z2_3": {
+   "old": "84.040",
+   "new": "84.040",
+   "changed": false,
+   "old_value": 84.03999999979081,
+   "new_value": 84.03999999983454,
+   "decimals": 3,
+   "formula": "LOLE_zonal_h.2",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 24"
+  },
+  "eens_z2_1": {
+   "old": "10,745.2",
+   "new": "8,689.6",
+   "changed": true,
+   "old_value": 10745.227102100695,
+   "new_value": 8689.60016557904,
+   "decimals": 1,
+   "formula": "EENS_by_zone_MWh.2",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 24"
+  },
+  "eens_zsh2_2": {
+   "old": "57.60",
+   "new": "50.02",
+   "changed": true,
+   "old_value": 57.59786843097748,
+   "new_value": 50.01794328627301,
+   "decimals": 2,
+   "formula": "EENS zone 2 / EENS",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 24"
+  },
+  "lole_z3_3": {
+   "old": "116.529",
+   "new": "117.782",
+   "changed": true,
+   "old_value": 116.52899999966297,
+   "new_value": 117.78199999974828,
+   "decimals": 3,
+   "formula": "LOLE_zonal_h.3",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 24"
+  },
+  "eens_z3_1": {
+   "old": "3,927.9",
+   "new": "2,671.4",
+   "changed": true,
+   "old_value": 3927.8831009739906,
+   "new_value": 2671.3743174076826,
+   "decimals": 1,
+   "formula": "EENS_by_zone_MWh.3",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 24"
+  },
+  "eens_zsh3_2": {
+   "old": "21.05",
+   "new": "15.38",
+   "changed": true,
+   "old_value": 21.054714982983484,
+   "new_value": 15.376616479292295,
+   "decimals": 2,
+   "formula": "EENS zone 3 / EENS",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 24"
+  },
+  "lole_z9_3": {
+   "old": "0.000",
+   "new": "0.000",
+   "changed": false,
+   "old_value": 0.0,
+   "new_value": 0.0,
+   "decimals": 3,
+   "formula": "LOLE_zonal_h.9",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 24"
+  },
+  "eens_z9_1": {
+   "old": "0.0",
+   "new": "0.0",
+   "changed": false,
+   "old_value": 0.0,
+   "new_value": 0.0,
+   "decimals": 1,
+   "formula": "EENS_by_zone_MWh.9",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 24"
+  },
+  "eens_zsh9_2": {
+   "old": "0.00",
+   "new": "0.00",
+   "changed": false,
+   "old_value": 0.0,
+   "new_value": 0.0,
+   "decimals": 2,
+   "formula": "EENS zone 9 / EENS",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "Tab 24"
+  },
+  "node_rel": {
+   "old": "1.4",
+   "new": "1.8",
+   "changed": true,
+   "old_value": 1.361205305637364,
+   "new_value": 1.7645212110682456,
+   "decimals": 1,
+   "formula": "|node_validation.rel_diff_EENS_pct|",
+   "source": "node_validation.json",
+   "gate": "PASS",
+   "where": "6.3"
+  },
+  "node_pairs": {
+   "old": "582",
+   "new": "590",
+   "changed": true,
+   "old_value": 582,
+   "new_value": 590,
+   "decimals": 0,
+   "formula": "node_validation.pairs",
+   "source": "node_validation.json",
+   "gate": "PASS",
+   "where": "6.3 (already 590 in text)"
+  },
+  "oos_1": {
+   "old": "36,851.0",
+   "new": "32,004.6",
+   "changed": true,
+   "old_value": 36851.01569299321,
+   "new_value": 32004.633527189104,
+   "decimals": 1,
+   "formula": "hourly unserved, 8,760 h",
+   "source": "sec63_numbers_v01.json",
+   "gate": "PASS",
+   "where": "Tab 27, 6.4 flat, 7.5"
+  },
+  "oos_hours": {
+   "old": "386",
+   "new": "402",
+   "changed": true,
+   "old_value": 386,
+   "new_value": 402,
+   "decimals": 0,
+   "formula": "hours with shedding, 8,760 h",
+   "source": "sec63_numbers_v01.json",
+   "gate": "PASS",
+   "where": "7.2"
+  },
+  "tree_sn_share": {
+   "old": "57.7",
+   "new": "50.9",
+   "changed": true,
+   "old_value": 57.72545377096113,
+   "new_value": 50.907887424830285,
+   "decimals": 1,
+   "formula": "EENS summer night / EENS",
+   "source": "reeval_summary.json",
+   "gate": "PASS",
+   "where": "7.2"
+  },
+  "oos_sn_share": {
+   "old": "56.0",
+   "new": "52.6",
+   "changed": true,
+   "old_value": 55.99501517685748,
+   "new_value": 52.62383797870766,
+   "decimals": 1,
+   "formula": "hourly unserved in summer-night hours / total",
+   "source": "hourly CSV",
+   "gate": "PASS",
+   "where": "7.2"
+  },
+  "oos_sn_hours": {
+   "old": "113",
+   "new": "110",
+   "changed": true,
+   "old_value": 113,
+   "new_value": 110,
+   "decimals": 0,
+   "formula": "summer-night hours with shedding",
+   "source": "hourly CSV",
+   "gate": "PASS",
+   "where": "7.2"
+  },
+  "top5_bus109_share": {
+   "old": "11.3",
+   "new": "10.5",
+   "changed": true,
+   "old_value": 11.33436989116969,
+   "new_value": 10.465813688041367,
+   "decimals": 1,
+   "formula": "U / bus demand at bus 109",
+   "source": "shed_events_bus_stage_node.csv",
+   "gate": "PASS",
+   "where": "Tab 25 note"
+  }
+ },
+ "tables": {
+  "t19": {
+   "old": [
+    [
+     "Coal",
+     "0",
+     "780",
+     "0",
+     "0",
+     "780",
+     "1",
+     "425.412"
+    ],
+    [
+     "Conv.\\ CT",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0.000"
+    ],
+    [
+     "Adv.\\ CT",
+     "237",
+     "0",
+     "474",
+     "0",
+     "711",
+     "3",
+     "72.309"
+    ],
+    [
+     "CCGT",
+     "2,808",
+     "2,106",
+     "3,510",
+     "0",
+     "8,424",
+     "12",
+     "1,235.801"
+    ],
+    [
+     "Wind",
+     "1,800",
+     "2,000",
+     "1,200",
+     "0",
+     "5,000",
+     "25",
+     "1,407.750"
+    ],
+    [
+     "Solar PV",
+     "1,200",
+     "1,350",
+     "900",
+     "150",
+     "3,600",
+     "24",
+     "1,368.360"
+    ],
+    [
+     "\\textbf{Total}",
+     "6,045",
+     "6,236",
+     "6,084",
+     "150",
+     "18,515",
+     "65",
+     "4,509.632"
+    ]
+   ],
+   "new": [
+    [
+     "Coal",
+     "0",
+     "780",
+     "0",
+     "0",
+     "780",
+     "1",
+     "425.412"
+    ],
+    [
+     "Conv.\\ CT",
+     "0",
+     "200",
+     "0",
+     "0",
+     "200",
+     "2",
+     "33.030"
+    ],
+    [
+     "Adv.\\ CT",
+     "237",
+     "237",
+     "237",
+     "0",
+     "711",
+     "3",
+     "72.309"
+    ],
+    [
+     "CCGT",
+     "2,808",
+     "2,106",
+     "3,510",
+     "0",
+     "8,424",
+     "12",
+     "1,235.801"
+    ],
+    [
+     "Wind",
+     "1,800",
+     "2,000",
+     "1,200",
+     "0",
+     "5,000",
+     "25",
+     "1,407.750"
+    ],
+    [
+     "Solar PV",
+     "1,200",
+     "1,350",
+     "900",
+     "150",
+     "3,600",
+     "24",
+     "1,368.360"
+    ],
+    [
+     "\\textbf{Total}",
+     "6,045",
+     "6,673",
+     "5,847",
+     "150",
+     "18,715",
+     "67",
+     "4,542.662"
+    ]
+   ],
+   "gate": "PASS"
+  },
+  "t20": {
+   "old": [
+    [
+     "Z1",
+     "2,340",
+     "600",
+     "657",
+     "5,508",
+     "1,000",
+     "2,600",
+     "1,640",
+     "14,345"
+    ],
+    [
+     "Z2",
+     "3,900",
+     "900",
+     "840",
+     "5,706",
+     "0",
+     "2,800",
+     "1,680",
+     "15,826"
+    ],
+    [
+     "Z3",
+     "2,340",
+     "900",
+     "1,104",
+     "6,210",
+     "1,000",
+     "2,400",
+     "1,230",
+     "15,184"
+    ],
+    [
+     "Z9",
+     "0",
+     "0",
+     "210",
+     "0",
+     "0",
+     "200",
+     "150",
+     "560"
+    ],
+    [
+     "\\textbf{Total}",
+     "8,580",
+     "2,400",
+     "2,811",
+     "17,424",
+     "2,000",
+     "8,000",
+     "4,700",
+     "45,915"
+    ]
+   ],
+   "new": [
+    [
+     "Z1",
+     "2,340",
+     "600",
+     "657",
+     "5,508",
+     "1,000",
+     "2,600",
+     "1,640",
+     "14,345"
+    ],
+    [
+     "Z2",
+     "3,900",
+     "1,100",
+     "1,077",
+     "5,706",
+     "0",
+     "2,800",
+     "1,680",
+     "16,263"
+    ],
+    [
+     "Z3",
+     "2,340",
+     "900",
+     "867",
+     "6,210",
+     "1,000",
+     "2,400",
+     "1,230",
+     "14,947"
+    ],
+    [
+     "Z9",
+     "0",
+     "0",
+     "210",
+     "0",
+     "0",
+     "200",
+     "150",
+     "560"
+    ],
+    [
+     "\\textbf{Total}",
+     "8,580",
+     "2,600",
+     "2,811",
+     "17,424",
+     "2,000",
+     "8,000",
+     "4,700",
+     "46,115"
+    ]
+   ],
+   "gate": "PASS"
+  },
+  "t21": {
+   "old": [
+    [
+     "Spring day",
+     "0.210",
+     "20.186",
+     "0.560",
+     "0.179",
+     "2.324",
+     "2.165",
+     "2.497",
+     "28.121"
+    ],
+    [
+     "Spring night",
+     "0.171",
+     "17.793",
+     "0.758",
+     "0.153",
+     "2.092",
+     "0.000",
+     "2.743",
+     "23.710"
+    ],
+    [
+     "Summer day",
+     "0.490",
+     "21.787",
+     "2.779",
+     "0.493",
+     "2.506",
+     "2.573",
+     "2.797",
+     "33.425"
+    ],
+    [
+     "Summer night",
+     "0.261",
+     "16.637",
+     "1.787",
+     "0.308",
+     "1.910",
+     "0.000",
+     "2.396",
+     "23.299"
+    ],
+    [
+     "Fall day",
+     "0.003",
+     "17.197",
+     "0.659",
+     "0.020",
+     "1.978",
+     "2.127",
+     "2.626",
+     "24.609"
+    ],
+    [
+     "Fall night",
+     "0.169",
+     "19.721",
+     "0.727",
+     "0.148",
+     "2.390",
+     "0.000",
+     "4.027",
+     "27.182"
+    ],
+    [
+     "Winter day",
+     "0.474",
+     "14.350",
+     "2.735",
+     "0.491",
+     "1.690",
+     "1.213",
+     "2.145",
+     "23.098"
+    ],
+    [
+     "Winter night",
+     "0.466",
+     "19.856",
+     "4.457",
+     "0.390",
+     "2.630",
+     "0.000",
+     "3.782",
+     "31.580"
+    ],
+    [
+     "\\textbf{Total}",
+     "2.244",
+     "147.527",
+     "14.462",
+     "2.181",
+     "17.520",
+     "8.078",
+     "23.013",
+     "215.024"
+    ]
+   ],
+   "new": [
+    [
+     "Spring day",
+     "0.211",
+     "20.247",
+     "0.544",
+     "0.242",
+     "2.324",
+     "1.858",
+     "2.497",
+     "27.922"
+    ],
+    [
+     "Spring night",
+     "0.227",
+     "17.771",
+     "0.574",
+     "0.220",
+     "2.092",
+     "0.000",
+     "2.743",
+     "23.627"
+    ],
+    [
+     "Summer day",
+     "0.664",
+     "21.740",
+     "2.735",
+     "1.030",
+     "2.506",
+     "2.230",
+     "2.797",
+     "33.702"
+    ],
+    [
+     "Summer night",
+     "0.466",
+     "16.638",
+     "1.703",
+     "0.660",
+     "1.910",
+     "0.000",
+     "2.396",
+     "23.773"
+    ],
+    [
+     "Fall day",
+     "0.032",
+     "17.222",
+     "0.586",
+     "0.186",
+     "1.978",
+     "1.841",
+     "2.626",
+     "24.471"
+    ],
+    [
+     "Fall night",
+     "0.218",
+     "19.733",
+     "0.526",
+     "0.255",
+     "2.390",
+     "0.000",
+     "4.027",
+     "27.149"
+    ],
+    [
+     "Winter day",
+     "0.580",
+     "14.520",
+     "2.337",
+     "0.649",
+     "1.690",
+     "1.018",
+     "2.145",
+     "22.938"
+    ],
+    [
+     "Winter night",
+     "0.536",
+     "20.076",
+     "3.930",
+     "0.483",
+     "2.630",
+     "0.000",
+     "3.782",
+     "31.436"
+    ],
+    [
+     "\\textbf{Total}",
+     "2.935",
+     "147.946",
+     "12.934",
+     "3.724",
+     "17.520",
+     "6.947",
+     "23.012",
+     "215.019"
+    ]
+   ],
+   "gate": "PASS"
+  },
+  "t22": {
+   "old": [
+    [
+     "Annualized generation investment",
+     "4,509.632",
+     "21.129",
+     "100.000"
+    ],
+    [
+     "Energy generation",
+     "6,710.412",
+     "31.440",
+     "100.000"
+    ],
+    [
+     "Load shedding",
+     "578.336",
+     "2.710",
+     "5.713"
+    ],
+    [
+     "Reserve shortfall",
+     "3.602",
+     "0.017",
+     "0.036"
+    ],
+    [
+     "RPS shortfall",
+     "9,531.574",
+     "44.657",
+     "94.151"
+    ],
+    [
+     "CO$_2$ excess",
+     "10.174",
+     "0.048",
+     "0.101"
+    ],
+    [
+     "\\textit{Subtotal}",
+     "10,123.687",
+     "47.432",
+     "100.000"
+    ],
+    [
+     "Total objective",
+     "21,343.731",
+     "100.000",
+     "n/a"
+    ]
+   ],
+   "new": [
+    [
+     "Annualized generation investment",
+     "4,542.662",
+     "20.331",
+     "100.000"
+    ],
+    [
+     "Energy generation",
+     "6,807.123",
+     "30.465",
+     "100.000"
+    ],
+    [
+     "Load shedding",
+     "537.485",
+     "2.405",
+     "4.889"
+    ],
+    [
+     "Reserve shortfall",
+     "3.586",
+     "0.016",
+     "0.033"
+    ],
+    [
+     "RPS shortfall",
+     "10,435.685",
+     "46.705",
+     "94.919"
+    ],
+    [
+     "CO$_2$ excess",
+     "17.492",
+     "0.078",
+     "0.159"
+    ],
+    [
+     "\\textit{Subtotal}",
+     "10,994.248",
+     "49.204",
+     "100.000"
+    ],
+    [
+     "Total objective",
+     "22,344.033",
+     "100.000",
+     "n/a"
+    ]
+   ],
+   "gate": "PASS"
+  },
+  "t24": {
+   "old": [
+    [
+     "Z1",
+     "200.569",
+     "3,982.5",
+     "21.35"
+    ],
+    [
+     "Z2",
+     "84.040",
+     "10,745.2",
+     "57.60"
+    ],
+    [
+     "Z3",
+     "116.529",
+     "3,927.9",
+     "21.05"
+    ],
+    [
+     "Z9",
+     "0.000",
+     "0.0",
+     "0.00"
+    ],
+    [
+     "\\textbf{Total}",
+     "200.569",
+     "18,655.6",
+     "100"
+    ]
+   ],
+   "new": [
+    [
+     "Z1",
+     "201.822",
+     "6,012.0",
+     "34.61"
+    ],
+    [
+     "Z2",
+     "84.040",
+     "8,689.6",
+     "50.02"
+    ],
+    [
+     "Z3",
+     "117.782",
+     "2,671.4",
+     "15.38"
+    ],
+    [
+     "Z9",
+     "0.000",
+     "0.0",
+     "0.00"
+    ],
+    [
+     "\\textbf{Total}",
+     "201.822",
+     "17,373.0",
+     "100"
+    ]
+   ],
+   "gate": "PASS"
+  },
+  "t25": {
+   "old": [
+    [
+     "1",
+     "120",
+     "Z2",
+     "Summer night",
+     "N-N-N-H",
+     "0.043708",
+     "50.215",
+     "2,096.025",
+     "62.881"
+    ],
+    [
+     "2",
+     "121",
+     "Z2",
+     "Summer night",
+     "N-N-N-H",
+     "0.043708",
+     "34.575",
+     "1,443.209",
+     "43.296"
+    ],
+    [
+     "3",
+     "109",
+     "Z1",
+     "Summer day",
+     "N-N-H",
+     "0.061984",
+     "4.778",
+     "371.058",
+     "23.574"
+    ],
+    [
+     "4",
+     "122",
+     "Z2",
+     "Summer night",
+     "N-N-N-H",
+     "0.043708",
+     "14.806",
+     "618.017",
+     "18.541"
+    ],
+    [
+     "5",
+     "108",
+     "Z1",
+     "Summer day",
+     "N-N-H",
+     "0.061984",
+     "7.696",
+     "597.699",
+     "17.931"
+    ]
+   ],
+   "new": [
+    [
+     "1",
+     "120",
+     "Z2",
+     "Summer night",
+     "N-N-N-H",
+     "0.043388",
+     "36.194",
+     "1,499.714",
+     "44.991"
+    ],
+    [
+     "2",
+     "121",
+     "Z2",
+     "Summer night",
+     "N-N-N-H",
+     "0.043388",
+     "34.738",
+     "1,439.386",
+     "43.182"
+    ],
+    [
+     "3",
+     "109",
+     "Z1",
+     "Summer day",
+     "N-N-H",
+     "0.061880",
+     "4.415",
+     "342.354",
+     "20.998"
+    ],
+    [
+     "4",
+     "122",
+     "Z2",
+     "Summer night",
+     "N-N-N-H",
+     "0.043388",
+     "14.876",
+     "616.380",
+     "18.491"
+    ],
+    [
+     "5",
+     "108",
+     "Z1",
+     "Summer day",
+     "N-N-H",
+     "0.061880",
+     "7.703",
+     "597.227",
+     "17.917"
+    ]
+   ],
+   "gate": "PASS"
+  },
+  "t23": {
+   "old": [
+    [
+     "Spring day",
+     "1,162",
+     "0.000",
+     "0.000",
+     "0.000",
+     "0.000"
+    ],
+    [
+     "Spring night",
+     "1,046",
+     "0.000",
+     "0.000",
+     "0.000",
+     "0.000"
+    ],
+    [
+     "Summer day",
+     "1,253",
+     "0.093",
+     "116.529",
+     "7,886.570",
+     "6.294"
+    ],
+    [
+     "Summer night",
+     "955",
+     "0.088",
+     "84.040",
+     "10,769.029",
+     "11.276"
+    ],
+    [
+     "Fall day",
+     "989",
+     "0.000",
+     "0.000",
+     "0.000",
+     "0.000"
+    ],
+    [
+     "Fall night",
+     "1,195",
+     "0.000",
+     "0.000",
+     "0.000",
+     "0.000"
+    ],
+    [
+     "Winter day",
+     "845",
+     "0.000",
+     "0.000",
+     "0.000",
+     "0.000"
+    ],
+    [
+     "Winter night",
+     "1,315",
+     "0.000",
+     "0.000",
+     "0.000",
+     "0.000"
+    ],
+    [
+     "\\textbf{Total}$^{\\dagger}$",
+     "8,760",
+     "0.0226",
+     "200.569",
+     "18,655.599",
+     "17.570"
+    ]
+   ],
+   "new": [
+    [
+     "Spring day",
+     "1,162",
+     "0.000",
+     "0.000",
+     "0.000",
+     "0.000"
+    ],
+    [
+     "Spring night",
+     "1,046",
+     "0.000",
+     "0.000",
+     "0.000",
+     "0.000"
+    ],
+    [
+     "Summer day",
+     "1,253",
+     "0.094",
+     "117.782",
+     "8,528.756",
+     "6.807"
+    ],
+    [
+     "Summer night",
+     "955",
+     "0.088",
+     "84.040",
+     "8,844.210",
+     "9.261"
+    ],
+    [
+     "Fall day",
+     "989",
+     "0.000",
+     "0.000",
+     "0.000",
+     "0.000"
+    ],
+    [
+     "Fall night",
+     "1,195",
+     "0.000",
+     "0.000",
+     "0.000",
+     "0.000"
+    ],
+    [
+     "Winter day",
+     "845",
+     "0.000",
+     "0.000",
+     "0.000",
+     "0.000"
+    ],
+    [
+     "Winter night",
+     "1,315",
+     "0.000",
+     "0.000",
+     "0.000",
+     "0.000"
+    ],
+    [
+     "\\textbf{Total}$^{\\dagger}$",
+     "8,760",
+     "0.0230",
+     "201.822",
+     "17,372.966",
+     "16.068"
+    ]
+   ],
+   "gate": "PASS",
+   "note": "Total row: old = arithmetic mean of stage LOLP (Round 1 rule, printed); new = duration-weighted (R3-C2)"
+  }
+ },
+ "phrases": {
+  "ct_top2_stages": {
+   "old": [
+    "summer_day",
+    "winter_day"
+   ],
+   "new": [
+    "summer_day",
+    "winter_day"
+   ],
+   "same": true
+  },
+  "zone_stages_short": {
+   "old": {
+    "1": [
+     "summer_day",
+     "summer_night"
+    ],
+    "2": [
+     "summer_night"
+    ],
+    "3": [
+     "summer_day"
+    ],
+    "9": []
+   },
+   "new": {
+    "1": [
+     "summer_day",
+     "summer_night"
+    ],
+    "2": [
+     "summer_night"
+    ],
+    "3": [
+     "summer_day"
+    ],
+    "9": []
+   }
+  },
+  "lolp_equals_P_high_state": {
+   "old": {
+    "summer_day": true,
+    "summer_night": true
+   },
+   "new": {
+    "summer_day": true,
+    "summer_night": true
+   }
+  },
+  "top5": {
+   "old": [
+    [
+     120,
+     "Z2",
+     "Summer night",
+     5.0
+    ],
+    [
+     121,
+     "Z2",
+     "Summer night",
+     5.0
+    ],
+    [
+     109,
+     "Z1",
+     "Summer day",
+     11.33
+    ],
+    [
+     122,
+     "Z2",
+     "Summer night",
+     5.0
+    ],
+    [
+     108,
+     "Z1",
+     "Summer day",
+     5.0
+    ]
+   ],
+   "new": [
+    [
+     120,
+     "Z2",
+     "Summer night",
+     3.59
+    ],
+    [
+     121,
+     "Z2",
+     "Summer night",
+     5.0
+    ],
+    [
+     109,
+     "Z1",
+     "Summer day",
+     10.47
+    ],
+    [
+     122,
+     "Z2",
+     "Summer night",
+     5.0
+    ],
+    [
+     108,
+     "Z1",
+     "Summer day",
+     5.0
+    ]
+   ]
+  },
+  "built_units": {
+   "old": [
+    "coal_4",
+    "adv_ct_1",
+    "adv_ct_2",
+    "adv_ct_10",
+    "ccgt_1",
+    "ccgt_2",
+    "ccgt_3",
+    "ccgt_4",
+    "ccgt_5",
+    "ccgt_7",
+    "ccgt_10",
+    "ccgt_11",
+    "ccgt_12",
+    "ccgt_13",
+    "ccgt_14",
+    "ccgt_15",
+    "wind_1",
+    "wind_2",
+    "wind_3",
+    "wind_4",
+    "wind_5",
+    "wind_6",
+    "wind_7",
+    "wind_8",
+    "wind_9",
+    "wind_10",
+    "wind_11",
+    "wind_12",
+    "wind_13",
+    "wind_14",
+    "wind_15",
+    "wind_16",
+    "wind_17",
+    "wind_18",
+    "wind_19",
+    "wind_20",
+    "wind_21",
+    "wind_22",
+    "wind_23",
+    "wind_24",
+    "wind_25",
+    "solar_1",
+    "solar_2",
+    "solar_3",
+    "solar_4",
+    "solar_5",
+    "solar_6",
+    "solar_7",
+    "solar_8",
+    "solar_9",
+    "solar_10",
+    "solar_11",
+    "solar_12",
+    "solar_13",
+    "solar_14",
+    "solar_15",
+    "solar_16",
+    "solar_17",
+    "solar_18",
+    "solar_19",
+    "solar_20",
+    "solar_21",
+    "solar_22",
+    "solar_23",
+    "solar_24"
+   ],
+   "new": [
+    "coal_4",
+    "conv_ct_5",
+    "conv_ct_6",
+    "adv_ct_1",
+    "adv_ct_6",
+    "adv_ct_10",
+    "ccgt_1",
+    "ccgt_2",
+    "ccgt_3",
+    "ccgt_4",
+    "ccgt_5",
+    "ccgt_8",
+    "ccgt_10",
+    "ccgt_11",
+    "ccgt_12",
+    "ccgt_13",
+    "ccgt_14",
+    "ccgt_15",
+    "wind_1",
+    "wind_2",
+    "wind_3",
+    "wind_4",
+    "wind_5",
+    "wind_6",
+    "wind_7",
+    "wind_8",
+    "wind_9",
+    "wind_10",
+    "wind_11",
+    "wind_12",
+    "wind_13",
+    "wind_14",
+    "wind_15",
+    "wind_16",
+    "wind_17",
+    "wind_18",
+    "wind_19",
+    "wind_20",
+    "wind_21",
+    "wind_22",
+    "wind_23",
+    "wind_24",
+    "wind_25",
+    "solar_1",
+    "solar_2",
+    "solar_3",
+    "solar_4",
+    "solar_5",
+    "solar_6",
+    "solar_7",
+    "solar_8",
+    "solar_9",
+    "solar_10",
+    "solar_11",
+    "solar_12",
+    "solar_13",
+    "solar_14",
+    "solar_15",
+    "solar_16",
+    "solar_17",
+    "solar_18",
+    "solar_19",
+    "solar_20",
+    "solar_21",
+    "solar_22",
+    "solar_23",
+    "solar_24"
+   ],
+   "added": [
+    "adv_ct_6",
+    "ccgt_8",
+    "conv_ct_5",
+    "conv_ct_6"
+   ],
+   "dropped": [
+    "adv_ct_2",
+    "ccgt_7"
+   ]
+  },
+  "z2_share_of_new_lt_demand_share": {
+   "old": true,
+   "new": true
+  }
+ },
+ "figure_inputs": {
+  "R2": {
+   "new_zt": {
+    "1": {
+     "coal": 0.0,
+     "conv_ct": 0.0,
+     "adv_ct": 237.0,
+     "ccgt": 2808.0,
+     "nuclear": 0.0,
+     "wind": 1800.0,
+     "solar": 1200.0
+    },
+    "2": {
+     "coal": 780.0,
+     "conv_ct": 200.0,
+     "adv_ct": 237.0,
+     "ccgt": 2106.0,
+     "nuclear": 0.0,
+     "wind": 2000.0,
+     "solar": 1350.0
+    },
+    "3": {
+     "coal": 0.0,
+     "conv_ct": 0.0,
+     "adv_ct": 237.0,
+     "ccgt": 3510.0,
+     "nuclear": 0.0,
+     "wind": 1200.0,
+     "solar": 900.0
+    },
+    "9": {
+     "coal": 0.0,
+     "conv_ct": 0.0,
+     "adv_ct": 0.0,
+     "ccgt": 0.0,
+     "nuclear": 0.0,
+     "wind": 0.0,
+     "solar": 150.0
+    }
+   },
+   "units_t": {
+    "coal": 1,
+    "conv_ct": 2,
+    "adv_ct": 3,
+    "ccgt": 12,
+    "nuclear": 0,
+    "wind": 25,
+    "solar": 24
+   },
+   "new_MW": 18715.0,
+   "inv": 4542.6615,
+   "obj": 22344.032794234554,
+   "gap_pct": 0.017982399181836164,
+   "gen": 215.01859741399193,
+   "ren": 29.959113695453162,
+   "eens": 17372.965769193925,
+   "demand_TWh": 215.03597037976127,
+   "share": 13.933266264299258,
+   "intensity": 0.35027117411937825,
+   "co2": 75.3148165737008,
+   "co2_t": {
+    "coal": 12.287638980122182,
+    "conv_ct": 2.234547345878673,
+    "adv_ct": 1.6143516375900833,
+    "ccgt": 59.17827861010986,
+    "nuclear": 0.0,
+    "wind": 0.0,
+    "solar": 0.0
+   },
+   "units": 67,
+   "oos_MWh": 32004.633527189104,
+   "oos_pct": 0.014899104190699442,
+   "oos_hours": 402,
+   "eens_zone_stage": {
+    "1": {
+     "spring_day": 0,
+     "spring_night": 0,
+     "summer_day": 5857.381595650699,
+     "summer_night": 154.60969055649838,
+     "fall_day": 0,
+     "fall_night": 0,
+     "winter_day": 0,
+     "winter_night": 0
+    },
+    "2": {
+     "spring_day": 0,
+     "spring_night": 0,
+     "summer_day": 0.0,
+     "summer_night": 8689.60016557904,
+     "fall_day": 0,
+     "fall_night": 0,
+     "winter_day": 0,
+     "winter_night": 0
+    },
+    "3": {
+     "spring_day": 0,
+     "spring_night": 0,
+     "summer_day": 2671.3743174076826,
+     "summer_night": 0.0,
+     "fall_day": 0,
+     "fall_night": 0,
+     "winter_day": 0,
+     "winter_night": 0
+    },
+    "9": {
+     "spring_day": 0,
+     "spring_night": 0,
+     "summer_day": 0.0,
+     "summer_night": 0.0,
+     "fall_day": 0,
+     "fall_night": 0,
+     "winter_day": 0,
+     "winter_night": 0
+    }
+   }
+  }
+ }
+}
