@@ -1,0 +1,91 @@
+{
+ "rows": [
+  {
+   "key": "S",
+   "label": "previous version",
+   "kappa": 1.306,
+   "yield_": 1776.6,
+   "peak": 106.8,
+   "basis": "plan fixed",
+   "CF_pct": 20.28082191780822,
+   "vs_PVGIS_pct": 20.561889250814325,
+   "share": 14.45121890196182,
+   "shortfall_TWh": 11.930913187567906,
+   "renewable_TWh": 31.072813132744848,
+   "generation_TWh": 215.01863160156387,
+   "scaled_estimate_v01": {
+    "share": 14.457942481769631,
+    "shortfall_TWh": 11.91645434357563
+   },
+   "total_cost_MUSD": 21355.10664128724,
+   "CO2_Mt": 75.29550441658779,
+   "EENS_MWh": 17338.778196929907,
+   "run": "R2_S11_baseplan_prev1777"
+  },
+  {
+   "key": "a",
+   "label": "original parameters, no constant",
+   "kappa": 1.0,
+   "yield_": 1360.0,
+   "peak": 81.8,
+   "basis": "plan fixed",
+   "CF_pct": 15.525114155251142,
+   "vs_PVGIS_pct": -7.709011943539624,
+   "share": 13.581744236383456,
+   "shortfall_TWh": 13.800441270832957,
+   "renewable_TWh": 29.203271199038266,
+   "generation_TWh": 215.0185623493563,
+   "scaled_estimate_v01": {
+    "share": 13.577281272268594,
+    "shortfall_TWh": 13.810039724213858
+   },
+   "total_cost_MUSD": 23023.211414196438,
+   "CO2_Mt": 75.3315911432307,
+   "EENS_MWh": 17408.030404826888,
+   "run": "R2_S11_baseplan_kappa1_1360"
+  },
+  {
+   "key": "b",
+   "label": "PVGIS-yield calibration",
+   "kappa": 1.0832,
+   "yield_": 1473.6,
+   "peak": 88.6,
+   "basis": "re-solved",
+   "CF_pct": 16.82191780821918,
+   "vs_PVGIS_pct": 0.0,
+   "share": 13.818801538290124,
+   "shortfall_TWh": 13.290725784826082,
+   "renewable_TWh": 29.71299223897463,
+   "generation_TWh": 215.01859011900376,
+   "total_cost_MUSD": 22564.55058407216,
+   "CO2_Mt": 75.32305349620131,
+   "EENS_MWh": 17380.260757358177,
+   "run": "R2_D1S2_pvgis1474_warm_gap0p1_post_v01"
+  },
+  {
+   "key": "d",
+   "label": "corrected (this revision)",
+   "kappa": null,
+   "yield_": 1528.4,
+   "peak": 97.867,
+   "basis": "re-solved",
+   "CF_pct": 17.447488584474886,
+   "vs_PVGIS_pct": 3.7187839305103276,
+   "share": 13.933266264299258,
+   "shortfall_TWh": 13.044605787345196,
+   "renewable_TWh": 29.959113695453162,
+   "generation_TWh": 215.01859741399184,
+   "total_cost_MUSD": 22344.03279423403,
+   "CO2_Mt": 75.31481657370082,
+   "EENS_MWh": 17372.965769193925,
+   "run": "R2_base_D1D3_realhours_cold_gap0p1_post_v01"
+  }
+ ],
+ "gate": {
+  "gate_run": "R2_S11_gate_baseplan_pvgis1474",
+  "reproduces": "R2_D1S2_pvgis1474_warm_gap0p1_post_v01",
+  "share": 13.818801538290124,
+  "passed": true
+ },
+ "note": "S and a: Round 2 base plan fixed, operation re-solved on the Round 2 tree with PV scaled to the yield"
+}

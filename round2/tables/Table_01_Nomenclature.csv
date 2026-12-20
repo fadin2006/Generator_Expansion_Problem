@@ -22,7 +22,7 @@ P_g^max,Nameplate capacity of conventional unit g (P^E or P^N in Table 10) (MW)
 "P^ω_t,g",Available output of wind or PV unit g at stage t under ω (MW)
 "P^D,ω_t,d; D^max_d",Demand at node d at stage t under ω; its maximum over all stages and scenarios (MW)
 λ_d,"Share of node d in system demand, Σ_dλ_d=1"
-"η^LS_r; u_d,r; β^LS_r",Upper breakpoint of load-shedding tier r (fraction of D^max_d); its width at node d (MW); its penalty ($/MWh)
+"η^LS_r; u^ω_t,d,r; β^LS_r","Upper breakpoint of load-shedding tier r (fraction of P^D,ω_t,d); its width at node d at stage t under ω (MW); its penalty ($/MWh)"
 β^R; γ; δ,"Penalties for reserve shortfall ($/MW), RPS shortfall ($/MWh) and excess emissions ($/tCO_2)"
 RS; RPS; ET,Reserve requirement (fraction of generation); RPS target (fraction of generation); carbon-intensity target (tCO_2/MWh)
 E_g,Emission factor of unit g (tCO_2/MWh)

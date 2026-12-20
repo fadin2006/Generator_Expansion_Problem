@@ -1,0 +1,82 @@
+{
+ "started": "2026-12-18T19:14:52",
+ "python": "3.10.14",
+ "switches": {
+  "USE_HOURLY_MEAN": true,
+  "LIFT_ZERO_WIND": false,
+  "STOPPAGE_CORRECTION": false,
+  "WIND_MARGINAL": "mixed_empirical",
+  "SOLAR_MARGINAL": "parametric_aic",
+  "LOAD_MARGINAL": "parametric_aic",
+  "SIGMA_SCORES": "rank",
+  "N_TIE_ORDERINGS": 1,
+  "N_SAMPLES": 1000,
+  "STATE_METHOD": "zero_demand_strata",
+  "STATE_VALUE": "cluster_mean",
+  "PV_SCALING": "annual",
+  "JOINT_SET": true,
+  "PATH_PROB": "product",
+  "ALPHA": 0.03,
+  "K_MAX": 2000,
+  "DEMAND_PEAK_ADJUSTMENT": false,
+  "SEED": 20261124,
+  "LOAD_SCALE": 0.8,
+  "LOAD_SOURCE": "turkey_2018",
+  "LOAD_PEAK_MW": 44174.4,
+  "TIME_BASE": "TRT_UTC+3",
+  "CLIP_BOUND": "annual",
+  "LOAD_SERIES": "actual",
+  "PV_MODEL": "r2_noct_stc",
+  "NOCT_C": 45.0,
+  "T_REF_C": 25.0,
+  "ETA_SYS": 0.86,
+  "LOAD_SCALING": "energy",
+  "LOAD_MEAN_MW": null,
+  "REDUCTION_MARGINALS": "coverage_ipf",
+  "REDUCTION_ZERO_WEIGHT": 1.0,
+  "STATE_DEMAND_QUANTILE": 0.9,
+  "REDUCTION_HIGH_WEIGHT": 1.0,
+  "CASE": "R2_D1D3"
+ },
+ "steps": [
+  {
+   "step": "02",
+   "script": "02_GaussianCopula_Samples_R1.py",
+   "exit_code": 0,
+   "seconds": 20.6,
+   "log": "Dissertation Writing draft/Journal 3/Review_Round2/data_R2/D1D3_solar_load/_logs/run_02.log"
+  },
+  {
+   "step": "03",
+   "script": "03_SampleVectors_for_Reduction_R1.py",
+   "exit_code": 0,
+   "seconds": 2.0,
+   "log": "Dissertation Writing draft/Journal 3/Review_Round2/data_R2/D1D3_solar_load/_logs/run_03.log"
+  },
+  {
+   "step": "04",
+   "script": "04_ScenarioReduction_156Scenarios_R1.py",
+   "exit_code": 0,
+   "seconds": 514.4,
+   "log": "Dissertation Writing draft/Journal 3/Review_Round2/data_R2/D1D3_solar_load/_logs/run_04.log"
+  },
+  {
+   "step": "verify",
+   "script": "verify_outputs.py",
+   "exit_code": 0,
+   "seconds": 1.4,
+   "log": "Dissertation Writing draft/Journal 3/Review_Round2/data_R2/D1D3_solar_load/_logs/run_verify.log"
+  }
+ ],
+ "files_sha256": {
+  "Wind_Speed_1_year_R1.csv": "6ca133254db2432de41466586056531dbf08cfdfacbb0dfa72a0849a111ca2b6",
+  "Solar_Wind_Load_Scaled_Combined_R1.csv": "911310039a983e93a95d9f4f2ddf3e5b52d2fd0b0301bde1787ec335a634846e",
+  "sample_vectors_split_grouped_wide_joint.csv": "ba4875c3987130cf2ae09ed5f4a5e6e3dc8cf90f4a823681b908f347c640534d",
+  "reduced_wind_8stage.csv": "d7f6365d7b3ba9c686cef0c43677cb6c377cf280f303bc21652345fdaff9299c",
+  "reduced_solar_8stage_110MW.csv": "7817e5b6ceebf0e526285981cc88878b2a41ccb2ad0d539710842774b1e79045",
+  "reduced_solar_8stage_150MW.csv": "64bb36365d22146d3402bab4e004a6cc04434a5cb63a0d260712ebda69887c96",
+  "reduced_load_8stage.csv": "b42fec2a72b8a6a622be356896009aae5c22469b3c497946cd737786d31347ec"
+ },
+ "finished": "2026-12-18T19:23:51",
+ "all_steps_ok": true
+}

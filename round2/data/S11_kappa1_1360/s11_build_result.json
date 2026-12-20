@@ -1,0 +1,153 @@
+{
+ "source": "E:\\Share Appliication\\Dissertation Writing draft\\Journal 3\\Review_Round2\\data_R2\\D1D3_solar_load",
+ "target_yield": 1360.0,
+ "factor": 0.8898002996934968,
+ "yield_model": 1528.4328410189,
+ "files": {
+  "reduced_solar_8stage_110MW.csv": {
+   "mean_before": 18.946284192825114,
+   "mean_after": 16.858409352853943
+  },
+  "reduced_solar_8stage_150MW.csv": {
+   "mean_before": 25.83580773542601,
+   "mean_after": 22.988709465805627
+  }
+ },
+ "hourly_files_scaled": 13,
+ "hourly_clipped_at_nameplate": {
+  "Data_Wind_Solar_Load_Capacity_Adjusted_MW_fall.csv": {
+   "P_150MW_adj_MW": {
+    "hours": 0,
+    "MWh": 0.0
+   },
+   "P_110MW_adj_MW": {
+    "hours": 0,
+    "MWh": 0.0
+   }
+  },
+  "Data_Wind_Solar_Load_Capacity_Adjusted_MW_fall_day.csv": {
+   "P_150MW_adj_MW": {
+    "hours": 0,
+    "MWh": 0.0
+   },
+   "P_110MW_adj_MW": {
+    "hours": 0,
+    "MWh": 0.0
+   }
+  },
+  "Data_Wind_Solar_Load_Capacity_Adjusted_MW_fall_night.csv": {
+   "P_150MW_adj_MW": {
+    "hours": 0,
+    "MWh": 0.0
+   },
+   "P_110MW_adj_MW": {
+    "hours": 0,
+    "MWh": 0.0
+   }
+  },
+  "Data_Wind_Solar_Load_Capacity_Adjusted_MW_spring.csv": {
+   "P_150MW_adj_MW": {
+    "hours": 0,
+    "MWh": 0.0
+   },
+   "P_110MW_adj_MW": {
+    "hours": 0,
+    "MWh": 0.0
+   }
+  },
+  "Data_Wind_Solar_Load_Capacity_Adjusted_MW_spring_day.csv": {
+   "P_150MW_adj_MW": {
+    "hours": 0,
+    "MWh": 0.0
+   },
+   "P_110MW_adj_MW": {
+    "hours": 0,
+    "MWh": 0.0
+   }
+  },
+  "Data_Wind_Solar_Load_Capacity_Adjusted_MW_spring_night.csv": {
+   "P_150MW_adj_MW": {
+    "hours": 0,
+    "MWh": 0.0
+   },
+   "P_110MW_adj_MW": {
+    "hours": 0,
+    "MWh": 0.0
+   }
+  },
+  "Data_Wind_Solar_Load_Capacity_Adjusted_MW_summer.csv": {
+   "P_150MW_adj_MW": {
+    "hours": 0,
+    "MWh": 0.0
+   },
+   "P_110MW_adj_MW": {
+    "hours": 0,
+    "MWh": 0.0
+   }
+  },
+  "Data_Wind_Solar_Load_Capacity_Adjusted_MW_summer_day.csv": {
+   "P_150MW_adj_MW": {
+    "hours": 0,
+    "MWh": 0.0
+   },
+   "P_110MW_adj_MW": {
+    "hours": 0,
+    "MWh": 0.0
+   }
+  },
+  "Data_Wind_Solar_Load_Capacity_Adjusted_MW_summer_night.csv": {
+   "P_150MW_adj_MW": {
+    "hours": 0,
+    "MWh": 0.0
+   },
+   "P_110MW_adj_MW": {
+    "hours": 0,
+    "MWh": 0.0
+   }
+  },
+  "Data_Wind_Solar_Load_Capacity_Adjusted_MW_winter.csv": {
+   "P_150MW_adj_MW": {
+    "hours": 0,
+    "MWh": 0.0
+   },
+   "P_110MW_adj_MW": {
+    "hours": 0,
+    "MWh": 0.0
+   }
+  },
+  "Data_Wind_Solar_Load_Capacity_Adjusted_MW_winter_day.csv": {
+   "P_150MW_adj_MW": {
+    "hours": 0,
+    "MWh": 0.0
+   },
+   "P_110MW_adj_MW": {
+    "hours": 0,
+    "MWh": 0.0
+   }
+  },
+  "Data_Wind_Solar_Load_Capacity_Adjusted_MW_winter_night.csv": {
+   "P_150MW_adj_MW": {
+    "hours": 0,
+    "MWh": 0.0
+   },
+   "P_110MW_adj_MW": {
+    "hours": 0,
+    "MWh": 0.0
+   }
+  },
+  "Solar_Wind_Load_Scaled_Combined_R1.csv": {
+   "P_150MW_adj_MW": {
+    "hours": 0,
+    "MWh": 0.0
+   },
+   "P_110MW_adj_MW": {
+    "hours": 0,
+    "MWh": 0.0
+   }
+  }
+ },
+ "tree_max_110MW_after": 47.847232,
+ "yield_after_kWh_kWp": 1360.0000000000275,
+ "peak_110MW_after": 87.08151460047343,
+ "load_and_wind_identical": true
+}

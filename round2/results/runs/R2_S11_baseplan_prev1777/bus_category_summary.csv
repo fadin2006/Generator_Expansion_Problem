@@ -1,0 +1,5 @@
+category,buses,total_Pd_raw_MW,total_Pd_model_MW,total_generators
+demand_and_generator,23,10893.611218038528,10893.611218038528,80
+demand_only,168,31440.421889056484,31440.421889056484,0
+generator_only,17,-58.75868255,0.0,72
+neither,94,-512.496424489,0.0,0

@@ -33,6 +33,8 @@ profile, 25,910.1 MWh on 2018 with the national wind profile and 11,263.3 MWh on
 | `round2/data/D1D3_solar_load/` | final Round 2 case: hourly merged inputs, split files, marginal fits, copula correlations and samples, states, the reduced 223-scenario tree (`reduced_load_8stage.csv`, `reduced_solar_8stage_110MW.csv`, `reduced_solar_8stage_150MW.csv`, `reduced_wind_8stage.csv`) | 61 | 7.9 |
 | `round2/data/D1D3_independent/` | the same inputs with independent sampling (213 scenarios) | 65 | 8.2 |
 | `round2/data/D1S2_pvgis1474/` | solar calibrated to the PVGIS yield of 1,474 kWh/kW (Table S11) | 62 | 7.9 |
+| `round2/data/S11_prev1777/` | solar of the previous version, 1,777 kWh/kW (Table S11, plan fixed) | 67 | - |
+| `round2/data/S11_kappa1_1360/` | solar with the original parameters and no constant, 1,360 kWh/kW (Table S11, plan fixed) | 67 | - |
 | `round2/data/raw_2019/` | raw inputs of the 2019 test: IEA load 2019 (csv + raw API json), PVGIS 5.3 series 2018 and 2019, EPIAS national wind 2018 and 2019; `README_SOURCE.md` | 9 | 4.1 |
 | `round2/data/Y2019_oos/` | hourly inputs of 2019 (realized load, PVGIS 2019, national wind 2019) | 14 | 2.8 |
 | `round2/data/Y2018_natwind/` | hourly inputs of 2018 with the national wind profile | 13 | 2.8 |
@@ -98,7 +100,7 @@ lengths of the LaTeX source, `-0.6ex`). Table notes below the tables are not inc
 | Table S8 | Unserved energy of the extended plan by stage: full-year hourly re-evaluation on the 8,760 hours of 2018 (zona... | `round2/tables/Table_S08_Unserved-energy-extended-plan-stage.csv` | `hourly_R2base_2018_turbine/hours_R2base_2018_turbine.csv`; `key_numbers/supp_tables_R2_v01.json` |
 | Table S9 | Siting × network experiment for the baseline designs, detail: the F1 grid (plan re-optimized in each cell) and... | `round2/tables/Table_S09_Siting-network-experiment-baseline-designs.csv` | runs `R2_fact_F1_*`, `R2_fact_F2_Cplan_*`, baseline runs; `key_numbers/numbers_R2batch_v02.json` |
 | Table S10 | Siting × network experiment: decomposition of the change in expected unserved energy between designs into siti... | `round2/tables/Table_S10_Siting-network-experiment-decomposition-change.csv` | as Table S9 |
-| Table S11 | Solar calibration and the renewable share: four output profiles of the 110 MW PV plant for 2018 (annual yield,... | `round2/tables/Table_S11_Solar-calibration-renewable-share-four.csv` | run `R2_D1S2_pvgis1474_warm_gap0p1` (+ `_post_v01`); `key_numbers/solar_cal_table_R2_v01.json` |
+| Table S11 | Solar calibration and the renewable share: four output profiles of the 110 MW PV plant for 2018 (annual yield,... | `round2/tables/Table_S11_Solar-calibration-renewable-share-four.csv` | runs `R2_D1S2_pvgis1474_warm_gap0p1` (+ `_post_v01`), `R2_S11_baseplan_prev1777`, `R2_S11_baseplan_kappa1_1360`, gate `R2_S11_gate_baseplan_pvgis1474`; `key_numbers/solar_cal_table_R2_v02.json` |
 
 ## R2.4 Figures
 
