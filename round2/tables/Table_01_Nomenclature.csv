@@ -16,14 +16,17 @@ r∈R_g; r∈R^LS,Cost segments of unit g∈G^PWL; load-shedding severity tiers
 B. Parameters,
 h_t; π_ω,"Duration of stage t (h); probability of scenario ω, reassigned by Eq. 10, Σ_ωπ_ω=1"
 C^inv_n,Annualized investment cost of candidate unit n ($/yr)
-o_g; o^R_g,Operating cost of unit g∈G^LIN; reserve cost of conventional unit g ($/MWh)
+α_k; k(n),Annualized investment cost per unit of capacity of technology k (Table 10); technology of candidate unit n
+o_g; o^R_g,Operating cost of unit g∈G^LIN and base cost of the cost segments of unit g∈G^PWL; reserve cost of conventional unit g ($/MWh)
 "p_g,r; c_g,r",Width (MW) and marginal cost ($/MWh) of cost segment r of unit g
+m_r; κ^R,"Cost multiplier of segment r, c_g,r=m_r o_g; reserve cost as a fraction of the operating cost, o^R_g=κ^Ro_g"
 P_g^max,Nameplate capacity of conventional unit g (P^E or P^N in Table 10) (MW)
 "P^ω_t,g",Available output of wind or PV unit g at stage t under ω (MW)
 "P^D,ω_t,d; D^max_d",Demand at node d at stage t under ω; its maximum over all stages and scenarios (MW)
 λ_d,"Share of node d in system demand, Σ_dλ_d=1"
 "η^LS_r; u^ω_t,d,r; β^LS_r","Upper breakpoint of load-shedding tier r (fraction of P^D,ω_t,d); its width at node d at stage t under ω (MW); its penalty ($/MWh)"
 β^R; γ; δ,"Penalties for reserve shortfall ($/MW), RPS shortfall ($/MWh) and excess emissions ($/tCO_2)"
+"β^R,h",Reserve-shortfall penalty per hour in the sensitivity case of Section 5.6 ($/MW-h)
 RS; RPS; ET,Reserve requirement (fraction of generation); RPS target (fraction of generation); carbon-intensity target (tCO_2/MWh)
 E_g,Emission factor of unit g (tCO_2/MWh)
 X_l; f_l^max; S_base,Reactance of line l (p.u.); thermal limit of line l (MW); power base (MVA)

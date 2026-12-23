@@ -35,8 +35,8 @@ profile, 25,910.1 MWh on 2018 with the national wind profile and 11,263.3 MWh on
 | `data/D1D3_solar_load/` | final Round 2 case: hourly merged inputs, split files, marginal fits, copula correlations and samples, states, the reduced 223-scenario tree (`reduced_load_8stage.csv`, `reduced_solar_8stage_110MW.csv`, `reduced_solar_8stage_150MW.csv`, `reduced_wind_8stage.csv`) | 61 | 7.9 |
 | `data/D1D3_independent/` | the same inputs with independent sampling (213 scenarios) | 65 | 8.2 |
 | `data/D1S2_pvgis1474/` | solar calibrated to the PVGIS yield of 1,474 kWh/kW (Table S11) | 62 | 7.9 |
-| `data/S11_prev1777/` | solar of the previous version, 1,777 kWh/kW (Table S11, plan fixed) | 67 | - |
-| `data/S11_kappa1_1360/` | solar with the original parameters and no constant, 1,360 kWh/kW (Table S11, plan fixed) | 67 | - |
+| `data/S11_prev1777/` | solar of the alternative model with scaling constant 1.306, 1,777 kWh/kW (Table S11, plan fixed) | 67 | - |
+| `data/S11_kappa1_1360/` | solar of the alternative model without scaling, 1,360 kWh/kW (Table S11, plan fixed) | 67 | - |
 | `data/raw_2019/` | raw inputs of the 2019 test: IEA load 2019 (csv + raw API json), PVGIS 5.3 series 2018 and 2019, EPIAS national wind 2018 and 2019; `README_SOURCE.md` | 9 | 4.1 |
 | `data/Y2019_oos/` | hourly inputs of 2019 (realized load, PVGIS 2019, national wind 2019) | 14 | 2.8 |
 | `data/Y2018_natwind/` | hourly inputs of 2018 with the national wind profile | 13 | 2.8 |
@@ -50,10 +50,10 @@ profile, 25,910.1 MWh on 2018 with the national wind profile and 11,263.3 MWh on
 
 ## R2.3 Tables
 
-Values are taken from the LaTeX source of the revised manuscript and Supplementary Materials (Round 2), with deleted text
+Values are taken from the LaTeX source of the final revised manuscript and Supplementary Materials (Round 2), with deleted text
 removed and added text kept. Multi-panel tables have a first column `panel` (a, b, ...). Checks: the number of cells of
 every row equals the column count of the LaTeX column specification (44 tables, 0 mismatches), and
-2,839 of the 2,841 numbers in the LaTeX table bodies appear in the CSV files (the other 2 are layout
+2,844 of the 2,846 numbers in the LaTeX table bodies appear in the CSV files (the other 2 are layout
 lengths of the LaTeX source, `-0.6ex`). Table notes below the tables are not included. Captions are in
 `tables/TABLES_INDEX.csv`.
 
@@ -61,11 +61,11 @@ lengths of the LaTeX source, `-0.6ex`). Table notes below the tables are not inc
 |---|---|---|---|
 | Table 1 | Nomenclature. | `tables/Table_01_Nomenclature.csv` | notation of the model (no data file) |
 | Table 2 | Annual statistics of the hourly uncertainty data (8760 observations). | `tables/Table_02_Annual-statistics-hourly-uncertainty-data.csv` | `data/D1D3_solar_load/Solar_Wind_Load_Scaled_Combined_R1.csv` |
-| Table 3 | Statistics of the solar, wind and load series by seasonal-diurnal split (MW). Solar output is the PV output pr... | `tables/Table_03_Statistics-solar-wind-load-series.csv` | `data/D1D3_solar_load/split_numeric_season_time_stats.csv` |
+| Table 3 | Statistics of the solar, wind and load series by seasonal-diurnal split (MW). | `tables/Table_03_Statistics-solar-wind-load-series.csv` | `data/D1D3_solar_load/split_numeric_season_time_stats.csv` |
 | Table 4 | Daytime POA irradiance by season (W/m^2), hours with G_POA>1 W/m^2. | `tables/Table_04_Daytime-POA-irradiance-season-W.csv` | `data/D1D3_solar_load/Solar_Wind_Load_Scaled_Combined_R1.csv`; PVGIS file in `data/raw_2019/` |
-| Table 5 | Selected daytime marginal distributions of solar output for the 110 MW and 150 MW plants, fitted on the day ho... | `tables/Table_05_Selected-daytime-marginal-distributions-solar.csv` | `data/D1D3_solar_load/marginal_fits/` |
-| Table 6 | Selected marginal distributions of wind output and demand by seasonal-diurnal split under the irradiance parti... | `tables/Table_06_Selected-marginal-distributions-wind-output.csv` | `data/D1D3_solar_load/marginal_fits/` |
-| Table 7 | Representative states of each split: demand threshold of the high-demand stratum (90% quantile of the 1,000 sa... | `tables/Table_07_Representative-states-each-split-demand.csv` | `data/D1D3_solar_load/final_scenarios/`; `results/key_numbers/states_table_R2_v01.json` |
+| Table 5 | Selected daytime marginal distributions of solar output for the 110 MW and 150 MW plants. | `tables/Table_05_Selected-daytime-marginal-distributions-solar.csv` | `data/D1D3_solar_load/marginal_fits/` |
+| Table 6 | Selected marginal distributions of wind output and demand by seasonal-diurnal split. | `tables/Table_06_Selected-marginal-distributions-wind-output.csv` | `data/D1D3_solar_load/marginal_fits/` |
+| Table 7 | Representative states of each split (MW) and their probabilities. | `tables/Table_07_Representative-states-each-split-MW.csv` | `data/D1D3_solar_load/final_scenarios/`; `results/key_numbers/states_table_R2_v01.json` |
 | Table 8 | Selection of the number of retained scenarios. | `tables/Table_08_Selection-number-retained-scenarios.csv` | `data/D1D3_solar_load/` and `data/D1D3_independent/` (`reduction_summary_R1.json`, `forward_selection_cost_history_*.csv`) |
 | Table 9 | Existing generation fleet and candidate expansion units. | `tables/Table_09_Existing-generation-fleet-candidate-expansion.csv` | model inputs, unchanged from Round 1 (`model/design_inputs/`) |
 | Table 10 | Technology parameters, including PWL segment costs. | `tables/Table_10_Technology-parameters-including-PWL-segment.csv` | model inputs, unchanged from Round 1 |
@@ -76,33 +76,33 @@ lengths of the LaTeX source, `-0.6ex`). Table notes below the tables are not inc
 | Table 15 | Installed capacity after expansion and zonal demand under the baseline formulation (MW). | `tables/Table_15_Installed-capacity-after-expansion-zonal.csv` | the three baseline runs above (`generator_capacity_*.csv`, `gurobi_result.json`) |
 | Table 16 | Zonal reliability of Designs A, B and C under the baseline formulation. | `tables/Table_16_Zonal-reliability-Designs-B-C.csv` | the three baseline runs above (`gurobi_result.json` -> `reevaluation`) |
 | Table 17 | Expected load shedding by stage under the baseline formulation (MW). | `tables/Table_17_Expected-load-shedding-stage-baseline.csv` | the three baseline runs above |
-| Table 18 | Siting (rows) by network (columns), baseline formulation, plan re-optimized in each cell: unserved energy (% o... | `tables/Table_18_Siting-rows-network-columns-baseline.csv` | runs `R2_fact_F1_*` and `R2_fact_F2_Cplan_*`; `key_numbers/numbers_R2batch_v02.json` (`factorial`) |
+| Table 18 | Siting (rows) by network (columns), baseline formulation: unserved energy (% of demand) and new capacity (MW). | `tables/Table_18_Siting-rows-network-columns-baseline.csv` | runs `R2_fact_F1_*` and `R2_fact_F2_Cplan_*`; `key_numbers/numbers_R2batch_v02.json` (`factorial`) |
 | Table 19 | New capacity by technology and zone in the extended formulation (MW). | `tables/Table_19_New-capacity-technology-zone-extended.csv` | run `R2_base_D1D3_realhours_cold_gap0p1` and its `_post_v01` folder; `key_numbers/numbers_R2base_v01.json` |
 | Table 20 | Installed capacity after expansion by zone and technology in the extended formulation (MW). | `tables/Table_20_Installed-capacity-after-expansion-zone.csv` | run `R2_base_D1D3_realhours_cold_gap0p1` (+ `_post_v01`) |
 | Table 21 | Expected generation by technology and stage in the extended formulation (TWh). | `tables/Table_21_Expected-generation-technology-stage-extended.csv` | `R2_base_D1D3_realhours_cold_gap0p1_post_v01/dispatch_by_tech_stage_MWh.csv` |
 | Table 22 | Decomposition of the objective of the extended formulation. | `tables/Table_22_Decomposition-objective-extended-formulation.csv` | `R2_base_D1D3_realhours_cold_gap0p1_post_v01/reeval_summary.json` |
 | Table 23 | Reliability by stage in the extended formulation. | `tables/Table_23_Reliability-stage-extended-formulation.csv` | `R2_base_D1D3_realhours_cold_gap0p1_post_v01/` (`shed_by_*`, `reeval_summary.json`) |
 | Table 24 | Reliability by zone in the extended formulation. | `tables/Table_24_Reliability-zone-extended-formulation.csv` | `R2_base_D1D3_realhours_cold_gap0p1_post_v01/shed_by_zone_stage_MWh.csv` |
-| Table 25 | The five load-shedding events with the largest expected penalty in the extended formulation (three in Z2 in su... | `tables/Table_25_five-load-shedding-events-largest.csv` | `R2_base_D1D3_realhours_cold_gap0p1_post_v01/shed_events_bus_stage_node.csv` |
+| Table 25 | The five load-shedding events with the largest expected penalty in the extended formulation. | `tables/Table_25_five-load-shedding-events-largest.csv` | `R2_base_D1D3_realhours_cold_gap0p1_post_v01/shed_events_bus_stage_node.csv` |
 | Table 26 | Full-year hourly re-evaluation of the extended plan on the hours of the data (unserved energy, MWh). | `tables/Table_26_Full-year-hourly-re-evaluation.csv` | run `hourly_R2base_2018_turbine`; `key_numbers/sec63_numbers_v01.json` |
-| Table 27 | Robustness of the extended plan (Design C). Each variant is re-optimized; objective: MIP incumbent in M$ under... | `tables/Table_27_Robustness-extended-plan-Design-C.csv` | robustness runs (`R2_equalweights_*`, `R2_indep_*`, `R2_flatVOLL_*`, `R2_voll_x0p5_*`, `R2_voll_x2_*`, `R2_noATC_*`, `R2_noVpen_*`, with `_post_v01`), `R2_reeval_*`, `hourly_R2_*`; `key_numbers/numbers_R2batch_v02.json` |
-| Table 28 | Cases in which the reserve requirement and the zonal import caps bind (Design C). Objective: expected annual c... | `tables/Table_28_Cases-which-reserve-requirement-zonal.csv` | runs `R2_D5a_reserve1000_*`, `R2_D6a_phi015_*` (+ `_post_v01`, `hourly_`) |
+| Table 27 | Robustness of the extended plan (Design C). | `tables/Table_27_Robustness-extended-plan-Design-C.csv` | robustness runs (`R2_equalweights_*`, `R2_indep_*`, `R2_flatVOLL_*`, `R2_voll_x0p5_*`, `R2_voll_x2_*`, `R2_noATC_*`, `R2_noVpen_*`, with `_post_v01`), `R2_reeval_*`, `hourly_R2_*`; `key_numbers/numbers_R2batch_v02.json` |
+| Table 28 | Cases in which the reserve requirement and the zonal import caps bind (Design C). | `tables/Table_28_Cases-which-reserve-requirement-zonal.csv` | runs `R2_D5a_reserve1000_*`, `R2_D6a_phi015_*` (+ `_post_v01`, `hourly_`) |
 | Table 29 | Objective components of the baseline and extended formulations for Design C (M$; EPNS in MW). | `tables/Table_29_Objective-components-baseline-extended-formulations.csv` | `R2_baseline_C_realhours_warm_gap1em4/gurobi_result.json` and `R2_base_D1D3_realhours_cold_gap0p1_post_v01/reeval_summary.json` |
 | Table 30 | Model size and solver performance of the baseline and extended formulations. | `tables/Table_30_Model-size-solver-performance-baseline.csv` | `gurobi_result.json` of `R2_base_D1D3_realhours_cold_gap0p1` and `R2_baseline_C_realhours_warm_gap1em4` |
 | Table S1 | Correlations among solar, wind and demand by seasonal-diurnal split: hourly data, Gaussian copula and the 223... | `tables/Table_S01_Correlations-among-solar-wind-demand.csv` | `data/D1D3_solar_load/sigma_matrices/` |
 | Table S2 | Wind output, zero-wind share, solar output and demand: hourly data versus the probability-weighted 223 scenari... | `tables/Table_S02_Wind-output-zero-wind-share.csv` | `data/D1D3_solar_load/final_scenarios/`, `reduced_*_8stage.csv`; `key_numbers/scenarios_R2_vs_R1_v01.json` |
-| Table S2c | Dependence in the samples and in the states: the Gaussian copula against independent sampling (copula correlat... | `tables/Table_S02c_Dependence-samples-states-Gaussian-copula.csv` | `key_numbers/d2c_copula_vs_independent_R2_v01.json` |
+| Table S2c | Dependence in the samples and in the states: the Gaussian copula against independent sampling, and the hourly... | `tables/Table_S02c_Dependence-samples-states-Gaussian-copula.csv` | `key_numbers/d2c_copula_vs_independent_R2_v01.json` |
 | Table S3 | Transmission lines added in Design B (relative to A) and Design C (relative to B), with their parameters, and... | `tables/Table_S03_Transmission-lines-added-Design-B.csv` | network inputs (Round 1, `model/design_inputs/`); `key_numbers/network_C_lines_vs_siting_C.json` |
 | Table S4 | Renewable and conventional generator-bus distribution by zone for Designs A, B and C after expansion (existing... | `tables/Table_S04_Renewable-conventional-generator-bus-distribution.csv` | the three baseline runs (`generator_capacity_detail.csv`); `key_numbers/supp_numbers_R2_v01.json` |
-| Table S5 | Checks of the reported solutions (case of 223 scenarios, stages weighted by their observed hours): rows 1 to 2... | `tables/Table_S05_Checks-reported-solutions-case-223.csv` | `R2_base_physchecks_v01/physchecks_R2base.json`, `physical_checks.json` of the baseline runs; `key_numbers/supp_tables_R2_v01.json` |
+| Table S5 | Checks of the reported solutions (case of 223 scenarios, stages weighted by their observed hours). | `tables/Table_S05_Checks-reported-solutions-case-223.csv` | `R2_base_physchecks_v01/physchecks_R2base.json`, `physical_checks.json` of the baseline runs; `key_numbers/supp_tables_R2_v01.json` |
 | Table S6a | Installed generation capacity by technology and zone for Design A. | `tables/Table_S06a_Installed-generation-capacity-technology-zone.csv` | `R2_baseline_A_realhours_cold_gap1em4` (`generator_capacity_*.csv`, `gurobi_result.json`) |
 | Table S6b | Installed generation capacity by technology and zone for Design B. | `tables/Table_S06b_Installed-generation-capacity-technology-zone.csv` | `R2_baseline_B_realhours_warm_gap0p1` |
 | Table S6c | Installed generation capacity by technology and zone for Design C. | `tables/Table_S06c_Installed-generation-capacity-technology-zone.csv` | `R2_baseline_C_realhours_warm_gap1em4` |
 | Table S7 | Inter-zonal corridor limits (a) and zonal import limits (b) of the extended plan in the scenario tree and in t... | `tables/Table_S07_Inter-zonal-corridor-limits-zonal.csv` | `R2_base_physchecks_v01/`; `key_numbers/supp_tables_R2_v01.json` |
-| Table S8 | Unserved energy of the extended plan by stage: full-year hourly re-evaluation on the 8,760 hours of 2018 (zona... | `tables/Table_S08_Unserved-energy-extended-plan-stage.csv` | `hourly_R2base_2018_turbine/hours_R2base_2018_turbine.csv`; `key_numbers/supp_tables_R2_v01.json` |
+| Table S8 | Unserved energy of the extended plan by stage: full-year hourly re-evaluation (zonal split in MWh) and expecte... | `tables/Table_S08_Unserved-energy-extended-plan-stage.csv` | `hourly_R2base_2018_turbine/hours_R2base_2018_turbine.csv`; `key_numbers/supp_tables_R2_v01.json` |
 | Table S9 | Siting × network experiment for the baseline designs, detail: the F1 grid (plan re-optimized in each cell) and... | `tables/Table_S09_Siting-network-experiment-baseline-designs.csv` | runs `R2_fact_F1_*`, `R2_fact_F2_Cplan_*`, baseline runs; `key_numbers/numbers_R2batch_v02.json` |
 | Table S10 | Siting × network experiment: decomposition of the change in expected unserved energy between designs into siti... | `tables/Table_S10_Siting-network-experiment-decomposition-change.csv` | as Table S9 |
-| Table S11 | Solar calibration and the renewable share: four output profiles of the 110 MW PV plant for 2018 (annual yield,... | `tables/Table_S11_Solar-calibration-renewable-share-four.csv` | runs `R2_D1S2_pvgis1474_warm_gap0p1` (+ `_post_v01`), `R2_S11_baseplan_prev1777`, `R2_S11_baseplan_kappa1_1360`, gate `R2_S11_gate_baseplan_pvgis1474`; `key_numbers/solar_cal_table_R2_v02.json` |
+| Table S11 | Solar calibration and the renewable share: four output profiles of the 110 MW PV plant for 2018. | `tables/Table_S11_Solar-calibration-renewable-share-four.csv` | runs `R2_D1S2_pvgis1474_warm_gap0p1` (+ `_post_v01`), `R2_S11_baseplan_prev1777`, `R2_S11_baseplan_kappa1_1360`, gate `R2_S11_gate_baseplan_pvgis1474`; `key_numbers/solar_cal_table_R2_v02.json` |
 
 ## R2.4 Figures
 
